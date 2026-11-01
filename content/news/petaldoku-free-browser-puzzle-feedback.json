@@ -31,5 +31,7 @@
         "The announcement describes feedback gathering and improvements as the current focus. It does not provide a dated roadmap. Players interested in the project can use the linked developer update to follow subsequent changes."
       ]
     }
-  ]
+  ],
+  "image": "/assets/petaldoku.png",
+  "imageAlt": "Petaldoku promotional artwork showing its flower-placement puzzle grid"
 }
