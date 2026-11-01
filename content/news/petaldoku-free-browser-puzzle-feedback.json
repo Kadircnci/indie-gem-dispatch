@@ -33,5 +33,6 @@
     }
   ],
   "image": "/assets/petaldoku.png",
-  "imageAlt": "Petaldoku promotional artwork showing its flower-placement puzzle grid"
+  "imageAlt": "Petaldoku promotional artwork showing its flower-placement puzzle grid",
+  "homeTitle": "Petaldoku: a free browser puzzle seeking feedback"
 }
