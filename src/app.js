@@ -19,6 +19,7 @@ form?.addEventListener('submit', event => {
  document.querySelector('#result').hidden = false;
  document.querySelector('#message').focus();
  window.open(document.querySelector('#post').href, '_blank', 'noopener,noreferrer');
+ window.dispatchEvent(new Event('igd:dm-open')); 
 });
 document.querySelector('#copy')?.addEventListener('click', async () => {
  const field = document.querySelector('#message');
@@ -31,3 +32,5 @@ if(search){
  const update=()=>{let count=0;cards.sort((a,b)=>sort.value==='release'?b.dataset.release.localeCompare(a.dataset.release):a.dataset.title.localeCompare(b.dataset.title)).forEach(card=>{card.hidden=!(card.dataset.title.includes(search.value.trim().toLowerCase())&&(!genre.value||card.dataset.genres.split(',').includes(genre.value))&&(!platform.value||card.dataset.platforms.split(',').includes(platform.value)));if(!card.hidden)count++;list.append(card);});document.querySelector('#count').textContent=`${count} game${count===1?'':'s'}`;document.querySelector('#no-games').hidden=count!==0;};
  [search,genre,platform,sort].forEach(el=>el.addEventListener('input',update));
 }
+
+document.querySelector('#game-form button[type=submit]')?.addEventListener('click',()=>{['studio','email','genre'].forEach(name=>{if(form.elements[name])form.elements[name].required=false;});});

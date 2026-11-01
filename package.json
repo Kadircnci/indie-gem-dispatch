@@ -1,1 +1,17 @@
-{"name":"indie-gem-dispatch","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test scripts/site.test.mjs","dev":"npm run build && python3 -m http.server 4173 --directory public"},"dependencies":{"@vercel/analytics":"^2.0.1","@vercel/speed-insights":"^2.0.0","esbuild":"^0.28.2"}}
+{
+  "name": "indie-gem-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "dev": "npm run build && python3 -m http.server 4173 --directory public"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.118.0",
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0",
+    "esbuild": "^0.28.2"
+  }
+}
