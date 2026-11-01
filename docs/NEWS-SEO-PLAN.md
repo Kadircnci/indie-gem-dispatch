@@ -41,3 +41,6 @@ These are the applicable starting documents, not a claim to have memorized all S
 
 ## MCP assessment
 The supplied SEOptimer article returned 403 in the web reader. Ahrefs and Windsor.ai are discoverable but not connected; no external MCP or paid account was installed. Keyword/competitor tools require their own data access and do not provide a ranking advantage simply by being installed. Existing Search Console access, source research, GitHub and browser QA are sufficient for this sprint. Evaluate external tools after obtaining real query data and checking account costs/permissions.
+
+## Verification result for this deployment
+Build, metadata/schema parsing, internal link and private-admin checks passed. Live /news, first news page, /feed.xml and /news-sitemap.xml returned 200; both XML feeds parsed successfully. GitHub CI passed. Browser inspection confirmed the article's visible affiliated-project disclosure. The PageSpeed API attempt returned a quota-exceeded error, so no mobile score or completed performance audit is claimed. News sitemap submission was initiated in Search Console; Google's processing is a separate external step.
