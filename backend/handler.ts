@@ -29,6 +29,7 @@ export async function handler(req:Request):Promise<Response>{
   return reply({challenge:payload+'.'+await sign(payload),difficulty:3});
  }
  if(action==='submit'){
+  const {data:settings,error:settingsError}=await db.from('igd_cms_settings').select('live_payload').eq('singleton',true).single();if(settingsError)throw settingsError;if(settings.live_payload.submissionsOpen===false)return reply({error:'Submissions are temporarily closed. Please check back later.'},403);
   if(b.website)return reply({error:'Submission rejected.'},400);
   if(b.consent!==true)return reply({error:'Please accept the privacy notice.'},400);
   const text=(k:string,max:number,required=true)=>{const v=typeof b[k]==='string'?b[k].trim():'';if((required&&!v)||v.length>max)throw new Error('invalid:'+k);return v;};
@@ -45,7 +46,8 @@ export async function handler(req:Request):Promise<Response>{
   return reply({id:data,saved:true},201);
  }
  if(action==='event'){
-  if(!allowedEvents.has(b.event)||!['fofumia','petaldoku','pizzapocalypse-a-slice-of-hope','faraway-galaxy','all'].includes(b.slug))return reply({error:'Invalid event'},400);
+  const {data:liveGames,error:gamesError}=await db.from('igd_cms_documents').select('slug').eq('kind','game').eq('archived',false).not('live_payload','is',null);if(gamesError)throw gamesError;
+  if(!allowedEvents.has(b.event)||!['all',...(liveGames||[]).map(g=>g.slug)].includes(b.slug))return reply({error:'Invalid event'},400);
   const {data,error}=await db.rpc('igd_record_event',{ip,ename:b.event,eslug:b.slug});if(error)throw error;return reply({accepted:!!data},data?200:429);
  }
  if(['admin_list','admin_update','admin_metrics','admin_export'].includes(action)){
@@ -54,7 +56,13 @@ export async function handler(req:Request):Promise<Response>{
   const {data:{user},error:authError}=await db.auth.getUser(token);
   if(authError||!user?.email_confirmed_at||!user.email)return reply({error:'Sign in required'},401);
   const {data:reviewer}=await db.from('igd_reviewers').select('email').eq('email',user.email.toLowerCase()).maybeSingle();
-  if(!reviewer)return reply({error:'Reviewer access required'},403);
+  if(!reviewer)return reply({error:'Owner access required'},403);
+  const {data:owner}=await db.from('igd_owner').select('user_id,email').eq('singleton',true).single();
+  if(owner?.user_id!==user.id||owner.email!==user.email.toLowerCase())return reply({error:'Owner access required'},403);
+  const part=token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');const claims=JSON.parse(atob(part+'='.repeat((4-part.length%4)%4)));
+  const {data:active}=await db.rpc('igd_cms_authorize',{p_user:user.id,p_session:claims.session_id});
+  if(!active)return reply({error:'Session expired'},401);
+  if(claims.aal!=='aal2'||!user.factors?.some(f=>f.status==='verified'&&f.factor_type==='totp'))return reply({error:'Two-factor verification required'},403);
   await db.rpc('igd_cleanup');
   if(action==='admin_update'){
    if(!/^[0-9a-f-]{36}$/.test(b.id)||!['new','reviewed','shortlisted','declined','archived'].includes(b.status)||typeof b.notes!=='string'||b.notes.length>3000)return reply({error:'Invalid update'},400);

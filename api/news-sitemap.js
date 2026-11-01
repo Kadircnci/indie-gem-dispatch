@@ -1,4 +1,4 @@
-const articles=[{"slug":"petaldoku-free-browser-puzzle-feedback","title":"Petaldoku is playable in your browser as BonartGames seeks player feedback","published":"2026-11-01T16:47:47+00:00"},{"slug":"pizzapocalypse-demo-v11-update","title":"Pizzapocalypse demo V1.1 adjusts pizza throws and targets a loading issue","published":"2026-11-01T16:52:34+00:00"}];
+const articles=[{"slug":"pizzapocalypse-demo-v11-update","title":"Pizzapocalypse demo V1.1 adjusts pizza throws and targets a loading issue","published":"2026-11-01T16:52:34+00:00"},{"slug":"petaldoku-free-browser-puzzle-feedback","title":"Petaldoku is playable in your browser as BonartGames seeks player feedback","published":"2026-11-01T16:47:47+00:00"}];
 export default function handler(req,res){
  const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
  const current=articles.filter(a=>Date.now()-Date.parse(a.published)<=172800000&&Date.parse(a.published)<=Date.now()).slice(0,1000);

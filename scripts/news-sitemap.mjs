@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const news=fs.readdirSync('content/news').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync('content/news/'+f))).filter(a=>!a.draft);
+const news=(fs.existsSync('.build/content-source.json')?JSON.parse(fs.readFileSync('.build/content-source.json')).news:fs.readdirSync('content/news').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync('content/news/'+f)))).filter(a=>!a.draft);
 fs.writeFileSync('api/news-sitemap.js',`const articles=${JSON.stringify(news.map(a=>({slug:a.slug,title:a.title,published:a.published})))};
 export default function handler(req,res){
  const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
