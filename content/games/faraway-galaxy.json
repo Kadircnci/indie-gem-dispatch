@@ -26,5 +26,11 @@
     "A demo is available from the Steam page. Its earlier developer announcement describes one campaign and experimental gamepad support. Experimental support should not be read as a promise of flawless controller or handheld performance; we have not tested it ourselves."
   ],
   "store": "https://store.steampowered.com/app/4018980/",
-  "source": "https://store.steampowered.com/app/4018980/"
+  "source": "https://store.steampowered.com/app/4018980/",
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "playStyles": [
+    "Card battles",
+    "Tactical decisions"
+  ]
 }

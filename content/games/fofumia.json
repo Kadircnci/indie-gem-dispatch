@@ -24,5 +24,11 @@
   "verified": "2026-11-01",
   "screenshots": [],
   "trailer": null,
-  "sponsored": false
+  "sponsored": false,
+  "access": "Paid game",
+  "releaseState": "Released",
+  "playStyles": [
+    "Organizing",
+    "Exploration"
+  ]
 }

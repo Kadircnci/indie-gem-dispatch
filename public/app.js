@@ -1,36 +1,8 @@
-const menu = document.querySelector('.menu');
-const nav = document.querySelector('#nav');
-menu.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') !== 'true'; menu.setAttribute('aria-expanded', String(open)); nav.classList.toggle('open', open); });
-nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }));
-const form = document.querySelector('#game-form');
-const link = document.querySelector('#link');
-link?.addEventListener('input', () => link.setCustomValidity(''));
-form?.addEventListener('submit', event => {
- event.preventDefault();
- let url; try { url = new URL(link.value); } catch { return; }
- if (!['https:', 'http:'].includes(url.protocol)) { link.setCustomValidity('Please use a public https:// or http:// game link.'); link.reportValidity(); return; }
- const game = form.elements.game.value.trim(); const pitch = form.elements.pitch.value.trim();
- if (!game || !pitch) { document.querySelector('#feedback').textContent = 'Please include a game name and description.'; document.querySelector('#result').hidden = false; return; }
- const extra = ['studio','email','genre','release','trailer','press'].map(key => form.elements[key]?.value.trim() ? `${key}: ${form.elements[key].value.trim()}` : '').filter(Boolean).join('\n');
- const message = `Hi Indie Gem Dispatch!\n\nGame: ${game}\n${pitch}\n\nGame / demo: ${url.href}\n${extra}`;
- document.querySelector('#message').value = message;
- document.querySelector('#post').href = 'https://x.com/messages/compose?recipient_id=2059724604457771010&text=' + encodeURIComponent(message);
- document.querySelector('#feedback').textContent = 'Nothing has been sent. Review your private message on X, then send it there. If X did not open, use the link below. If the text is missing, copy and paste it.';
- document.querySelector('#result').hidden = false;
- document.querySelector('#message').focus();
- window.open(document.querySelector('#post').href, '_blank', 'noopener,noreferrer');
- window.dispatchEvent(new Event('igd:dm-open')); 
-});
-document.querySelector('#copy')?.addEventListener('click', async () => {
- const field = document.querySelector('#message');
- try { await navigator.clipboard.writeText(field.value); document.querySelector('#feedback').textContent = 'Copied. Paste it into your private conversation with @IndieGemHQ on X.'; }
- catch { field.focus(); field.select(); document.querySelector('#feedback').textContent = 'Select and copy the message manually.'; }
-});const search = document.querySelector('#search');
-if(search){
- const genre=document.querySelector('#genre'),platform=document.querySelector('#platform'),sort=document.querySelector('#sort'),list=document.querySelector('#game-list');
- const cards=[...list.children];
- const update=()=>{let count=0;cards.sort((a,b)=>sort.value==='release'?b.dataset.release.localeCompare(a.dataset.release):a.dataset.title.localeCompare(b.dataset.title)).forEach(card=>{card.hidden=!(card.dataset.title.includes(search.value.trim().toLowerCase())&&(!genre.value||card.dataset.genres.split(',').includes(genre.value))&&(!platform.value||card.dataset.platforms.split(',').includes(platform.value)));if(!card.hidden)count++;list.append(card);});document.querySelector('#count').textContent=`${count} game${count===1?'':'s'}`;document.querySelector('#no-games').hidden=count!==0;};
- [search,genre,platform,sort].forEach(el=>el.addEventListener('input',update));
-}
+(()=>{function y(e,n={}){let c=(n.search||"").trim().toLowerCase();return(!c||e.title.toLowerCase().includes(c))&&["genre","platform","style"].every(r=>!n[r]||(e[r]||[]).includes(n[r]))&&(!n.access||e.access===n.access)&&(!n.status||e.status===n.status)}var m=document.querySelector(".menu"),p=document.querySelector("#nav");m.addEventListener("click",()=>{let e=m.getAttribute("aria-expanded")!=="true";m.setAttribute("aria-expanded",String(e)),p.classList.toggle("open",e)});p.querySelectorAll("a").forEach(e=>e.addEventListener("click",()=>{p.classList.remove("open"),m.setAttribute("aria-expanded","false")}));var i=document.querySelector("#game-form"),d=document.querySelector("#link");d?.addEventListener("input",()=>d.setCustomValidity(""));i?.addEventListener("submit",e=>{e.preventDefault();let n;try{n=new URL(d.value)}catch{return}if(!["https:","http:"].includes(n.protocol)){d.setCustomValidity("Please use a public https:// or http:// game link."),d.reportValidity();return}let c=i.elements.game.value.trim(),r=i.elements.pitch.value.trim();if(!c||!r){document.querySelector("#feedback").textContent="Please include a game name and description.",document.querySelector("#result").hidden=!1;return}let u=["studio","email","genre","release","trailer","press"].map(o=>i.elements[o]?.value.trim()?`${o}: ${i.elements[o].value.trim()}`:"").filter(Boolean).join(`
+`),s=`Hi Indie Gem Dispatch!
 
-document.querySelector('#game-form button[type=submit]')?.addEventListener('click',()=>{['studio','email','genre'].forEach(name=>{if(form.elements[name])form.elements[name].required=false;});});
+Game: ${c}
+${r}
+
+Game / demo: ${n.href}
+${u}`;document.querySelector("#message").value=s,document.querySelector("#post").href="https://x.com/messages/compose?recipient_id=2059724604457771010&text="+encodeURIComponent(s),document.querySelector("#feedback").textContent="Nothing has been sent. Review your private message on X, then send it there. If X did not open, use the link below. If the text is missing, copy and paste it.",document.querySelector("#result").hidden=!1,document.querySelector("#message").focus(),window.open(document.querySelector("#post").href,"_blank","noopener,noreferrer"),window.dispatchEvent(new Event("igd:dm-open"))});document.querySelector("#copy")?.addEventListener("click",async()=>{let e=document.querySelector("#message");try{await navigator.clipboard.writeText(e.value),document.querySelector("#feedback").textContent="Copied. Paste it into your private conversation with @IndieGemHQ on X."}catch{e.focus(),e.select(),document.querySelector("#feedback").textContent="Select and copy the message manually."}});var f=document.querySelector("#search");if(f){let e={search:f,genre:document.querySelector("#genre"),platform:document.querySelector("#platform"),access:document.querySelector("#access"),status:document.querySelector("#state"),style:document.querySelector("#style"),sort:document.querySelector("#sort")},n=document.querySelector("#game-list"),c=[...n.children],r=new URLSearchParams(location.search);for(let[s,o]of Object.entries(e)){let l=r.get(s);l!==null&&(!o.options||[...o.options].some(t=>t.value===l))&&(o.value=l)}let u=()=>{let s=Object.fromEntries(Object.entries(e).map(([t,a])=>[t,a.value])),o=0;c.sort((t,a)=>s.sort==="release"?a.dataset.release.localeCompare(t.dataset.release):t.dataset.title.localeCompare(a.dataset.title)).forEach(t=>{t.hidden=!y({title:t.dataset.title,genre:t.dataset.genres.split(","),platform:t.dataset.platforms.split(","),style:t.dataset.style.split(","),access:t.dataset.access,status:t.dataset.status},s),t.hidden||o++,n.append(t)}),document.querySelector("#count").textContent=`${o} game${o===1?"":"s"}`,document.querySelector("#no-games").hidden=o!==0;let l=new URLSearchParams;for(let[t,a]of Object.entries(s))a&&!(t==="sort"&&a==="title")&&l.set(t,a);history.replaceState(null,"",location.pathname+(l.size?"?"+l:""))};Object.values(e).forEach(s=>s.addEventListener("input",u)),document.querySelector("#reset-filters").onclick=()=>{for(let[s,o]of Object.entries(e))o.value=s==="sort"?"title":"";u()},u()}document.querySelector("#game-form button[type=submit]")?.addEventListener("click",()=>{["studio","email","genre"].forEach(e=>{i.elements[e]&&(i.elements[e].required=!1)})});})();

@@ -23,5 +23,11 @@
     "The official demo announcement describes a single large level. This is a source-based discovery entry, not a hands-on assessment of movement, performance or difficulty. The full game is still upcoming; use the official store for the latest date."
   ],
   "store": "https://store.steampowered.com/app/4021890/",
-  "source": "https://steamcommunity.com/games/4021890/announcements/detail/681891464032028213"
+  "source": "https://steamcommunity.com/games/4021890/announcements/detail/681891464032028213",
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "playStyles": [
+    "3D movement",
+    "Exploration"
+  ]
 }
