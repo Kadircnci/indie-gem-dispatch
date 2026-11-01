@@ -10,7 +10,7 @@ export interface GlowCardProps {
   height?: string | number;
   customSize?: boolean;
 }
-const glowColorMap = { blue: { base: 220, spread: 200 }, purple: { base: 280, spread: 300 }, green: { base: 120, spread: 200 }, red: { base: 0, spread: 200 }, orange: { base: 30, spread: 200 } };
+const glowColorMap = { blue: { base: 220, spread: 200 }, purple: { base: 280, spread: 300 }, green: { base: 120, spread: 200 }, red: { base: 355, spread: 12 }, orange: { base: 30, spread: 200 } };
 const sizeMap = { sm: 'w-48 h-64', md: 'w-64 h-80', lg: 'w-80 h-96' };
 
 // One frame and one document listener shared by every card; no React state per move.

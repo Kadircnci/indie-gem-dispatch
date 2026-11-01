@@ -39,3 +39,17 @@ if(search){
 }
 
 document.querySelector('#game-form button[type=submit]')?.addEventListener('click',()=>{['studio','email','genre'].forEach(name=>{if(form.elements[name])form.elements[name].required=false;});});
+
+// Page-local appearance preference; no server request or tracking event.
+const themeButtons=[...document.querySelectorAll('[data-theme-toggle]')];
+function applyTheme(dark){
+ document.documentElement.classList.toggle('dark',dark);
+ document.documentElement.dataset.theme=dark?'dark':'light';
+ themeButtons.forEach(button=>{button.setAttribute('aria-pressed',String(dark));button.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');button.title=dark?'Switch to light theme':'Switch to dark theme';});
+}
+applyTheme(document.documentElement.classList.contains('dark'));
+themeButtons.forEach(button=>button.addEventListener('click',()=>{const dark=!document.documentElement.classList.contains('dark');applyTheme(dark);try{localStorage.setItem('igd-theme',dark?'dark':'light')}catch{}}));
+const systemTheme=matchMedia('(prefers-color-scheme: dark)');
+systemTheme.addEventListener('change',event=>{let choice;try{choice=localStorage.getItem('igd-theme')}catch{}if(!['light','dark'].includes(choice))applyTheme(event.matches);});
+window.addEventListener('storage',event=>{if(event.key==='igd-theme')applyTheme(event.newValue==='dark'||(!event.newValue&&systemTheme.matches));});
+document.querySelectorAll('[data-copy-url]').forEach(button=>button.addEventListener('click',async()=>{const status=document.querySelector('.copy-status');try{await navigator.clipboard.writeText(button.dataset.copyUrl);status.textContent='Article link copied.';}catch{status.textContent='Copy this link: '+button.dataset.copyUrl;}}));

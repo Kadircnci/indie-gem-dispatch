@@ -1,0 +1,1 @@
+(()=>{let choice;try{choice=localStorage.getItem('igd-theme')}catch{}const dark=choice==='dark'||(choice!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',dark);document.documentElement.dataset.theme=dark?'dark':'light'})();
