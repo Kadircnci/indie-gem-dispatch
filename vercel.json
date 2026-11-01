@@ -47,5 +47,11 @@
     }
   ],
   "buildCommand": "npm run build",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/news-sitemap.xml",
+      "destination": "/api/news-sitemap"
+    }
+  ]
 }

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
+    "build": "node scripts/build.mjs && node scripts/news-sitemap.mjs",
     "test": "node --test scripts/*.test.mjs",
     "dev": "npm run build && python3 -m http.server 4173 --directory public"
   },
