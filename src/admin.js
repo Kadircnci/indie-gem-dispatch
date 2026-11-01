@@ -1,6 +1,6 @@
 import {createClient} from '@supabase/supabase-js';
 import {api} from './intake.js';
-const sb=createClient('https://imhypkmujeozkqzredsa.supabase.co','sb_publishable_LnZ7WRY5ufSxUivembxmwA_tRYqzCT3',{auth:{persistSession:false,autoRefreshToken:true,detectSessionInUrl:true,flowType:'implicit'}});
+const sb=createClient('https://imhypkmujeozkqzredsa.supabase.co','sb_publishable_LnZ7WRY5ufSxUivembxmwA_tRYqzCT3',{auth:{persistSession:true,storage:sessionStorage,autoRefreshToken:true,detectSessionInUrl:true,flowType:'implicit'}});
 const status=document.querySelector('#admin-status'),login=document.querySelector('#admin-login'),panel=document.querySelector('#admin-panel');
 let rows=[];
 const el=(tag,text)=>{const node=document.createElement(tag);node.textContent=text;return node;};

@@ -2,7 +2,7 @@
 
 Live: https://indiegemdispatch.com/
 
-A lightweight, static indie-game discovery and editorial site. Preserves the original pixel-art landing page; generates game directories, detail pages, articles, sitemap and metadata from JSON content. Vercel Analytics and sampled Speed Insights are integrated. No database is used. Submissions open a private X composer and are reviewed in X manually.
+A lightweight, static indie-game discovery and editorial site. Preserves the original pixel-art landing page; generates game directories, detail pages, articles, sitemap and metadata from JSON content. Vercel Analytics and sampled Speed Insights are integrated. A dedicated Free Supabase project stores private submissions and aggregate conversion counts. The protected /admin inbox supports manual review. The original X DM option remains available.
 
 ## Develop and check
 
@@ -14,7 +14,7 @@ GitHub repository: https://github.com/Kadircnci/indie-gem-dispatch (private). Ve
 
 ## Editorial and growth
 
-See docs/OPERATIONS.md for content workflow, actual measurement coverage, Search Console, review limitations and the 8-week roadmap. Only verified facts are published. Unknowns remain unconfirmed; source-based overviews are distinguished from hands-on reviews.
+See docs/PRIVATE-INBOX.md for private intake and docs/OPERATIONS.md for content workflow, actual measurement coverage, Search Console, review limitations and the 8-week roadmap. Only verified facts are published. Unknowns remain unconfirmed; source-based overviews are distinguished from hands-on reviews.
 
 ## Costs
 

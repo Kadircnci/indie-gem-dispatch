@@ -39,3 +39,6 @@ Sponsor flags and editorial disclosure exist, but there are no ad slots or inven
 
 ## Current Search Console status
 The URL-prefix property https://indiegemdispatch.com/ has now been verified using the owner's logged-in Google account. On November 1, 2026, Google successfully processed sitemap.xml and discovered 11 pages. Keep the verification meta tag. The earlier domain-property instructions remain an optional broader verification method, not a requirement blocking the current setup.
+
+## Secure-intake follow-up
+The earlier “manual review today” and conversion limitations above describe the initial launch. They are now superseded by PRIVATE-INBOX.md: optional secure persistence and an authenticated reviewer inbox are live, and free aggregate counters measure game views, store clicks, DM attempts and saved submissions. Vercel custom events are still not purchased.

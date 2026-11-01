@@ -17,11 +17,14 @@
 - Publishing guide, privacy notice, editorial policy, and eight-week organic growth roadmap written.
 
 ## Remaining
-- Durable server-side submission storage, authenticated admin review, server-side anti-spam and retention controls are NOT implemented. Private X messages remain the functioning intake/review channel, as previously selected by the owner. No claim of database persistence is shown to visitors.
-- Vercel Hobby custom conversion events are unavailable. Outbound clicks, confirmed submissions and newsletter conversions are not measured. Newsletter does not exist.
+- Secure intake is now implemented in a dedicated Free Supabase project, with private persistence, owner email-link authentication, review statuses/notes, export, server validation, signed challenge, quotas and daily 90-day retention. See PRIVATE-INBOX.md.
+- Vercel Hobby custom events remain unavailable, but a separate free aggregate counter now measures game views, store clicks, DM composer attempts and database-confirmed submissions. Newsletter does not exist.
 - GA4 is not installed: Vercel is the selected suitable analytics alternative. Search Console supplies search clicks/impressions/CTR once available.
 - Hands-on reviews, developer interviews, news and game collections must be reported and verified before publication. No filler articles were fabricated.
 - No ad inventory or public media kit metrics. Before commercial sponsorships or advertising, change hosting to a plan that permits commercial operation. Current account remains Hobby, as previously authorized for a personal/noncommercial launch.
 
 ## Validation
 `npm run build`: 11 pages. `npm test`: all three meaningful suites passed (unique metadata/schema/heading structure/sitemap inclusion, internal links, private-message routing and analytics separation). GitHub Actions passed. Live game/article/form/sitemap/robots/social-image routes returned 200; unknown route returned 404.
+
+## Private intake follow-up
+Owner signed in and the review status/notes were verified live. All four disposable test submissions and test event increments were cleaned up. A daily retention job is active. The new protected inbox is /admin; it is not indexable or listed in the sitemap. No paid service was purchased.
