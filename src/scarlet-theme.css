@@ -22,3 +22,6 @@ html body.media-home{background:var(--background);color:var(--foreground);font-f
 @media(max-width:360px){.media-home .media-topbar{padding-inline:16px;gap:9px}.theme-toggle{flex-basis:34px;width:34px}.media-home .media-topbar .menu{font-size:11px;padding-inline:10px}}
 .media-home .story p:not(.eyebrow){color:var(--muted-foreground)}.media-home .glow-card h2 a:hover,.media-home .glow-card h3 a:hover{color:var(--accent-text)}
 .media-home .breadcrumbs{justify-content:flex-start;align-items:center;column-gap:8px;row-gap:7px}.media-home .breadcrumbs a:last-child{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Keep inline editorial links distinguishable without relying on color. */
+.media-credit a{text-decoration:underline;text-underline-offset:3px}

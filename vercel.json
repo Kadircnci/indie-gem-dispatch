@@ -24,6 +24,28 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.indiegemdispatch.com"
+        }
+      ],
+      "destination": "https://indiegemdispatch.com/",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "indie-gem-dispatch.vercel.app"
+        }
+      ],
+      "destination": "https://indiegemdispatch.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

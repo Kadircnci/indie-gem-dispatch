@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://indiegemdispatch.com/sitemap.xml
+Sitemap: https://indiegemdispatch.com/news-sitemap.xml
