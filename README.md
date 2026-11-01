@@ -1,45 +1,21 @@
 # Indie Gem Dispatch
 
-English, responsive, build-free static website. No dependencies, paid APIs, database, tracking scripts or server functions. The only external image is official Fofumia artwork hosted by Steam. Original SVG crystal and chest illustrations are bundled locally; the original brand logo was not available as a usable standalone asset.
+Live: https://indiegemdispatch.com/
 
-## Preview
+A lightweight, static indie-game discovery and editorial site. Preserves the original pixel-art landing page; generates game directories, detail pages, articles, sitemap and metadata from JSON content. Vercel Analytics and sampled Speed Insights are integrated. No database is used. Submissions open a private X composer and are reviewed in X manually.
 
-Run from this folder:
+## Develop and check
 
-```sh
-python3 -m http.server 4173 --directory public
-```
+Node 24; `npm ci`, `npm run build`, `npm test`. Serve `public` with a static server that supports clean `.html` URLs (Vercel does). Build output is committed for portability; always edit `templates`, `src`, or `content` and rebuild.
 
-Open http://localhost:4173.
+## Publishing
 
-## Vercel
+GitHub repository: https://github.com/Kadircnci/indie-gem-dispatch (private). Vercel project: indie-gem-dispatch. Main is production; branches create previews through the connected Git integration. CI builds and validates pages on pushes and pull requests. No environment variables are required for the current static site.
 
-Hobby is restricted to personal, non-commercial projects. The owner confirmed this initial project is personal and non-commercial. Reassess hosting before commercial use: https://vercel.com/docs/limits/fair-use-guidelines
+## Editorial and growth
 
-```sh
-npx vercel@65.9.0 login
-npx vercel@65.9.0 --prod
-```
+See docs/OPERATIONS.md for content workflow, actual measurement coverage, Search Console, review limitations and the 8-week roadmap. Only verified facts are published. Unknowns remain unconfirmed; source-based overviews are distinguished from hands-on reviews.
 
-Use this folder as the project root. Framework: Other. Output directory: public. No build command or environment variables needed. `vercel.json` includes this configuration. Choose your personal Hobby account; do not upgrade to a paid plan.
+## Costs
 
-An alternative static host is Cloudflare Pages: https://www.cloudflare.com/products/pages/. Upload the public folder using Direct Upload; review the current Free plan and terms for the intended use.
-
-## Content and submissions
-
-- Edit public/index.html for text and featured games; public/style.css for design.
-- Each real game must have a verified official source. Fofumia source: https://store.steampowered.com/app/3459570/Fofumia/ (checked November 1, 2026).
-- This is a discovery note, not a hands-on review. No review scores, audience counts or invented news are included.
-- News has an honest empty state until real articles are ready.
-- Submission form validates required fields and HTTP(S) URLs, prepares a private message, offers copy and opens X’s DM composer for @IndieGemHQ (recipient ID 2059724604457771010, verified from its public profile). It does not send automatically or store data. The visitor must sign in and send the private message on X. The receiving account must allow message requests from the visitor. If the prefilled message is missing or a pop-up is blocked, the copy and direct-link fallback remain available.
-- Contact links to https://x.com/IndieGemHQ. No invented email address.
-- No cookies or analytics are added by the application. Hosting providers and externally loaded Steam artwork can receive normal network request data.
-- Canonical URL and sitemap are configured for https://indiegemdispatch.com/. A raster social preview image can be added later.
-
-## Checks performed
-
-JavaScript syntax validation; browser checks for mobile navigation, message preparation, encoded X URL, image loading and horizontal overflow. No X post was sent during testing.
-
-## Live site
-
-https://indiegemdispatch.com/
+No paid service or upgrade was purchased. Vercel Hobby remains suitable only while the project is personal/non-commercial. Reassess before sponsorships or advertising. Custom analytics events and Speed Insights Plus are not enabled by this implementation.
