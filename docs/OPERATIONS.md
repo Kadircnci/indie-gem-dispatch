@@ -36,3 +36,6 @@ Review monthly: index coverage, non-branded impressions, useful game-page visits
 The owner confirmed this initial project is personal/non-commercial. Vercel Hobby is limited to that use. Before sponsorships, advertising or commercial operation, move to suitable hosting or an approved paid plan. No paid plan was purchased. https://vercel.com/docs/limits/fair-use-guidelines
 
 Sponsor flags and editorial disclosure exist, but there are no ad slots or invented audience numbers. A media kit should show only actual measurement periods and verified metrics. Editorial independence and corrections remain visible at /editorial-policy.
+
+## Current Search Console status
+The URL-prefix property https://indiegemdispatch.com/ has now been verified using the owner's logged-in Google account. On November 1, 2026, Google successfully processed sitemap.xml and discovered 11 pages. Keep the verification meta tag. The earlier domain-property instructions remain an optional broader verification method, not a requirement blocking the current setup.
