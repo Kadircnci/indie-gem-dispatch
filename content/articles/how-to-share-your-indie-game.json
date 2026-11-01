@@ -1,0 +1,42 @@
+{
+  "slug": "how-to-share-your-indie-game",
+  "title": "How to share your indie game with Indie Gem Dispatch",
+  "description": "A practical submission checklist: a playable link, a clear pitch, accurate release information and press assets you have permission to share.",
+  "category": "Developer guide",
+  "author": "Indie Gem Dispatch",
+  "published": "2026-11-01",
+  "updated": "2026-11-01",
+  "sponsored": false,
+  "sections": [
+    {
+      "heading": "Start with a link we can open",
+      "paragraphs": [
+        "Send the official Steam or itch.io page rather than a private download attachment. If the game is not publicly playable, say so. A store listing, playable browser version and downloadable demo are different things; label the link accurately."
+      ]
+    },
+    {
+      "heading": "Explain the player\u2019s action",
+      "paragraphs": [
+        "One concrete sentence usually helps more than a list of adjectives. Tell us what players do, what constraint makes it interesting, and where they can try it. Our directory entries for Fofumia and Petaldoku show two different kinds of puzzle games; their official pages are the sources for the facts we list."
+      ]
+    },
+    {
+      "heading": "Separate facts from plans",
+      "paragraphs": [
+        "Include the studio name, supported platforms and current release status. Mark future platforms and launch dates as plans when they are not confirmed. If a demo or trailer is unavailable, leave that field blank rather than promising one."
+      ]
+    },
+    {
+      "heading": "Give us permission to tell the story",
+      "paragraphs": [
+        "Share a press kit only if you control the assets or have permission to distribute them. Tell us how the developer and artists should be credited. Sending a link does not imply permission to re-upload every video or image on it."
+      ]
+    },
+    {
+      "heading": "What happens after a submission",
+      "paragraphs": [
+        "The current submission form prepares a private message to @IndieGemHQ on X. You review and send it there; the site does not store the form. We review messages manually, and submitting does not guarantee coverage. We do not publish games automatically or sell a positive review."
+      ]
+    }
+  ]
+}

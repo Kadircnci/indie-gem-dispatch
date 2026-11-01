@@ -1,0 +1,28 @@
+{
+  "slug": "petaldoku",
+  "title": "Petaldoku: Cozy Puzzle",
+  "developer": "BonartGames",
+  "publisher": null,
+  "genres": [
+    "Puzzle",
+    "Cozy",
+    "Logic"
+  ],
+  "platforms": [
+    "Browser"
+  ],
+  "releaseDate": null,
+  "status": "Released",
+  "demo": null,
+  "description": "A flower-themed logic puzzle playable in your browser. Place flowers across rows, columns and colored regions without letting flowers touch.",
+  "overview": [
+    "Petaldoku\u2019s central rule is easy to state: one flower per row, column and colored region, with no two flowers touching, even diagonally. The official page describes a puzzle experience without timers or lives.",
+    "That makes its rules a useful starting point for players interested in spatial deduction. The developer describes mouse and touch support, as well as color patterns for color-blind players. Browser progress is stored locally, so clearing browser data may remove it. This is a source-based discovery overview, not a hands-on review."
+  ],
+  "store": "https://bonartgames.itch.io/petaldoku",
+  "source": "https://bonartgames.itch.io/petaldoku",
+  "verified": "2026-11-01",
+  "screenshots": [],
+  "trailer": null,
+  "sponsored": false
+}
