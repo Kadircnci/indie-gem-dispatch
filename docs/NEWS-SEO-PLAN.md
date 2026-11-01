@@ -51,3 +51,6 @@ Build, metadata/schema parsing, internal link and private-admin checks passed. L
 - Google Rich Results Test found valid Article and BreadcrumbList items; its optional image warning led to an affiliated-project image addition.
 - News sitemap now shows Successful in Search Console (latest processed snapshot: 1 article).
 - Mobile PageSpeed lab baseline completed through browser UI; all four categories scored 100 in one run. Field Core Web Vitals still lack sufficient data. See SEO-VALIDATION-2026-11-01.md for scope and report URLs.
+
+## Discovery/index follow-up
+Homepage indexing is now confirmed by URL Inspection. Access, release status and play-style filters and a second original guide are live. See DISCOVERY-AND-INDEXING.md for actual observations and remaining scope.
