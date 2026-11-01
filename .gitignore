@@ -5,3 +5,4 @@ node_modules
 .env*
 backend/qa-ids.json
 supabase/.temp
+.build
