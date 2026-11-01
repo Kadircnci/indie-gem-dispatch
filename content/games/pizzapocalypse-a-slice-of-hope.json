@@ -1,0 +1,27 @@
+{
+  "releaseDate": null,
+  "demo": true,
+  "verified": "2026-11-01",
+  "screenshots": [],
+  "trailer": null,
+  "sponsored": false,
+  "slug": "pizzapocalypse-a-slice-of-hope",
+  "title": "Pizzapocalypse: A Slice of Hope",
+  "developer": "Monkey Strike Games",
+  "publisher": "Monkey Strike Games",
+  "genres": [
+    "Platformer",
+    "Adventure"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "status": "Coming soon",
+  "description": "A 3D platformer built around pizza-powered bouncing, swinging and dashing, with a free Steam demo.",
+  "overview": [
+    "The developer has renamed the project from Pizzapocalypse 2 to Pizzapocalypse: A Slice of Hope. Some Steam interfaces still use the former title; the developer\u2019s demo announcement explains that the earlier student project is not required to understand this game.",
+    "The official demo announcement describes a single large level. This is a source-based discovery entry, not a hands-on assessment of movement, performance or difficulty. The full game is still upcoming; use the official store for the latest date."
+  ],
+  "store": "https://store.steampowered.com/app/4021890/",
+  "source": "https://steamcommunity.com/games/4021890/announcements/detail/681891464032028213"
+}

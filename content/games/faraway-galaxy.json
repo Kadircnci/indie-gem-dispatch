@@ -1,0 +1,30 @@
+{
+  "releaseDate": null,
+  "demo": true,
+  "verified": "2026-11-01",
+  "screenshots": [],
+  "trailer": null,
+  "sponsored": false,
+  "slug": "faraway-galaxy",
+  "title": "Faraway Galaxy",
+  "developer": "Astral Reavers",
+  "publisher": "Astral Reavers",
+  "genres": [
+    "Deckbuilder",
+    "Roguelite",
+    "Strategy"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "status": "Planned for 2027",
+  "description": "A tactical roguelite deckbuilder presented as a tabletop science-fiction adventure, with a playable Steam demo.",
+  "overview": [
+    "Astral Reavers frames the adventure around a space-wolf narrator, tactical card battles and decisions between encounters. The official Steam page lists a 2027 release window rather than a specific date.",
+    "A demo is available from the Steam page. Its earlier developer announcement describes one campaign and experimental gamepad support. Experimental support should not be read as a promise of flawless controller or handheld performance; we have not tested it ourselves."
+  ],
+  "store": "https://store.steampowered.com/app/4018980/",
+  "source": "https://store.steampowered.com/app/4018980/"
+}

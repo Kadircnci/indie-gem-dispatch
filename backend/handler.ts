@@ -45,7 +45,7 @@ export async function handler(req:Request):Promise<Response>{
   return reply({id:data,saved:true},201);
  }
  if(action==='event'){
-  if(!allowedEvents.has(b.event)||!['fofumia','petaldoku','all'].includes(b.slug))return reply({error:'Invalid event'},400);
+  if(!allowedEvents.has(b.event)||!['fofumia','petaldoku','pizzapocalypse-a-slice-of-hope','faraway-galaxy','all'].includes(b.slug))return reply({error:'Invalid event'},400);
   const {data,error}=await db.rpc('igd_record_event',{ip,ename:b.event,eslug:b.slug});if(error)throw error;return reply({accepted:!!data},data?200:429);
  }
  if(['admin_list','admin_update','admin_metrics','admin_export'].includes(action)){

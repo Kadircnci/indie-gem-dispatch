@@ -35,5 +35,5 @@ if(secure){
  });
 }
 document.querySelectorAll('[data-outbound]').forEach(link=>link.addEventListener('click',()=>track('store_click',link.dataset.outbound)));
-const slug=location.pathname.match(/^\/games\/(fofumia|petaldoku)\/?$/)?.[1];if(slug)track('game_view',slug);
+const slug=location.pathname.match(/^\/games\/(fofumia|petaldoku|pizzapocalypse-a-slice-of-hope|faraway-galaxy)\/?$/)?.[1];if(slug)track('game_view',slug);
 window.addEventListener('igd:dm-open',()=>track('dm_open')); 
