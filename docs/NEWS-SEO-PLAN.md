@@ -44,3 +44,10 @@ The supplied SEOptimer article returned 403 in the web reader. Ahrefs and Windso
 
 ## Verification result for this deployment
 Build, metadata/schema parsing, internal link and private-admin checks passed. Live /news, first news page, /feed.xml and /news-sitemap.xml returned 200; both XML feeds parsed successfully. GitHub CI passed. Browser inspection confirmed the article's visible affiliated-project disclosure. The PageSpeed API attempt returned a quota-exceeded error, so no mobile score or completed performance audit is claimed. News sitemap submission was initiated in Search Console; Google's processing is a separate external step.
+
+## Follow-up completed
+- Verified source watchlist added in SOURCE-WATCHLIST.md.
+- One independent developer-update report and two independent game entries added (4 games total, 2 news reports total).
+- Google Rich Results Test found valid Article and BreadcrumbList items; its optional image warning led to an affiliated-project image addition.
+- News sitemap now shows Successful in Search Console (latest processed snapshot: 1 article).
+- Mobile PageSpeed lab baseline completed through browser UI; all four categories scored 100 in one run. Field Core Web Vitals still lack sufficient data. See SEO-VALIDATION-2026-11-01.md for scope and report URLs.
