@@ -1,5 +1,7 @@
 # Implementation status — November 1, 2026
 
+Latest post-CMS audit and live Google observations: [SEO-AUDIT-2026-11-01.md](SEO-AUDIT-2026-11-01.md). Older counts and lab runs below are historical snapshots.
+
 ## Completed
 - Existing visual identity and landing-page content retained.
 - Private GitHub repository connected to Vercel; main production and branch previews verified.

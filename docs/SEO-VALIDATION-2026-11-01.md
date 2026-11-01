@@ -1,5 +1,7 @@
 # Observed Google checks — November 1, 2026
 
+Latest post-CMS audit and live Google observations: [SEO-AUDIT-2026-11-01.md](SEO-AUDIT-2026-11-01.md). Older counts and lab runs below are historical snapshots.
+
 ## Mobile PageSpeed lab baseline
 Report: https://pagespeed.web.dev/analysis/https-indiegemdispatch-com/r0yu28lm2q?form_factor=mobile
 Captured at 19:54 GMT+3, emulated Moto G Power, slow 4G, Lighthouse 13.6.0, first load. This is one homepage lab run from before the latest editorial update, not a field-data assessment or a ranking result.
