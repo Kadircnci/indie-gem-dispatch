@@ -9,7 +9,7 @@
 
 ## Actual Google index observations
 The homepage URL inspection explicitly reported “URL is on Google” and “Page is indexed.” This is a confirmed homepage result, not a statement about the entire site or its rankings.
-The newly published Pizzapocalypse news URL reported unknown/not indexed with no recorded crawl. An indexing request was initiated; completion/result must be checked separately. Its live page is public, internally linked and in both appropriate sitemaps. Requesting indexing is not a ranking guarantee.
+The newly published Pizzapocalypse news URL reported unknown/not indexed with no recorded crawl. The indexing request failed with a Google reCAPTCHA connection error; it was not confirmed as submitted. Retry later, without claiming that Google accepted it. Its live page is public, internally linked and in both appropriate sitemaps. Requesting indexing is not a ranking guarantee.
 
 ## Still outstanding
 - Catalogue expansion from four to ten thoroughly researched games; no bulk filler added just to meet the number.
