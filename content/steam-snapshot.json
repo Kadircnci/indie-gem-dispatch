@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-02T09:46:41.637Z",
+  "updatedAt": "2026-11-02T15:44:26.331Z",
   "apps": {
     "3459570": {
       "appid": "3459570",
-      "checkedAt": "2026-11-02T09:46:41.234Z",
+      "checkedAt": "2026-11-02T15:44:26.179Z",
       "details": {
         "appid": "3459570",
         "name": "Fofumia",
@@ -28,7 +28,7 @@
         "demoIds": [],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/a524de7d6973216f2f95e4c6df0644d0a8a59435/header.jpg?t=1789093194",
         "url": "https://store.steampowered.com/app/3459570/",
-        "checkedAt": "2026-11-02T09:46:41.234Z"
+        "checkedAt": "2026-11-02T15:44:26.178Z"
       },
       "news": [],
       "reviews": {
@@ -42,7 +42,7 @@
     },
     "4018980": {
       "appid": "4018980",
-      "checkedAt": "2026-11-02T09:46:40.846Z",
+      "checkedAt": "2026-11-02T15:44:26.034Z",
       "details": {
         "appid": "4018980",
         "name": "Faraway Galaxy",
@@ -72,7 +72,7 @@
         ],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/5e28e953c36a4620b370988dac54a26718c1dc46/header.jpg?t=1792845223",
         "url": "https://store.steampowered.com/app/4018980/",
-        "checkedAt": "2026-11-02T09:46:40.845Z"
+        "checkedAt": "2026-11-02T15:44:26.033Z"
       },
       "news": [],
       "reviews": {
@@ -86,7 +86,7 @@
     },
     "4021890": {
       "appid": "4021890",
-      "checkedAt": "2026-11-02T09:46:41.637Z",
+      "checkedAt": "2026-11-02T15:44:26.331Z",
       "details": {
         "appid": "4021890",
         "name": "Pizzapocalypse 2",
@@ -115,7 +115,7 @@
         ],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/146041ad927f6aaad5e1e8d7f18a6821ffa13e40/header.jpg?t=1793396243",
         "url": "https://store.steampowered.com/app/4021890/",
-        "checkedAt": "2026-11-02T09:46:41.637Z"
+        "checkedAt": "2026-11-02T15:44:26.331Z"
       },
       "news": [],
       "reviews": {
