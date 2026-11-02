@@ -31,6 +31,7 @@ if(secure){
    const data=await api({action:'submit',...verification,game:value('game'),studio:value('studio'),email:value('email'),url:value('link'),genre:value('genre'),description:value('pitch'),release_status:value('release'),trailer:value('trailer'),press:value('press'),website:value('website'),consent:true});
    feedback.textContent=`Saved privately. Reference: ${data.id}. Our editor will review your submission; this does not guarantee coverage.`;
    secure.textContent='Submission saved';secure.dataset.saved='true';
+   window.dispatchEvent(new Event('igd:submission-saved'));
   }catch(error){feedback.textContent=error.message;secure.disabled=false;}
  });
 }
