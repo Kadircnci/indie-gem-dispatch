@@ -1,0 +1,42 @@
+{
+  "slug": "foamgrave",
+  "title": "FOAMGRAVE",
+  "developer": "TriadPixel",
+  "publisher": "TriadPixel",
+  "genres": [
+    "Survival",
+    "Adventure",
+    "Action"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": null,
+  "description": "TriadPixel’s upcoming survival game revolves around boats, storms, pirates and other players. Its Steam listing currently says Coming soon.",
+  "overview": [
+    "FOAMGRAVE is TriadPixel’s upcoming ocean-survival project. Its official pitch places boats at the centre of exploration, resource gathering and encounters with pirates and other players.",
+    "The Steam page currently lists Coming soon. No playable demo was returned by Steam when we checked, and this entry does not treat the project’s Early Access plans as a released build."
+  ],
+  "store": "https://store.steampowered.com/app/4593930/",
+  "source": "https://store.steampowered.com/app/4593930/",
+  "verified": "2026-11-02",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/056b96d7c15ee88906bbf46aa9ab739a7fe72565/ss_056b96d7c15ee88906bbf46aa9ab739a7fe72565.1920x1080.jpg?t=1793554371",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/71e00862037290de74308a0bed32139bfa57efb1/ss_71e00862037290de74308a0bed32139bfa57efb1.1920x1080.jpg?t=1793554371",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/0496b1ae950cda03785f47c9d385b7d23aa4b653/ss_0496b1ae950cda03785f47c9d385b7d23aa4b653.1920x1080.jpg?t=1793554371",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/989114be4e09f87535b56f3655a6cd33a04bb5e8/ss_989114be4e09f87535b56f3655a6cd33a04bb5e8.1920x1080.jpg?t=1793554371"
+  ],
+  "trailer": "https://video.akamai.steamstatic.com/store_trailers/4593930/173216964/b5ede96e4d463b70f35b1fbe44bb2c22fcc3e04f/1793543335/hls_264_master.m3u8?t=1793549738",
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "playStyles": [
+    "Single-player",
+    "Online co-op",
+    "Online PvP"
+  ],
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/60f98265dda975bbcb119a0cc0cc09f3cc299485/header.jpg?t=1793554371",
+  "cardImageAlt": "FOAMGRAVE official Steam artwork"
+}

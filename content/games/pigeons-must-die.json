@@ -1,0 +1,41 @@
+{
+  "slug": "pigeons-must-die",
+  "title": "Pigeons Must Die!",
+  "developer": "Decaf Bagel Games",
+  "publisher": "Decaf Bagel Games",
+  "genres": [
+    "Roguelite",
+    "Action",
+    "Bullet heaven"
+  ],
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "Decaf Bagel Games has a playable demo for Pigeons Must Die, an arena roguelite built around automatic weapons and a pigeon-infested subway.",
+  "overview": [
+    "Pigeons Must Die! is Decaf Bagel Games’ single-player arena roguelite. Players move through pigeon swarms while weapons attack automatically, then use earned Feathers to shape their arsenal.",
+    "The official Steam listing includes a demo, while the full game remains Coming soon. This source-based entry does not score the game or claim a tested build."
+  ],
+  "store": "https://store.steampowered.com/app/5122770/",
+  "source": "https://store.steampowered.com/app/5122770/",
+  "verified": "2026-11-02",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/de225199aeb68b44c9baf04f38fc8d1050b6008a/ss_de225199aeb68b44c9baf04f38fc8d1050b6008a.1920x1080.jpg?t=1792478580",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/368bad3c0679adb29aa72c438b5a15d6ac361ff9/ss_368bad3c0679adb29aa72c438b5a15d6ac361ff9.1920x1080.jpg?t=1792478580",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/a5093f0d173bb6c0f83469833e6a0780de876a76/ss_a5093f0d173bb6c0f83469833e6a0780de876a76.1920x1080.jpg?t=1792478580",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/35336a556a9c845130d81a708f34be0bd5ab9ee5/ss_35336a556a9c845130d81a708f34be0bd5ab9ee5.1920x1080.jpg?t=1792478580"
+  ],
+  "trailer": "https://video.akamai.steamstatic.com/store_trailers/5122770/350934720/a5c0d76a8567e5b6ff30153708fb06f75d7a9c97/1791314189/hls_264_master.m3u8?t=1791330379",
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "playStyles": [
+    "Single-player"
+  ],
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/4bce41c11d4640db23f6abf47e42be087bdd0bbc/header.jpg?t=1792478580",
+  "cardImageAlt": "Pigeons Must Die! official Steam artwork"
+}

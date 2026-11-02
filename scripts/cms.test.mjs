@@ -4,3 +4,9 @@ test('current sourced documents pass publishing validation',()=>{for(const [kind
 test('publishing rejects unsafe URLs, future dates, missing game links and undisclosed sponsorship',()=>{for(const p of [{...sample,source:'javascript:alert(1)'},{...sample,published:'2099-01-01T00:00:00Z'},{...sample,game:'not-published'},{...sample,sponsored:true,disclosure:''},{...sample,privateNotes:'must not enter public snapshots'}])assert.ok(contentErrors('news',p,{publish:true,gameSlugs:slugs}).length);});
 test('settings cannot select missing games or accept malformed options',()=>{assert.ok(settingsErrors({tagline:'Hello',homeHeading:'Games',siteDescription:'Source-based stories',submissionsOpen:'yes',featuredGameSlugs:['missing']},slugs).length>=2);});
 test('admin remains a gated shell, contains no private seed content or server secrets',()=>{const html=fs.readFileSync('public/admin.html','utf8');assert.match(html,/noindex,nofollow/);assert.ok(html.includes('id="console-app" hidden'));assert.ok(!html.includes('Pizzapocalypse demo V1.1'));const code=fs.readFileSync('public/admin.js','utf8');assert.ok(!code.includes('SUPABASE_SERVICE_ROLE_KEY'));assert.ok(!code.includes('api.vercel.com/v1/integrations/deploy'));});
+test('upcoming games may list future releases while editorial and verification dates stay factual',()=>{
+ const game=games[0],future='2099-01-01';
+ assert.deepEqual(contentErrors('game',{...game,releaseState:'Upcoming',releaseDate:future},{publish:true,hasArtwork:true}),[]);
+ assert.ok(contentErrors('game',{...game,releaseState:'Released',releaseDate:future},{publish:true,hasArtwork:true}).length);
+ assert.ok(contentErrors('game',{...game,releaseState:'Upcoming',releaseDate:future,verified:future},{publish:true,hasArtwork:true}).length);
+});

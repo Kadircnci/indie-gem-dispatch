@@ -20,5 +20,33 @@
     "src": "/assets/petaldoku.png",
     "alt": "Petaldoku official flower puzzle artwork",
     "source": "https://bonartgames.itch.io/petaldoku"
+  },
+  "stick-wars-the-laneborn": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1793195396",
+    "alt": "Stick Wars: The Laneborn official Steam artwork",
+    "source": "https://store.steampowered.com/app/4854590/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/cbb1d7d4082b7210a098ba84269ec4b7e1594723/ss_cbb1d7d4082b7210a098ba84269ec4b7e1594723.1920x1080.jpg?t=1793195396",
+    "articleImageAlt": "Stick Wars: The Laneborn official gameplay screenshot"
+  },
+  "netherwake": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/c7d95c8d8c7655c520125cdb51b582ff0012627b/header.jpg?t=1792824128",
+    "alt": "Netherwake official Steam artwork",
+    "source": "https://store.steampowered.com/app/3652920/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/27fc4457ee7fed60d8be223e86cb902dd44a9e51/ss_27fc4457ee7fed60d8be223e86cb902dd44a9e51.1920x1080.jpg?t=1792824128",
+    "articleImageAlt": "Netherwake official gameplay screenshot"
+  },
+  "foamgrave": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/60f98265dda975bbcb119a0cc0cc09f3cc299485/header.jpg?t=1793554371",
+    "alt": "FOAMGRAVE official Steam artwork",
+    "source": "https://store.steampowered.com/app/4593930/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/056b96d7c15ee88906bbf46aa9ab739a7fe72565/ss_056b96d7c15ee88906bbf46aa9ab739a7fe72565.1920x1080.jpg?t=1793554371",
+    "articleImageAlt": "FOAMGRAVE official gameplay screenshot"
+  },
+  "pigeons-must-die": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/4bce41c11d4640db23f6abf47e42be087bdd0bbc/header.jpg?t=1792478580",
+    "alt": "Pigeons Must Die! official Steam artwork",
+    "source": "https://store.steampowered.com/app/5122770/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/a5093f0d173bb6c0f83469833e6a0780de876a76/ss_a5093f0d173bb6c0f83469833e6a0780de876a76.1920x1080.jpg?t=1792478580",
+    "articleImageAlt": "Pigeons Must Die! official gameplay screenshot"
   }
 }

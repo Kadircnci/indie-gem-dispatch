@@ -1,0 +1,38 @@
+{
+  "slug": "foamgrave-developer-spotlight",
+  "title": "FOAMGRAVE puts a boat at the centre of its ocean-survival plans",
+  "homeTitle": "FOAMGRAVE: survival in a world without land",
+  "description": "TriadPixel’s upcoming survival game revolves around boats, storms, pirates and other players. Its Steam listing currently says Coming soon.",
+  "author": "Indie Gem Dispatch Editorial",
+  "published": "2026-11-02T16:16:21.696Z",
+  "updated": "2026-11-02T16:16:21.696Z",
+  "game": "foamgrave",
+  "source": "https://x.com/FOAMGRAVE_STEAM/status/2117064305388716443",
+  "sourceDate": "2026-11-02T01:20:38.214Z",
+  "sections": [
+    {
+      "heading": "The boat is the starting point",
+      "paragraphs": [
+        "FOAMGRAVE’s developer account has shared an ocean-survival pitch with Indie Gem Dispatch: a flooded world, a boat and danger from storms, pirates and other players. The official Steam page identifies TriadPixel as the developer and publisher.",
+        "The distinction is the setting’s dependence on water. Instead of treating a vessel as transport between familiar land bases, the premise makes it central to exploration and survival. That gives readers a clear question to follow as development progresses: what can players do aboard, and what happens when a voyage goes wrong?"
+      ]
+    },
+    {
+      "heading": "Watch the plans, check the availability",
+      "paragraphs": [
+        "Steam currently labels FOAMGRAVE Coming soon. The page describes planned Early Access development, but that should not be read as confirmation that the game is already available. We did not find a demo listing in the store API response used for this report.",
+        "Multiplayer ambitions are also something to verify against each released build. An announced feature set does not establish how servers, progression or combat will work in practice. The official trailer is a preview of the developer’s presentation, not an independent performance test."
+      ]
+    },
+    {
+      "heading": "What readers can do now",
+      "paragraphs": [
+        "The current next step is to inspect the official Steam page, watch the developer footage and wishlist the game if the premise fits your interests. Our game profile collects the source links and dated store information.",
+        "We have not played FOAMGRAVE. This is an introduction based on the developer’s reply and public store materials, with screenshots and a trailer credited to their rights holders. We will distinguish confirmed playable releases from future plans in subsequent coverage."
+      ]
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/056b96d7c15ee88906bbf46aa9ab739a7fe72565/ss_056b96d7c15ee88906bbf46aa9ab739a7fe72565.1920x1080.jpg?t=1793554371",
+  "imageAlt": "FOAMGRAVE official gameplay screenshot",
+  "sponsored": false
+}

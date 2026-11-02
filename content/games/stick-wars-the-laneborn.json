@@ -1,0 +1,42 @@
+{
+  "slug": "stick-wars-the-laneborn",
+  "title": "Stick Wars: The Laneborn",
+  "developer": "SeeGrid",
+  "publisher": "SeeGrid",
+  "genres": [
+    "Strategy",
+    "Lane strategy",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "releaseDate": "2027-03-31",
+  "status": "Coming soon",
+  "demo": true,
+  "description": "SeeGrid’s stickman strategy game offers three campaign stages and online 1v1 in its Steam demo, ahead of a planned March 2027 release.",
+  "overview": [
+    "SeeGrid’s strategy game splits battles across three lanes. Spending gold, choosing deployments and upgrading structures shape the push toward the opposing base. The Steam demo includes three campaign levels and online 1v1.",
+    "The full game is planned for March 31, 2027. Its developer lists additional systems as work in progress, so those should be treated as plans rather than features already available. This profile is based on official materials, not hands-on testing."
+  ],
+  "store": "https://store.steampowered.com/app/4854590/",
+  "source": "https://store.steampowered.com/app/4854590/",
+  "verified": "2026-11-02",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/cbb1d7d4082b7210a098ba84269ec4b7e1594723/ss_cbb1d7d4082b7210a098ba84269ec4b7e1594723.1920x1080.jpg?t=1793195396",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/dff99620a17ffd20e0756a35e1ed4e4a1006ef69/ss_dff99620a17ffd20e0756a35e1ed4e4a1006ef69.1920x1080.jpg?t=1793195396",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/025e125393a535a4760f972ea5cf6e6686c8191b/ss_025e125393a535a4760f972ea5cf6e6686c8191b.1920x1080.jpg?t=1793195396",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/45157fc63ee21337c11a0cd24c70b66a0854332b/ss_45157fc63ee21337c11a0cd24c70b66a0854332b.1920x1080.jpg?t=1793195396"
+  ],
+  "trailer": "https://video.akamai.steamstatic.com/store_trailers/4854590/2136435924/2e7ff0c32687743066a73af6c6232062e5fed0e3/1792507865/hls_264_master.m3u8?t=1792509911",
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "playStyles": [
+    "Single-player",
+    "Online PvP"
+  ],
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1793195396",
+  "cardImageAlt": "Stick Wars: The Laneborn official Steam artwork"
+}

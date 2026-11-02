@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-02T15:51:45.948Z",
+  "updatedAt": "2026-11-02T16:16:24.694Z",
   "apps": {
     "3459570": {
       "appid": "3459570",
-      "checkedAt": "2026-11-02T15:51:45.620Z",
+      "checkedAt": "2026-11-02T16:16:23.053Z",
       "details": {
         "appid": "3459570",
         "name": "Fofumia",
@@ -27,8 +27,38 @@
         "free": false,
         "demoIds": [],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/a524de7d6973216f2f95e4c6df0644d0a8a59435/header.jpg?t=1789093194",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/b1a10e9ae7fa8070777a6d2faf105d85c82dac5d/ss_b1a10e9ae7fa8070777a6d2faf105d85c82dac5d.1920x1080.jpg?t=1789093194",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/b1a10e9ae7fa8070777a6d2faf105d85c82dac5d/ss_b1a10e9ae7fa8070777a6d2faf105d85c82dac5d.600x338.jpg?t=1789093194"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/f52e58da4a35f9d45ed5b7abdc597e5d408d14ba/ss_f52e58da4a35f9d45ed5b7abdc597e5d408d14ba.1920x1080.jpg?t=1789093194",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/f52e58da4a35f9d45ed5b7abdc597e5d408d14ba/ss_f52e58da4a35f9d45ed5b7abdc597e5d408d14ba.600x338.jpg?t=1789093194"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/a8171c98639b99aec4341ccc916e302597588623/ss_a8171c98639b99aec4341ccc916e302597588623.1920x1080.jpg?t=1789093194",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/a8171c98639b99aec4341ccc916e302597588623/ss_a8171c98639b99aec4341ccc916e302597588623.600x338.jpg?t=1789093194"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/c1197cefb4fa9cdcb84c8b86203760aeba35038b/ss_c1197cefb4fa9cdcb84c8b86203760aeba35038b.1920x1080.jpg?t=1789093194",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/c1197cefb4fa9cdcb84c8b86203760aeba35038b/ss_c1197cefb4fa9cdcb84c8b86203760aeba35038b.600x338.jpg?t=1789093194"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/62aa2892ad6f5054886fb78bc68e0487970ddd0c/ss_62aa2892ad6f5054886fb78bc68e0487970ddd0c.1920x1080.jpg?t=1789093194",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/62aa2892ad6f5054886fb78bc68e0487970ddd0c/ss_62aa2892ad6f5054886fb78bc68e0487970ddd0c.600x338.jpg?t=1789093194"
+          }
+        ],
+        "movies": [
+          {
+            "name": "NewVideo_EN",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257391816/603198a706f4adf0b5848355297aca492209252a/movie_600x337.jpg?t=1785872969",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/3459570/849829435/34ae2afd6f24acbcfa977f41f837a9a31d0da22b/1788449193/hls_264_master.m3u8?t=1785872969",
+            "mp4": null
+          }
+        ],
         "url": "https://store.steampowered.com/app/3459570/",
-        "checkedAt": "2026-11-02T15:51:45.619Z"
+        "checkedAt": "2026-11-02T16:16:23.053Z"
       },
       "news": [
         {
@@ -71,9 +101,116 @@
       },
       "errors": []
     },
+    "3652920": {
+      "appid": "3652920",
+      "checkedAt": "2026-11-02T16:16:23.418Z",
+      "details": {
+        "appid": "3652920",
+        "name": "Netherwake",
+        "type": "game",
+        "description": "Netherwake is a story-driven first-person psychological horror game. Explore a town consumed by unnatural fog and a facility beneath the mountain. Hide from deadly anomalies, solve environmental puzzles, and uncover what happened before they find you.",
+        "developers": [
+          "NALYCAN"
+        ],
+        "publishers": [
+          "NALYCAN"
+        ],
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": true,
+        "releaseText": "Nov 12, 2026",
+        "free": false,
+        "demoIds": [
+          "4592210"
+        ],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/c7d95c8d8c7655c520125cdb51b582ff0012627b/header.jpg?t=1792824128",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/27fc4457ee7fed60d8be223e86cb902dd44a9e51/ss_27fc4457ee7fed60d8be223e86cb902dd44a9e51.1920x1080.jpg?t=1792824128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/27fc4457ee7fed60d8be223e86cb902dd44a9e51/ss_27fc4457ee7fed60d8be223e86cb902dd44a9e51.600x338.jpg?t=1792824128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/1804842f09fbb1902dcc31693201c15185f8b845/ss_1804842f09fbb1902dcc31693201c15185f8b845.1920x1080.jpg?t=1792824128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/1804842f09fbb1902dcc31693201c15185f8b845/ss_1804842f09fbb1902dcc31693201c15185f8b845.600x338.jpg?t=1792824128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/e91ac98c2f3ae0ce9f1cae38fd442dc1e6f2c945/ss_e91ac98c2f3ae0ce9f1cae38fd442dc1e6f2c945.1920x1080.jpg?t=1792824128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/e91ac98c2f3ae0ce9f1cae38fd442dc1e6f2c945/ss_e91ac98c2f3ae0ce9f1cae38fd442dc1e6f2c945.600x338.jpg?t=1792824128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/630892f35dd3f198386890bd9870237a91fca701/ss_630892f35dd3f198386890bd9870237a91fca701.1920x1080.jpg?t=1792824128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/630892f35dd3f198386890bd9870237a91fca701/ss_630892f35dd3f198386890bd9870237a91fca701.600x338.jpg?t=1792824128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/b3177183461c685d3a848ef384873c9c99b567e7/ss_b3177183461c685d3a848ef384873c9c99b567e7.1920x1080.jpg?t=1792824128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/b3177183461c685d3a848ef384873c9c99b567e7/ss_b3177183461c685d3a848ef384873c9c99b567e7.600x338.jpg?t=1792824128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/1393092ff5fa4ac49d2c002641f1f5558ed317a0/ss_1393092ff5fa4ac49d2c002641f1f5558ed317a0.1920x1080.jpg?t=1792824128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/1393092ff5fa4ac49d2c002641f1f5558ed317a0/ss_1393092ff5fa4ac49d2c002641f1f5558ed317a0.600x338.jpg?t=1792824128"
+          }
+        ],
+        "movies": [
+          {
+            "name": "GAMEPLAY TRAILER 1",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257313575/a19218919b8a9242272d81c3098ae4770e02a797/movie_600x337.jpg?t=1776903366",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/3652920/1956223473/411334a6d7748e5e07d54e035f2404b2675c5812/1775163463/hls_264_master.m3u8?t=1776903366",
+            "mp4": null
+          },
+          {
+            "name": "GAMEPLAY TRAILER 2",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257324595/44413fd396a28bdd8b51cce06acee31d231377d2/movie_600x337.jpg?t=1776903365",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/3652920/890316505/28691a96a3dc4ebbf5bd386009e478c8cb248590/1776902595/hls_264_master.m3u8?t=1776903365",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/3652920/",
+        "checkedAt": "2026-11-02T16:16:23.418Z"
+      },
+      "news": [
+        {
+          "id": "1847286114039153",
+          "title": "NETHERWAKE SCREAM V",
+          "date": "2026-10-24T08:52:30.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847286114039153"
+        },
+        {
+          "id": "1842212951301325",
+          "title": "Netherwake Demo Version 2.0 Is Out Now - Meet the Voice of Henry",
+          "date": "2026-08-27T21:09:19.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1842212951301325"
+        },
+        {
+          "id": "1828894815560530",
+          "title": "The Netherwake release date has been set!",
+          "date": "2026-04-03T14:46:01.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1828894815560530"
+        },
+        {
+          "id": "1828894815560416",
+          "title": "Netherwake is participating in Steamfest!",
+          "date": "2026-04-03T14:03:47.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1828894815560416"
+        }
+      ],
+      "reviews": {
+        "total": 0,
+        "positive": 0,
+        "negative": 0,
+        "label": "No user reviews",
+        "scope": "All languages; Steam purchases; off-topic activity filtered"
+      },
+      "errors": []
+    },
     "4018980": {
       "appid": "4018980",
-      "checkedAt": "2026-11-02T15:51:45.248Z",
+      "checkedAt": "2026-11-02T16:16:22.487Z",
       "details": {
         "appid": "4018980",
         "name": "Faraway Galaxy",
@@ -102,8 +239,44 @@
           "5346240"
         ],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/5e28e953c36a4620b370988dac54a26718c1dc46/header.jpg?t=1792845223",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/79de416b87d9a4ac4d3e22186a84483bd0787ecd/ss_79de416b87d9a4ac4d3e22186a84483bd0787ecd.1920x1080.jpg?t=1792845223",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/79de416b87d9a4ac4d3e22186a84483bd0787ecd/ss_79de416b87d9a4ac4d3e22186a84483bd0787ecd.600x338.jpg?t=1792845223"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/114c2762b362276ab615923291293f554b076130/ss_114c2762b362276ab615923291293f554b076130.1920x1080.jpg?t=1792845223",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/114c2762b362276ab615923291293f554b076130/ss_114c2762b362276ab615923291293f554b076130.600x338.jpg?t=1792845223"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/833af56edd9ab97406c90d48ce901bacdb004203/ss_833af56edd9ab97406c90d48ce901bacdb004203.1920x1080.jpg?t=1792845223",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/833af56edd9ab97406c90d48ce901bacdb004203/ss_833af56edd9ab97406c90d48ce901bacdb004203.600x338.jpg?t=1792845223"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/3188a2b61cbfba82999f243e85930ad1fcc6fb5d/ss_3188a2b61cbfba82999f243e85930ad1fcc6fb5d.1920x1080.jpg?t=1792845223",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/3188a2b61cbfba82999f243e85930ad1fcc6fb5d/ss_3188a2b61cbfba82999f243e85930ad1fcc6fb5d.600x338.jpg?t=1792845223"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/a88562e3b818b89e573dc17c45a50fd036924ba2/ss_a88562e3b818b89e573dc17c45a50fd036924ba2.1920x1080.jpg?t=1792845223",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/a88562e3b818b89e573dc17c45a50fd036924ba2/ss_a88562e3b818b89e573dc17c45a50fd036924ba2.600x338.jpg?t=1792845223"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Faraway Galaxy — Official Gameplay Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257465806/07f85e5eedfd5efc683fd813081d01baea70b977/movie_600x337.jpg?t=1792242986",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4018980/409522789/b48f7d01dac2f87874e400fbdf4012ea461bbe8d/1792242630/hls_264_master.m3u8?t=1792242986",
+            "mp4": null
+          },
+          {
+            "name": "Faraway Galaxy: announce teaser",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404242/b563386f8cd99281946ef4aca562e07c803ee7cd/movie_600x337.jpg?t=1788356684",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4018980/1057615520/410c59ed669ff1b0d11b665e887060b50e279eb7/1788355981/hls_264_master.m3u8?t=1788356684",
+            "mp4": null
+          }
+        ],
         "url": "https://store.steampowered.com/app/4018980/",
-        "checkedAt": "2026-11-02T15:51:45.247Z"
+        "checkedAt": "2026-11-02T16:16:22.487Z"
       },
       "news": [
         {
@@ -130,7 +303,7 @@
     },
     "4021890": {
       "appid": "4021890",
-      "checkedAt": "2026-11-02T15:51:45.948Z",
+      "checkedAt": "2026-11-02T16:16:24.395Z",
       "details": {
         "appid": "4021890",
         "name": "Pizzapocalypse 2",
@@ -158,8 +331,42 @@
           "4344930"
         ],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/146041ad927f6aaad5e1e8d7f18a6821ffa13e40/header.jpg?t=1793396243",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/f3b66f7f9445a8c671273b3f3ce98ffa29e1fe7b/ss_f3b66f7f9445a8c671273b3f3ce98ffa29e1fe7b.1920x1080.jpg?t=1793396243",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/f3b66f7f9445a8c671273b3f3ce98ffa29e1fe7b/ss_f3b66f7f9445a8c671273b3f3ce98ffa29e1fe7b.600x338.jpg?t=1793396243"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/c67332b9b8e134b3272be9f66f92552604765903/ss_c67332b9b8e134b3272be9f66f92552604765903.1920x1080.jpg?t=1793396243",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/c67332b9b8e134b3272be9f66f92552604765903/ss_c67332b9b8e134b3272be9f66f92552604765903.600x338.jpg?t=1793396243"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/d39e5fc7a45631da662a77b24e061be05e25d137/ss_d39e5fc7a45631da662a77b24e061be05e25d137.1920x1080.jpg?t=1793396243",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/d39e5fc7a45631da662a77b24e061be05e25d137/ss_d39e5fc7a45631da662a77b24e061be05e25d137.600x338.jpg?t=1793396243"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/807e8fc1b2cfd26e8c179773361782c13891c097/ss_807e8fc1b2cfd26e8c179773361782c13891c097.1920x1080.jpg?t=1793396243",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/807e8fc1b2cfd26e8c179773361782c13891c097/ss_807e8fc1b2cfd26e8c179773361782c13891c097.600x338.jpg?t=1793396243"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/7fcbc63163fcfda8326a4bfb0c0af272884bf17e/ss_7fcbc63163fcfda8326a4bfb0c0af272884bf17e.1920x1080.jpg?t=1793396243",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/7fcbc63163fcfda8326a4bfb0c0af272884bf17e/ss_7fcbc63163fcfda8326a4bfb0c0af272884bf17e.600x338.jpg?t=1793396243"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/07cdcdc7f04308db94e8576eddac357a65661da5/ss_07cdcdc7f04308db94e8576eddac357a65661da5.1920x1080.jpg?t=1793396243",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/07cdcdc7f04308db94e8576eddac357a65661da5/ss_07cdcdc7f04308db94e8576eddac357a65661da5.600x338.jpg?t=1793396243"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Pizzapocalypse 2: A Slice of Hope - Gameplay Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257239462/793f0eb11e7cef325691322626d8b302ec5a260d/movie_600x337.jpg?t=1793309734",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4021890/1715025416/e0bd5031ede586840af86e30ec6ac3cbf4414cca/1775154943/hls_264_master.m3u8?t=1793309734",
+            "mp4": null
+          }
+        ],
         "url": "https://store.steampowered.com/app/4021890/",
-        "checkedAt": "2026-11-02T15:51:45.948Z"
+        "checkedAt": "2026-11-02T16:16:24.395Z"
       },
       "news": [
         {
@@ -187,6 +394,287 @@
           "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1825093633182327"
         }
       ],
+      "reviews": {
+        "total": 0,
+        "positive": 0,
+        "negative": 0,
+        "label": "No user reviews",
+        "scope": "All languages; Steam purchases; off-topic activity filtered"
+      },
+      "errors": []
+    },
+    "4593930": {
+      "appid": "4593930",
+      "checkedAt": "2026-11-02T16:16:22.793Z",
+      "details": {
+        "appid": "4593930",
+        "name": "FOAMGRAVE",
+        "type": "game",
+        "description": "The seas swallowed the world. Captain your boat and survive an open ocean of storms, pirates, and other players. Trade, mine, craft, and rebuild your vessel. In full loot PvP, everything you carry can sink with you. There is no land. No safety. Only the water.",
+        "developers": [
+          "TriadPixel"
+        ],
+        "publishers": [
+          "TriadPixel"
+        ],
+        "genres": [
+          "Action",
+          "Adventure",
+          "Early Access"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": true,
+        "releaseText": "Coming soon",
+        "free": false,
+        "demoIds": [],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/60f98265dda975bbcb119a0cc0cc09f3cc299485/header.jpg?t=1793554371",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/056b96d7c15ee88906bbf46aa9ab739a7fe72565/ss_056b96d7c15ee88906bbf46aa9ab739a7fe72565.1920x1080.jpg?t=1793554371",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/056b96d7c15ee88906bbf46aa9ab739a7fe72565/ss_056b96d7c15ee88906bbf46aa9ab739a7fe72565.600x338.jpg?t=1793554371"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/71e00862037290de74308a0bed32139bfa57efb1/ss_71e00862037290de74308a0bed32139bfa57efb1.1920x1080.jpg?t=1793554371",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/71e00862037290de74308a0bed32139bfa57efb1/ss_71e00862037290de74308a0bed32139bfa57efb1.600x338.jpg?t=1793554371"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/0496b1ae950cda03785f47c9d385b7d23aa4b653/ss_0496b1ae950cda03785f47c9d385b7d23aa4b653.1920x1080.jpg?t=1793554371",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/0496b1ae950cda03785f47c9d385b7d23aa4b653/ss_0496b1ae950cda03785f47c9d385b7d23aa4b653.600x338.jpg?t=1793554371"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/989114be4e09f87535b56f3655a6cd33a04bb5e8/ss_989114be4e09f87535b56f3655a6cd33a04bb5e8.1920x1080.jpg?t=1793554371",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/989114be4e09f87535b56f3655a6cd33a04bb5e8/ss_989114be4e09f87535b56f3655a6cd33a04bb5e8.600x338.jpg?t=1793554371"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/a718230d19c752fdb417c6425c6ec2ee1838705f/ss_a718230d19c752fdb417c6425c6ec2ee1838705f.1920x1080.jpg?t=1793554371",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/a718230d19c752fdb417c6425c6ec2ee1838705f/ss_a718230d19c752fdb417c6425c6ec2ee1838705f.600x338.jpg?t=1793554371"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/62df16297e65d6056a6a54ab4f205af6455d688b/ss_62df16297e65d6056a6a54ab4f205af6455d688b.1920x1080.jpg?t=1793554371",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593930/62df16297e65d6056a6a54ab4f205af6455d688b/ss_62df16297e65d6056a6a54ab4f205af6455d688b.600x338.jpg?t=1793554371"
+          }
+        ],
+        "movies": [
+          {
+            "name": "FOAMGRAVE Early Access Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257487810/9f6648bd0a8a00322e55cd41448dd2ea5697912c/movie_600x337.jpg?t=1793549738",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4593930/173216964/b5ede96e4d463b70f35b1fbe44bb2c22fcc3e04f/1793543335/hls_264_master.m3u8?t=1793549738",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/4593930/",
+        "checkedAt": "2026-11-02T16:16:22.793Z"
+      },
+      "news": [],
+      "reviews": {
+        "total": 0,
+        "positive": 0,
+        "negative": 0,
+        "label": "No user reviews",
+        "scope": "All languages; Steam purchases; off-topic activity filtered"
+      },
+      "errors": []
+    },
+    "4854590": {
+      "appid": "4854590",
+      "checkedAt": "2026-11-02T16:16:24.694Z",
+      "details": {
+        "appid": "4854590",
+        "name": "Stick Wars: The Laneborn",
+        "type": "game",
+        "description": "A 2D stickman strategy game on three lanes: you don’t micro troops, you decide gold, deployments and upgrades. Ally champions, bosses that switch lanes, a campaign that keeps getting tougher, and 1v1 online multiplayer in the free demo.",
+        "developers": [
+          "SeeGrid"
+        ],
+        "publishers": [
+          "SeeGrid"
+        ],
+        "genres": [
+          "Indie",
+          "Strategy"
+        ],
+        "platforms": [
+          "Windows",
+          "Linux"
+        ],
+        "comingSoon": true,
+        "releaseText": "Mar 31, 2027",
+        "free": false,
+        "demoIds": [
+          "4929660"
+        ],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/f0f9178945b47063686ee73b0eab6ef0af2a2641/header.jpg?t=1793195396",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/cbb1d7d4082b7210a098ba84269ec4b7e1594723/ss_cbb1d7d4082b7210a098ba84269ec4b7e1594723.1920x1080.jpg?t=1793195396",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/cbb1d7d4082b7210a098ba84269ec4b7e1594723/ss_cbb1d7d4082b7210a098ba84269ec4b7e1594723.600x338.jpg?t=1793195396"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/dff99620a17ffd20e0756a35e1ed4e4a1006ef69/ss_dff99620a17ffd20e0756a35e1ed4e4a1006ef69.1920x1080.jpg?t=1793195396",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/dff99620a17ffd20e0756a35e1ed4e4a1006ef69/ss_dff99620a17ffd20e0756a35e1ed4e4a1006ef69.600x338.jpg?t=1793195396"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/025e125393a535a4760f972ea5cf6e6686c8191b/ss_025e125393a535a4760f972ea5cf6e6686c8191b.1920x1080.jpg?t=1793195396",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/025e125393a535a4760f972ea5cf6e6686c8191b/ss_025e125393a535a4760f972ea5cf6e6686c8191b.600x338.jpg?t=1793195396"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/45157fc63ee21337c11a0cd24c70b66a0854332b/ss_45157fc63ee21337c11a0cd24c70b66a0854332b.1920x1080.jpg?t=1793195396",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/45157fc63ee21337c11a0cd24c70b66a0854332b/ss_45157fc63ee21337c11a0cd24c70b66a0854332b.600x338.jpg?t=1793195396"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/5f811e90c9e90a47275acea1df0af988f068feab/ss_5f811e90c9e90a47275acea1df0af988f068feab.1920x1080.jpg?t=1793195396",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/5f811e90c9e90a47275acea1df0af988f068feab/ss_5f811e90c9e90a47275acea1df0af988f068feab.600x338.jpg?t=1793195396"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/016290870d317b34a9e9cd4599d1810ecd886542/ss_016290870d317b34a9e9cd4599d1810ecd886542.1920x1080.jpg?t=1793195396",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854590/016290870d317b34a9e9cd4599d1810ecd886542/ss_016290870d317b34a9e9cd4599d1810ecd886542.600x338.jpg?t=1793195396"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Trailer: Stick Wars: The Laneborn EN",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257383495/c2a329d23761a22437378181fd08fb5ce134e0ad/movie_600x337.jpg?t=1792509911",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4854590/2136435924/2e7ff0c32687743066a73af6c6232062e5fed0e3/1792507865/hls_264_master.m3u8?t=1792509911",
+            "mp4": null
+          },
+          {
+            "name": "Behind the Scenes: Main Capsule Artwork",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257447811/502152bf02550b7be88187a50802f697e2aca79e/movie_600x337.jpg?t=1791234222",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4854590/1140969940/876e0c58c8b56eea1e61ec6b627f406226290435/1791233848/hls_264_master.m3u8?t=1791234222",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/4854590/",
+        "checkedAt": "2026-11-02T16:16:24.694Z"
+      },
+      "news": [
+        {
+          "id": "1847920302241849",
+          "title": "The Warlock has a new look",
+          "date": "2026-10-31T11:10:03.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302241849"
+        },
+        {
+          "id": "1847286114048000",
+          "title": "What I'm working on beyond the 10 levels",
+          "date": "2026-10-27T07:55:06.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847286114048000"
+        },
+        {
+          "id": "1847286114040777",
+          "title": "Halloween is here, in the free demo too",
+          "date": "2026-10-24T21:56:27.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847286114040777"
+        },
+        {
+          "id": "1846651706687109",
+          "title": "Paladin rework and small fixes",
+          "date": "2026-10-18T14:35:47.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1846651706687109"
+        },
+        {
+          "id": "1846018067940641",
+          "title": "Small fixes and updates",
+          "date": "2026-10-12T11:13:12.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1846018067940641"
+        },
+        {
+          "id": "1845383656390066",
+          "title": "Multiplayer Is Live!",
+          "date": "2026-10-03T22:06:55.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1845383656390066"
+        },
+        {
+          "id": "1844751498228760",
+          "title": "Title: Minor update — stability, HUD & lanes",
+          "date": "2026-09-27T08:55:22.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1844751498228760"
+        },
+        {
+          "id": "1844115010499950",
+          "title": "Stability & Lane AI Update",
+          "date": "2026-09-20T22:46:21.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1844115010499950"
+        }
+      ],
+      "reviews": {
+        "total": 0,
+        "positive": 0,
+        "negative": 0,
+        "label": "No user reviews",
+        "scope": "All languages; Steam purchases; off-topic activity filtered"
+      },
+      "errors": []
+    },
+    "5122770": {
+      "appid": "5122770",
+      "checkedAt": "2026-11-02T16:16:23.909Z",
+      "details": {
+        "appid": "5122770",
+        "name": "Pigeons Must Die!",
+        "type": "game",
+        "description": "Fight through waves of subway pigeons—some of them smoke. Dodge the swarm while your weapons auto-fire, then spend Feathers to build a ridiculous arsenal. You’ll need it for the boss pigeons. Trust me.",
+        "developers": [
+          "Decaf Bagel Games"
+        ],
+        "publishers": [
+          "Decaf Bagel Games"
+        ],
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "platforms": [
+          "Windows",
+          "Linux"
+        ],
+        "comingSoon": true,
+        "releaseText": "Coming soon",
+        "free": false,
+        "demoIds": [
+          "5221380"
+        ],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/4bce41c11d4640db23f6abf47e42be087bdd0bbc/header.jpg?t=1792478580",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/de225199aeb68b44c9baf04f38fc8d1050b6008a/ss_de225199aeb68b44c9baf04f38fc8d1050b6008a.1920x1080.jpg?t=1792478580",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/de225199aeb68b44c9baf04f38fc8d1050b6008a/ss_de225199aeb68b44c9baf04f38fc8d1050b6008a.600x338.jpg?t=1792478580"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/368bad3c0679adb29aa72c438b5a15d6ac361ff9/ss_368bad3c0679adb29aa72c438b5a15d6ac361ff9.1920x1080.jpg?t=1792478580",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/368bad3c0679adb29aa72c438b5a15d6ac361ff9/ss_368bad3c0679adb29aa72c438b5a15d6ac361ff9.600x338.jpg?t=1792478580"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/a5093f0d173bb6c0f83469833e6a0780de876a76/ss_a5093f0d173bb6c0f83469833e6a0780de876a76.1920x1080.jpg?t=1792478580",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/a5093f0d173bb6c0f83469833e6a0780de876a76/ss_a5093f0d173bb6c0f83469833e6a0780de876a76.600x338.jpg?t=1792478580"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/35336a556a9c845130d81a708f34be0bd5ab9ee5/ss_35336a556a9c845130d81a708f34be0bd5ab9ee5.1920x1080.jpg?t=1792478580",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/35336a556a9c845130d81a708f34be0bd5ab9ee5/ss_35336a556a9c845130d81a708f34be0bd5ab9ee5.600x338.jpg?t=1792478580"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/043ea56ce00ae2b4753cd79122c9e61835f0a768/ss_043ea56ce00ae2b4753cd79122c9e61835f0a768.1920x1080.jpg?t=1792478580",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/043ea56ce00ae2b4753cd79122c9e61835f0a768/ss_043ea56ce00ae2b4753cd79122c9e61835f0a768.600x338.jpg?t=1792478580"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/ccec2a910534d92b45d8ba2605851a17b5b7288e/ss_ccec2a910534d92b45d8ba2605851a17b5b7288e.1920x1080.jpg?t=1792478580",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122770/ccec2a910534d92b45d8ba2605851a17b5b7288e/ss_ccec2a910534d92b45d8ba2605851a17b5b7288e.600x338.jpg?t=1792478580"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Demo Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257448233/246f5730ea4126b37f555ac65cfd621bcbb581ee/movie_600x337.jpg?t=1791330379",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/5122770/350934720/a5c0d76a8567e5b6ff30153708fb06f75d7a9c97/1791314189/hls_264_master.m3u8?t=1791330379",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/5122770/",
+        "checkedAt": "2026-11-02T16:16:23.909Z"
+      },
+      "news": [],
       "reviews": {
         "total": 0,
         "positive": 0,

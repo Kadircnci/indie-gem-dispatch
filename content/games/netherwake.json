@@ -1,0 +1,41 @@
+{
+  "slug": "netherwake",
+  "title": "Netherwake",
+  "developer": "NALYCAN",
+  "publisher": "NALYCAN",
+  "genres": [
+    "Horror",
+    "Psychological horror",
+    "Adventure"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-11-12",
+  "status": "Coming soon",
+  "demo": true,
+  "description": "NALYCAN’s first-person horror game has a Steam demo and a planned November 12 release, with exploration, hiding and environmental puzzles.",
+  "overview": [
+    "Netherwake is NALYCAN’s first-person psychological horror game, set around unnatural fog and an underground facility. Its store description emphasizes evasion, exploration and environmental puzzles.",
+    "A Steam demo is listed ahead of the planned November 12, 2026 release. Availability and release plans can change; check the official page before downloading. We have not tested the demo."
+  ],
+  "store": "https://store.steampowered.com/app/3652920/",
+  "source": "https://store.steampowered.com/app/3652920/",
+  "verified": "2026-11-02",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/27fc4457ee7fed60d8be223e86cb902dd44a9e51/ss_27fc4457ee7fed60d8be223e86cb902dd44a9e51.1920x1080.jpg?t=1792824128",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/1804842f09fbb1902dcc31693201c15185f8b845/ss_1804842f09fbb1902dcc31693201c15185f8b845.1920x1080.jpg?t=1792824128",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/e91ac98c2f3ae0ce9f1cae38fd442dc1e6f2c945/ss_e91ac98c2f3ae0ce9f1cae38fd442dc1e6f2c945.1920x1080.jpg?t=1792824128",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/630892f35dd3f198386890bd9870237a91fca701/ss_630892f35dd3f198386890bd9870237a91fca701.1920x1080.jpg?t=1792824128"
+  ],
+  "trailer": "https://video.akamai.steamstatic.com/store_trailers/3652920/1956223473/411334a6d7748e5e07d54e035f2404b2675c5812/1775163463/hls_264_master.m3u8?t=1776903366",
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "playStyles": [
+    "Single-player",
+    "Exploration"
+  ],
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3652920/c7d95c8d8c7655c520125cdb51b582ff0012627b/header.jpg?t=1792824128",
+  "cardImageAlt": "Netherwake official Steam artwork"
+}
