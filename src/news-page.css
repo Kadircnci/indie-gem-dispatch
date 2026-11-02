@@ -10,3 +10,5 @@
 /* Keep the founder sprite square and use nearest-neighbour scaling. */
 .article-author-card>img[src*="chibi-64"],.article-byline>img[src*="chibi-64"]{width:64px;height:64px;min-width:64px;max-width:64px;flex:0 0 64px;aspect-ratio:1;object-fit:contain;image-rendering:pixelated;padding:0;border-radius:8px}
 img[src*="kadir-canakci-chibi-64"]{image-rendering:pixelated;object-fit:contain;aspect-ratio:1}
+
+.save-game{margin:8px}.save-game[aria-pressed="true"]{border-color:var(--primary)}[data-saved-entry]{max-width:700px;margin-bottom:24px}[data-saved-entry][hidden]{display:none!important}

@@ -1,3 +1,4 @@
+import './saved-games.js';
 import {matchesGame} from './discovery.mjs';
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('#nav');
