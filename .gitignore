@@ -6,3 +6,7 @@ node_modules
 backend/qa-ids.json
 supabase/.temp
 .build
+
+# Local Google service-account downloads are never project source.
+igd-analytics-*.json
+.credentials/
