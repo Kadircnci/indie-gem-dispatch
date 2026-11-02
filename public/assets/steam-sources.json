@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-02T09:46:41.637Z",
+  "updatedAt": "2026-11-02T15:51:45.948Z",
   "apps": {
     "3459570": {
       "appid": "3459570",
-      "checkedAt": "2026-11-02T09:46:41.234Z",
+      "checkedAt": "2026-11-02T15:51:45.620Z",
       "details": {
         "appid": "3459570",
         "name": "Fofumia",
@@ -28,9 +28,40 @@
         "demoIds": [],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3459570/a524de7d6973216f2f95e4c6df0644d0a8a59435/header.jpg?t=1789093194",
         "url": "https://store.steampowered.com/app/3459570/",
-        "checkedAt": "2026-11-02T09:46:41.234Z"
+        "checkedAt": "2026-11-02T15:51:45.619Z"
       },
-      "news": [],
+      "news": [
+        {
+          "id": "1844751498222641",
+          "title": "2K players!",
+          "date": "2026-09-24T20:37:54.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1844751498222641"
+        },
+        {
+          "id": "1843481262690876",
+          "title": "Bug Fixes Sep-9-2026",
+          "date": "2026-09-10T02:40:56.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1843481262690876"
+        },
+        {
+          "id": "1842846814439917",
+          "title": "Fofumia is out!",
+          "date": "2026-09-02T10:24:26.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1842846814439917"
+        },
+        {
+          "id": "1840310314352906",
+          "title": "Fofumia it's coming out in a blink of one eye!",
+          "date": "2026-08-11T01:39:29.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1840310314352906"
+        },
+        {
+          "id": "1802354289547299",
+          "title": "Fofumia Demo",
+          "date": "2025-06-12T02:02:21.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1802354289547299"
+        }
+      ],
       "reviews": {
         "total": 35,
         "positive": 31,
@@ -42,7 +73,7 @@
     },
     "4018980": {
       "appid": "4018980",
-      "checkedAt": "2026-11-02T09:46:40.846Z",
+      "checkedAt": "2026-11-02T15:51:45.248Z",
       "details": {
         "appid": "4018980",
         "name": "Faraway Galaxy",
@@ -72,9 +103,22 @@
         ],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018980/5e28e953c36a4620b370988dac54a26718c1dc46/header.jpg?t=1792845223",
         "url": "https://store.steampowered.com/app/4018980/",
-        "checkedAt": "2026-11-02T09:46:40.845Z"
+        "checkedAt": "2026-11-02T15:51:45.247Z"
       },
-      "news": [],
+      "news": [
+        {
+          "id": "1846651706687131",
+          "title": "Faraway Galaxy is heading to Next Fest",
+          "date": "2026-10-18T14:45:12.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1846651706687131"
+        },
+        {
+          "id": "1846018067944002",
+          "title": "Playtest: making Faraway Galaxy better, faster, and stronger",
+          "date": "2026-10-13T13:24:04.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1846018067944002"
+        }
+      ],
       "reviews": {
         "total": 0,
         "positive": 0,
@@ -86,7 +130,7 @@
     },
     "4021890": {
       "appid": "4021890",
-      "checkedAt": "2026-11-02T09:46:41.637Z",
+      "checkedAt": "2026-11-02T15:51:45.948Z",
       "details": {
         "appid": "4021890",
         "name": "Pizzapocalypse 2",
@@ -115,9 +159,34 @@
         ],
         "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021890/146041ad927f6aaad5e1e8d7f18a6821ffa13e40/header.jpg?t=1793396243",
         "url": "https://store.steampowered.com/app/4021890/",
-        "checkedAt": "2026-11-02T09:46:41.637Z"
+        "checkedAt": "2026-11-02T15:51:45.948Z"
       },
-      "news": [],
+      "news": [
+        {
+          "id": "1847920302240980",
+          "title": "Demo Update V1.1",
+          "date": "2026-10-31T01:16:21.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302240980"
+        },
+        {
+          "id": "1847920302235646",
+          "title": "Demo OUT NOW!",
+          "date": "2026-10-29T17:02:13.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302235646"
+        },
+        {
+          "id": "1829528821306068",
+          "title": "New Gameplay Trailer!",
+          "date": "2026-04-09T09:30:06.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1829528821306068"
+        },
+        {
+          "id": "1825093633182327",
+          "title": "Playtest Pizzapocalypse 2!",
+          "date": "2026-02-18T14:45:04.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1825093633182327"
+        }
+      ],
       "reviews": {
         "total": 0,
         "positive": 0,

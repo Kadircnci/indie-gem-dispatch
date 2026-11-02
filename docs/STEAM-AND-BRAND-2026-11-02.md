@@ -21,3 +21,7 @@ The Vercel POST /api/steam endpoint checks the existing CMS owner session and tw
 Commands: `npm run sync:steam`, `npm run build`, `npm test`, `npm run typecheck`.
 
 Live source verification returned Faraway Galaxy (4018980), Fofumia (3459570), Pizzapocalypse 2 (4021890), official demo announcements and review summaries when available. The Pizzapocalypse name difference is flagged for editorial review; stable public slugs remain unchanged.
+
+Public game profiles now include a static Latest from Steam facts panel with checked dates and original-source links. Community scores are labelled separately and shown only with 10+ reviews, without aggregateRating schema. No visitor-time Steam requests, new copied-content pages or automatic changes to editorial descriptions. Steam CDN announcement redirects are normalized to the official store host using only the known announcement path.
+
+Verification: 25 automated tests, typecheck and production build passed. Anonymous production API POST returned 401. Live owner/MFA lookup returned the changed game title, release window and review data. The scheduled-source workflow was manually dispatched successfully, committed a fresh snapshot and produced a Ready Vercel production deployment. Search Console confirmed the homepage is indexed, smartphone Googlebot last crawled it on November 1 at 19:32:47, and both declared/selected canonical are the inspected HTTPS root. Reindex request returned “Dizine eklenmesi istendi” and priority crawl queue confirmation.
