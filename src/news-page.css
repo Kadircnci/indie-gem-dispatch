@@ -6,3 +6,7 @@
 @media(max-width:360px){.media-home .publication{padding-inline:18px}.media-home.is-inner .publication h1{font-size:31px}.article-deck{font-size:16px}.article-byline>div>a{font-size:11px}.article-byline p{max-width:210px}.article-share{padding-left:0}.article-sources{padding:18px}}
 .article-hero>img[src^="/assets/"]{object-fit:contain;background:var(--secondary)}
 .game-media{margin:2.5rem 0;padding-top:1.5rem;border-top:1px solid var(--border)}.game-media>p{color:var(--muted-foreground);font-size:.9rem}.official-trailer{margin:1.25rem 0}.official-trailer video{display:block;width:100%;aspect-ratio:16/9;background:#090909;border-radius:var(--radius)}.official-trailer button{margin-top:.75rem}.game-media figcaption{font-size:.78rem;line-height:1.6;color:var(--muted-foreground);margin-top:.5rem}.official-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.official-gallery figure{margin:0;min-width:0}.official-gallery img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius)}@media(max-width:540px){.official-gallery{grid-template-columns:1fr}}
+
+/* Keep the founder sprite square and use nearest-neighbour scaling. */
+.article-author-card>img[src*="chibi-64"],.article-byline>img[src*="chibi-64"]{width:64px;height:64px;min-width:64px;max-width:64px;flex:0 0 64px;aspect-ratio:1;object-fit:contain;image-rendering:pixelated;padding:0;border-radius:8px}
+img[src*="kadir-canakci-chibi-64"]{image-rendering:pixelated;object-fit:contain;aspect-ratio:1}
