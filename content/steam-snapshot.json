@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-02T16:16:24.694Z",
+  "updatedAt": "2026-11-03T12:54:29.005Z",
   "apps": {
     "3459570": {
       "appid": "3459570",
-      "checkedAt": "2026-11-02T16:16:23.053Z",
+      "checkedAt": "2026-11-03T12:54:28.281Z",
       "details": {
         "appid": "3459570",
         "name": "Fofumia",
@@ -58,7 +58,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/3459570/",
-        "checkedAt": "2026-11-02T16:16:23.053Z"
+        "checkedAt": "2026-11-03T12:54:28.281Z"
       },
       "news": [
         {
@@ -93,8 +93,8 @@
         }
       ],
       "reviews": {
-        "total": 35,
-        "positive": 31,
+        "total": 36,
+        "positive": 32,
         "negative": 4,
         "label": "Positive",
         "scope": "All languages; Steam purchases; off-topic activity filtered"
@@ -103,7 +103,7 @@
     },
     "3652920": {
       "appid": "3652920",
-      "checkedAt": "2026-11-02T16:16:23.418Z",
+      "checkedAt": "2026-11-03T12:54:28.451Z",
       "details": {
         "appid": "3652920",
         "name": "Netherwake",
@@ -171,7 +171,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/3652920/",
-        "checkedAt": "2026-11-02T16:16:23.418Z"
+        "checkedAt": "2026-11-03T12:54:28.451Z"
       },
       "news": [
         {
@@ -210,7 +210,7 @@
     },
     "4018980": {
       "appid": "4018980",
-      "checkedAt": "2026-11-02T16:16:22.487Z",
+      "checkedAt": "2026-11-03T12:54:27.965Z",
       "details": {
         "appid": "4018980",
         "name": "Faraway Galaxy",
@@ -276,7 +276,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4018980/",
-        "checkedAt": "2026-11-02T16:16:22.487Z"
+        "checkedAt": "2026-11-03T12:54:27.964Z"
       },
       "news": [
         {
@@ -303,7 +303,7 @@
     },
     "4021890": {
       "appid": "4021890",
-      "checkedAt": "2026-11-02T16:16:24.395Z",
+      "checkedAt": "2026-11-03T12:54:28.807Z",
       "details": {
         "appid": "4021890",
         "name": "Pizzapocalypse 2",
@@ -366,7 +366,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4021890/",
-        "checkedAt": "2026-11-02T16:16:24.395Z"
+        "checkedAt": "2026-11-03T12:54:28.807Z"
       },
       "news": [
         {
@@ -405,7 +405,7 @@
     },
     "4593930": {
       "appid": "4593930",
-      "checkedAt": "2026-11-02T16:16:22.793Z",
+      "checkedAt": "2026-11-03T12:54:28.141Z",
       "details": {
         "appid": "4593930",
         "name": "FOAMGRAVE",
@@ -465,7 +465,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4593930/",
-        "checkedAt": "2026-11-02T16:16:22.793Z"
+        "checkedAt": "2026-11-03T12:54:28.141Z"
       },
       "news": [],
       "reviews": {
@@ -479,7 +479,7 @@
     },
     "4854590": {
       "appid": "4854590",
-      "checkedAt": "2026-11-02T16:16:24.694Z",
+      "checkedAt": "2026-11-03T12:54:29.005Z",
       "details": {
         "appid": "4854590",
         "name": "Stick Wars: The Laneborn",
@@ -547,7 +547,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4854590/",
-        "checkedAt": "2026-11-02T16:16:24.694Z"
+        "checkedAt": "2026-11-03T12:54:29.004Z"
       },
       "news": [
         {
@@ -610,7 +610,7 @@
     },
     "5122770": {
       "appid": "5122770",
-      "checkedAt": "2026-11-02T16:16:23.909Z",
+      "checkedAt": "2026-11-03T12:54:28.631Z",
       "details": {
         "appid": "5122770",
         "name": "Pigeons Must Die!",
@@ -672,7 +672,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5122770/",
-        "checkedAt": "2026-11-02T16:16:23.909Z"
+        "checkedAt": "2026-11-03T12:54:28.631Z"
       },
       "news": [],
       "reviews": {
