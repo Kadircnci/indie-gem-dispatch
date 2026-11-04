@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-11-04T19:27:08.556Z",
+  "updatedAt": "2026-11-04T19:37:48.878Z",
   "apps": {
+    "1181690": {
+      "details": {
+        "appid": "1181690",
+        "name": "Annum Crossroads",
+        "type": "game",
+        "description": "Navigate a vast wilderness while battling countless enemies.",
+        "developers": [
+          "Solemn Acres Studios, LLC"
+        ],
+        "publishers": [
+          "Solemn Acres Studios, LLC"
+        ],
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": true,
+        "releaseText": "Nov 6, 2026",
+        "free": false,
+        "demoIds": [],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/babfc97033b670f56fd1a8378aa114414360f0f1/header.jpg?t=1793026198",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/299a7b8da08bf68fea87edbae73b121b14bf8ed0/ss_299a7b8da08bf68fea87edbae73b121b14bf8ed0.1920x1080.jpg?t=1793026198",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/299a7b8da08bf68fea87edbae73b121b14bf8ed0/ss_299a7b8da08bf68fea87edbae73b121b14bf8ed0.600x338.jpg?t=1793026198"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/931fffdbb5314f91ad1621b224ddde78b28a02f9/ss_931fffdbb5314f91ad1621b224ddde78b28a02f9.1920x1080.jpg?t=1793026198",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/931fffdbb5314f91ad1621b224ddde78b28a02f9/ss_931fffdbb5314f91ad1621b224ddde78b28a02f9.600x338.jpg?t=1793026198"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/e101622ce4f69dd04a7afb4433cdd09750bf05f9/ss_e101622ce4f69dd04a7afb4433cdd09750bf05f9.1920x1080.jpg?t=1793026198",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/e101622ce4f69dd04a7afb4433cdd09750bf05f9/ss_e101622ce4f69dd04a7afb4433cdd09750bf05f9.600x338.jpg?t=1793026198"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/b051283c6faf0445034f2d3ded55238dbf06a427/ss_b051283c6faf0445034f2d3ded55238dbf06a427.1920x1080.jpg?t=1793026198",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/b051283c6faf0445034f2d3ded55238dbf06a427/ss_b051283c6faf0445034f2d3ded55238dbf06a427.600x338.jpg?t=1793026198"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/72c146fa5dadfe7f154c9f0815df90a40911b624/ss_72c146fa5dadfe7f154c9f0815df90a40911b624.1920x1080.jpg?t=1793026198",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/72c146fa5dadfe7f154c9f0815df90a40911b624/ss_72c146fa5dadfe7f154c9f0815df90a40911b624.600x338.jpg?t=1793026198"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/6a47c7ed1de4ae574e7c589a07ae01875747074f/ss_6a47c7ed1de4ae574e7c589a07ae01875747074f.1920x1080.jpg?t=1793026198",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/6a47c7ed1de4ae574e7c589a07ae01875747074f/ss_6a47c7ed1de4ae574e7c589a07ae01875747074f.600x338.jpg?t=1793026198"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Annum Crossroads Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257444844/8fa697af077b5f5c55edb52e99cc685f726d77d3/movie_600x337.jpg?t=1791027195",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/1181690/367220501/4dec75ac8d146011c77c19558a356c322b9cac05/1791026604/hls_264_master.m3u8?t=1791027195",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/1181690/",
+        "checkedAt": "2026-11-04T19:37:48.889Z"
+      },
+      "news": [],
+      "reviews": null,
+      "checkedAt": "2026-11-04T19:37:48.889Z",
+      "errors": []
+    },
     "2398140": {
       "details": {
         "appid": "2398140",
@@ -698,6 +766,77 @@
         "label": "No user reviews",
         "scope": "All languages; Steam purchases; off-topic activity filtered"
       },
+      "errors": []
+    },
+    "3849470": {
+      "details": {
+        "appid": "3849470",
+        "name": "Winter Wraith",
+        "type": "game",
+        "description": "Kingdom and Demons have been at it for a thousand years. You have lived a life of solitude and trained in the Heaven's Fortress. Now, adventure begins once again. Venture out to beautiful world and take part in adventures ranging from discovering secrets to participating in large field battles.",
+        "developers": [
+          "Marix"
+        ],
+        "publishers": [
+          "Marix Games"
+        ],
+        "genres": [
+          "RPG"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": false,
+        "releaseText": "Oct 28, 2026",
+        "free": false,
+        "demoIds": [],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/5f13e18b6c1a309ba3152838bbd4765efb75baec/header.jpg?t=1793451673",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/83a8524612664b9558350929698d84d0083dabbd/ss_83a8524612664b9558350929698d84d0083dabbd.1920x1080.jpg?t=1793451673",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/83a8524612664b9558350929698d84d0083dabbd/ss_83a8524612664b9558350929698d84d0083dabbd.600x338.jpg?t=1793451673"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/ed164c150fa96e0f0284b3f70b55208c42bf6bbd/ss_ed164c150fa96e0f0284b3f70b55208c42bf6bbd.1920x1080.jpg?t=1793451673",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/ed164c150fa96e0f0284b3f70b55208c42bf6bbd/ss_ed164c150fa96e0f0284b3f70b55208c42bf6bbd.600x338.jpg?t=1793451673"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/fa891d30400e5c66b8d0073673d73caff523c971/ss_fa891d30400e5c66b8d0073673d73caff523c971.1920x1080.jpg?t=1793451673",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/fa891d30400e5c66b8d0073673d73caff523c971/ss_fa891d30400e5c66b8d0073673d73caff523c971.600x338.jpg?t=1793451673"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/4d58b15233ba5c51f8efee6235024f91977db82f/ss_4d58b15233ba5c51f8efee6235024f91977db82f.1920x1080.jpg?t=1793451673",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/4d58b15233ba5c51f8efee6235024f91977db82f/ss_4d58b15233ba5c51f8efee6235024f91977db82f.600x338.jpg?t=1793451673"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/a85951c01e82533b61003fa9f2ea88ed12eb9e85/ss_a85951c01e82533b61003fa9f2ea88ed12eb9e85.1920x1080.jpg?t=1793451673",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/a85951c01e82533b61003fa9f2ea88ed12eb9e85/ss_a85951c01e82533b61003fa9f2ea88ed12eb9e85.600x338.jpg?t=1793451673"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/f0428414632220622f48be30176ce30e97e81dad/ss_f0428414632220622f48be30176ce30e97e81dad.1920x1080.jpg?t=1793451673",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/f0428414632220622f48be30176ce30e97e81dad/ss_f0428414632220622f48be30176ce30e97e81dad.600x338.jpg?t=1793451673"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Cinematic_0",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257472993/61f6414d335b6bdb5a447d39d5a6c3d18e67abb3/movie_600x337.jpg?t=1792612880",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/3849470/1865926192/de302e16ae2a5a2056e4fe204abc9493b0a9143b/1792612417/hls_264_master.m3u8?t=1792612880",
+            "mp4": null
+          },
+          {
+            "name": "Cinematic trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257467312/bc959af061f0b0c22df4655b703cab68cc333056/movie_600x337.jpg?t=1792357409",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/3849470/2019613700/7769fac0fc1c4bb4efb822795c19517706359ade/1792356272/hls_264_master.m3u8?t=1792357409",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/3849470/",
+        "checkedAt": "2026-11-04T19:37:48.888Z"
+      },
+      "news": [],
+      "reviews": null,
+      "checkedAt": "2026-11-04T19:37:48.888Z",
       "errors": []
     },
     "4014460": {

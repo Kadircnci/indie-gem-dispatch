@@ -1,0 +1,28 @@
+{
+  "slug": "karma-carta",
+  "title": "Karma Carta",
+  "developer": "SOMA",
+  "genres": [
+    "Visual novel",
+    "Card game"
+  ],
+  "platforms": [
+    "Browser"
+  ],
+  "status": "In development",
+  "demo": null,
+  "description": "SOMA’s test version follows an amnesiac who wakes in an unfamiliar school and needs to win another character’s chips to escape.",
+  "store": "https://schwxitz.itch.io/karma-carta",
+  "source": "https://schwxitz.itch.io/karma-carta",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://img.itch.zone/aW1nLzI4MjU3MjA5LnBuZw==/original/7sgeRP.png",
+  "cardImageAlt": "Karma Carta official artwork",
+  "overview": [
+    "SOMA’s test version follows an amnesiac who wakes in an unfamiliar school and needs to win another character’s chips to escape.",
+    "The itch.io page offers a browser build and labels it a test version in development. Korean, Japanese and English are listed, with the developer disclosing machine-assisted translations."
+  ]
+}

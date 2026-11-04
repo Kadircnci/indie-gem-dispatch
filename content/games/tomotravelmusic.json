@@ -1,0 +1,29 @@
+{
+  "slug": "tomotravelmusic",
+  "title": "TomoTravelMusic",
+  "developer": "TomoTravel",
+  "genres": [
+    "Rhythm",
+    "Music"
+  ],
+  "platforms": [
+    "Browser",
+    "Android"
+  ],
+  "status": "Released",
+  "demo": null,
+  "description": "TomoTravel’s jukebox contains ten songs inspired by trips through the Philippines, Vietnam and Thailand.",
+  "store": "https://tomotravel.itch.io/tomotravelmusic",
+  "source": "https://tomotravel.itch.io/tomotravelmusic",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Released",
+  "cardImage": "https://img.itch.zone/aW1nLzMxNzcwMDQyLnBuZw==/original/u8e7oY.png",
+  "cardImageAlt": "TomoTravelMusic official artwork",
+  "overview": [
+    "TomoTravel’s jukebox contains ten songs inspired by trips through the Philippines, Vietnam and Thailand.",
+    "The game runs in a browser and the developer offers an Android build. Menus, tutorials and song notes are Japanese only."
+  ]
+}

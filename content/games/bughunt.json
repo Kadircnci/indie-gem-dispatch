@@ -1,0 +1,28 @@
+{
+  "slug": "bughunt",
+  "title": "BugHunt",
+  "developer": "ElMeanYo",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "platforms": [
+    "Browser"
+  ],
+  "status": "Released",
+  "demo": null,
+  "description": "ElMeanYo’s browser shooter sends a tank after Queens that can drop supplies when defeated.",
+  "store": "https://elmeanyo.itch.io/bughunt",
+  "source": "https://elmeanyo.itch.io/bughunt",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Free game",
+  "releaseState": "Released",
+  "cardImage": "https://img.itch.zone/aW1nLzMxNjUwNzEzLnBuZw==/original/fg8E5E.png",
+  "cardImageAlt": "BugHunt official artwork",
+  "overview": [
+    "ElMeanYo’s browser shooter sends a tank after Queens that can drop supplies when defeated.",
+    "Play is free through the official page, which says a Discord sign-in is required. The submitted trailer is linked from the developer’s X reply."
+  ]
+}

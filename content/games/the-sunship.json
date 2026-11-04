@@ -1,0 +1,28 @@
+{
+  "slug": "the-sunship",
+  "title": "The Sunship",
+  "developer": "Martin Terskin",
+  "genres": [
+    "Action",
+    "Science fiction"
+  ],
+  "platforms": [
+    "Browser"
+  ],
+  "status": "Released",
+  "demo": null,
+  "description": "The Sunship opens with an armoured larva in a crater and Earth in need of a warning.",
+  "store": "https://www.thesunship.com/",
+  "source": "https://www.thesunship.com/",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Free game",
+  "releaseState": "Released",
+  "cardImage": "https://www.thesunship.com/share/sunship-over-the-shoulder.jpg",
+  "cardImageAlt": "The Sunship official artwork",
+  "overview": [
+    "The Sunship opens with an armoured larva in a crater and Earth in need of a warning.",
+    "The official site provides free browser play. The game page is the best place to check the controls and compatibility."
+  ]
+}

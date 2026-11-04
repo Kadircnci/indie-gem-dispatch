@@ -1,0 +1,28 @@
+{
+  "slug": "racing-the-beam",
+  "title": "Racing The Beam",
+  "developer": "Novus Idea",
+  "genres": [
+    "Racing",
+    "Arcade"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "status": "Released",
+  "demo": null,
+  "description": "Novus Idea’s racer offers twenty speedways, a season with persistent standings and a survival mode that asks how long you can stay in the pack.",
+  "store": "https://expfunction.itch.io/racing-the-beam",
+  "source": "https://expfunction.itch.io/racing-the-beam",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Released",
+  "cardImage": "https://img.itch.zone/aW1nLzMxNzY1MTE3LnBuZw==/original/KfGsjE.png",
+  "cardImageAlt": "Racing The Beam official artwork",
+  "overview": [
+    "Novus Idea’s racer offers twenty speedways, a season with persistent standings and a survival mode that asks how long you can stay in the pack.",
+    "The Windows build is available through itch.io’s name-your-own-price download. The developer lists a 320×240 default presentation, higher resolutions and optional CRT effects."
+  ]
+}

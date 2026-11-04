@@ -1,0 +1,34 @@
+{
+  "slug": "winter-wraith",
+  "title": "Winter Wraith",
+  "developer": "Marix",
+  "publisher": "Marix Games",
+  "genres": [
+    "RPG"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-10-28",
+  "status": "Released",
+  "demo": false,
+  "description": "Marix’s fantasy RPG starts with years of isolation at Heaven’s Fortress and opens into a world of secrets and field battles.",
+  "store": "https://store.steampowered.com/app/3849470/",
+  "source": "https://store.steampowered.com/app/3849470/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/83a8524612664b9558350929698d84d0083dabbd/ss_83a8524612664b9558350929698d84d0083dabbd.1920x1080.jpg?t=1793451673",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/ed164c150fa96e0f0284b3f70b55208c42bf6bbd/ss_ed164c150fa96e0f0284b3f70b55208c42bf6bbd.1920x1080.jpg?t=1793451673",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/fa891d30400e5c66b8d0073673d73caff523c971/ss_fa891d30400e5c66b8d0073673d73caff523c971.1920x1080.jpg?t=1793451673",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/4d58b15233ba5c51f8efee6235024f91977db82f/ss_4d58b15233ba5c51f8efee6235024f91977db82f.1920x1080.jpg?t=1793451673"
+  ],
+  "sponsored": false,
+  "access": "Paid game",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/5f13e18b6c1a309ba3152838bbd4765efb75baec/header.jpg?t=1793451673",
+  "cardImageAlt": "Winter Wraith official Steam artwork",
+  "overview": [
+    "Marix’s fantasy RPG starts with years of isolation at Heaven’s Fortress and opens into a world of secrets and field battles.",
+    "The official Steam page lists the game as released. Listed platform: Windows."
+  ]
+}

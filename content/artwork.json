@@ -303,5 +303,44 @@
     "source": "https://store.steampowered.com/app/4601080/",
     "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/f5a573661ce86baf53733f77793ad4d1ced3fdcc/ss_f5a573661ce86baf53733f77793ad4d1ced3fdcc.1920x1080.jpg?t=1793787917",
     "articleImageAlt": "The Last Zeppelin official gameplay screenshot"
+  },
+  "winter-wraith": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/5f13e18b6c1a309ba3152838bbd4765efb75baec/header.jpg?t=1793451673",
+    "alt": "Winter Wraith official Steam artwork",
+    "source": "https://store.steampowered.com/app/3849470/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3849470/83a8524612664b9558350929698d84d0083dabbd/ss_83a8524612664b9558350929698d84d0083dabbd.1920x1080.jpg?t=1793451673",
+    "articleImageAlt": "Winter Wraith official gameplay screenshot"
+  },
+  "annum-crossroads": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/babfc97033b670f56fd1a8378aa114414360f0f1/header.jpg?t=1793026198",
+    "alt": "Annum Crossroads official Steam artwork",
+    "source": "https://store.steampowered.com/app/1181690/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/299a7b8da08bf68fea87edbae73b121b14bf8ed0/ss_299a7b8da08bf68fea87edbae73b121b14bf8ed0.1920x1080.jpg?t=1793026198",
+    "articleImageAlt": "Annum Crossroads official gameplay screenshot"
+  },
+  "racing-the-beam": {
+    "src": "https://img.itch.zone/aW1nLzMxNzY1MTE3LnBuZw==/original/KfGsjE.png",
+    "alt": "Racing The Beam official artwork",
+    "source": "https://expfunction.itch.io/racing-the-beam"
+  },
+  "bughunt": {
+    "src": "https://img.itch.zone/aW1nLzMxNjUwNzEzLnBuZw==/original/fg8E5E.png",
+    "alt": "BugHunt official artwork",
+    "source": "https://elmeanyo.itch.io/bughunt"
+  },
+  "the-sunship": {
+    "src": "https://www.thesunship.com/share/sunship-over-the-shoulder.jpg",
+    "alt": "The Sunship official artwork",
+    "source": "https://www.thesunship.com/"
+  },
+  "karma-carta": {
+    "src": "https://img.itch.zone/aW1nLzI4MjU3MjA5LnBuZw==/original/7sgeRP.png",
+    "alt": "Karma Carta official artwork",
+    "source": "https://schwxitz.itch.io/karma-carta"
+  },
+  "tomotravelmusic": {
+    "src": "https://img.itch.zone/aW1nLzMxNzcwMDQyLnBuZw==/original/u8e7oY.png",
+    "alt": "TomoTravelMusic official artwork",
+    "source": "https://tomotravel.itch.io/tomotravelmusic"
   }
 }
