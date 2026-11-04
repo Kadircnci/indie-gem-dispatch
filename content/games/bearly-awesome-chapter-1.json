@@ -1,0 +1,38 @@
+{
+  "slug": "bearly-awesome-chapter-1",
+  "title": "Bearly Awesome: Chapter 1",
+  "developer": "BRLY LLC",
+  "publisher": "BRLY LLC",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-09-27",
+  "status": "Released",
+  "demo": true,
+  "description": "BRLY LLC’s released first chapter sends a bear through Snuzzleland and has a separate Steam demo.",
+  "store": "https://store.steampowered.com/app/4610630/",
+  "source": "https://store.steampowered.com/app/4610630/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610630/322de9b5595afbf55d39fb537f774d590e69fb96/ss_322de9b5595afbf55d39fb537f774d590e69fb96.1920x1080.jpg?t=1792185884",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610630/0a0182bf3323c889ec8d8db951f1c7c78ea82fcd/ss_0a0182bf3323c889ec8d8db951f1c7c78ea82fcd.1920x1080.jpg?t=1792185884",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610630/1a51b9c0e88189ddf4afecb8c890d1dd6dfe8e6b/ss_1a51b9c0e88189ddf4afecb8c890d1dd6dfe8e6b.1920x1080.jpg?t=1792185884",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610630/3150132824f8ce29d5e8d679251d8d268faab69a/ss_3150132824f8ce29d5e8d679251d8d268faab69a.1920x1080.jpg?t=1792185884"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610630/9dccb4b633b3dd9869c0bea3ac37ccebce42a8f0/header.jpg?t=1792185884",
+  "cardImageAlt": "Bearly Awesome: Chapter 1 official Steam artwork",
+  "overview": [
+    "BRLY LLC’s released first chapter sends a bear through Snuzzleland and has a separate Steam demo.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

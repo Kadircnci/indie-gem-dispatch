@@ -1,0 +1,28 @@
+{
+  "slug": "second-brain",
+  "title": "Second Brain",
+  "developer": "SumianNotes",
+  "genres": [
+    "Adventure",
+    "Cozy"
+  ],
+  "platforms": [
+    "Browser"
+  ],
+  "status": "Unconfirmed",
+  "demo": null,
+  "description": "The creator introduced the project as a way for games to preserve people’s experiences.",
+  "store": "https://evernotebot.itch.io/secondbrain",
+  "source": "https://evernotebot.itch.io/secondbrain",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Free game",
+  "releaseState": "Unconfirmed",
+  "cardImage": "/assets/gem.svg",
+  "cardImageAlt": "Indie Gem Dispatch artwork",
+  "overview": [
+    "The creator introduced the project as a way for games to preserve people’s experiences.",
+    "The official page provides a browser play button and credits SumianNotes as creator and Koyou for illustration."
+  ]
+}

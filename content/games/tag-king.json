@@ -1,0 +1,28 @@
+{
+  "slug": "tag-king",
+  "title": "TagKing.io",
+  "developer": "Thomas Botea",
+  "genres": [
+    "Action",
+    "Multiplayer"
+  ],
+  "platforms": [
+    "Browser"
+  ],
+  "status": "Released",
+  "demo": null,
+  "description": "TagKing.io makes its setup almost as short as its matches.",
+  "store": "https://tagking.io/",
+  "source": "https://tagking.io/",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Free game",
+  "releaseState": "Released",
+  "cardImage": "https://tagking.io/assets/social-card-v3.png",
+  "cardImageAlt": "TagKing.io official artwork",
+  "overview": [
+    "TagKing.io makes its setup almost as short as its matches.",
+    "Open the official site to play. It lists both online and local options and describes the game as free."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "locum-tenens-community-spotlight",
+  "title": "Locum Tenens builds a retro spaceship shooter for the PSP",
+  "description": "The unusual part of this submission is the target hardware.",
+  "author": "Kadir Çanakcı",
+  "published": "2026-11-04T14:41:59.693Z",
+  "updated": "2026-11-04T14:41:59.693Z",
+  "game": "locum-tenens",
+  "source": "https://x.com/RedTenRoads/status/2117753323143020632",
+  "sourceDate": "2026-11-03T22:58:32.848Z",
+  "sections": [
+    {
+      "heading": "What caught our attention",
+      "paragraphs": [
+        "The unusual part of this submission is the target hardware. The developer describes a custom graphics engine and handmade 3D assets rendered into sprites and textures, a production approach that fits the game’s retro first-person look. Its store page credits Zero Tolerance as an inspiration and places the action across three zones of a spaceship."
+      ]
+    },
+    {
+      "heading": "Where to start",
+      "paragraphs": [
+        "The creator provides Windows emulator instructions and explains the homebrew requirements for original PSP hardware on itch.io."
+      ]
+    }
+  ],
+  "sponsored": false
+}

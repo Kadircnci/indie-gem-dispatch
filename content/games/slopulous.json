@@ -1,0 +1,28 @@
+{
+  "slug": "slopulous",
+  "title": "Slopulous",
+  "developer": "veggykray",
+  "genres": [
+    "Strategy",
+    "God game"
+  ],
+  "platforms": [
+    "Browser"
+  ],
+  "status": "In development",
+  "demo": true,
+  "description": "The submission describes a demo with ten levels that runs in a browser.",
+  "store": "https://veggykray.itch.io/slopulous",
+  "source": "https://veggykray.itch.io/slopulous",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "/assets/gem.svg",
+  "cardImageAlt": "Indie Gem Dispatch artwork",
+  "overview": [
+    "The submission describes a demo with ten levels that runs in a browser.",
+    "Choose Run game on itch.io. The store lists the game as in development, and the level count comes from the submitter."
+  ]
+}

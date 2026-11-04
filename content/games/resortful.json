@@ -1,0 +1,34 @@
+{
+  "slug": "resortful",
+  "title": "Resortful",
+  "developer": "BRLY LLC",
+  "publisher": "BRLY LLC",
+  "genres": [
+    "Simulation"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": false,
+  "description": "BRLY LLC’s upcoming resort sim starts with a harbour and beach and grows through accommodation and attractions.",
+  "store": "https://store.steampowered.com/app/5485070/",
+  "source": "https://store.steampowered.com/app/5485070/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/0ae0165c8901dec03df4cf14e472e4b9e8212c97/ss_0ae0165c8901dec03df4cf14e472e4b9e8212c97.1920x1080.jpg?t=1793305070",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/2137cf801dcc5e47a0a81453230bc104b29eb5f9/ss_2137cf801dcc5e47a0a81453230bc104b29eb5f9.1920x1080.jpg?t=1793305070",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/4cf535a29838bf55130081e97350676feb42995c/ss_4cf535a29838bf55130081e97350676feb42995c.1920x1080.jpg?t=1793305070",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/104f40245698931a078cd7a5055d5892074047c8/ss_104f40245698931a078cd7a5055d5892074047c8.1920x1080.jpg?t=1793305070"
+  ],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/f81787f64ca1a751af6d7351e5e5941fd97b5cf3/header.jpg?t=1793305070",
+  "cardImageAlt": "Resortful official Steam artwork",
+  "overview": [
+    "BRLY LLC’s upcoming resort sim starts with a harbour and beach and grows through accommodation and attractions.",
+    "The official Steam listing is the place to follow release information. Listed platform: Windows."
+  ]
+}

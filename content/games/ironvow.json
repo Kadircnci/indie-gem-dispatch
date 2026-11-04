@@ -1,0 +1,35 @@
+{
+  "slug": "ironvow",
+  "title": "IRONVOW",
+  "developer": "DadLevelGames",
+  "publisher": "DadLevelGames",
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2027-01-05",
+  "status": "Coming soon",
+  "demo": true,
+  "description": "DadLevelGames’ gothic pixel platformer combines parries and guard breaks with vows that can carry a cost.",
+  "store": "https://store.steampowered.com/app/5426460/",
+  "source": "https://store.steampowered.com/app/5426460/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426460/f07128a12325b77664f987e5ff949b5398418ab1/ss_f07128a12325b77664f987e5ff949b5398418ab1.1920x1080.jpg?t=1793676231",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426460/baf820c3610407d290f0caf2d3c50dd13e5c9171/ss_baf820c3610407d290f0caf2d3c50dd13e5c9171.1920x1080.jpg?t=1793676231",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426460/dd3f2e75fc7a31e306fa74f9e60ad86d1f235593/ss_dd3f2e75fc7a31e306fa74f9e60ad86d1f235593.1920x1080.jpg?t=1793676231",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426460/f72447d203c56c30f68465c4eb4db1b153765942/ss_f72447d203c56c30f68465c4eb4db1b153765942.1920x1080.jpg?t=1793676231"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426460/a29cd1599072cd923a5914b6aa53a0e278220c4d/header.jpg?t=1793676231",
+  "cardImageAlt": "IRONVOW official Steam artwork",
+  "overview": [
+    "DadLevelGames’ gothic pixel platformer combines parries and guard breaks with vows that can carry a cost.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

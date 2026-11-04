@@ -1,0 +1,37 @@
+{
+  "slug": "limbival",
+  "title": "Limbival",
+  "developer": "Cryers For The Future",
+  "publisher": "Cryers For The Future",
+  "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+  ],
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "The Limbival demo gives players an arena roguelite built around attaching body parts taken from opponents.",
+  "store": "https://store.steampowered.com/app/2780750/",
+  "source": "https://store.steampowered.com/app/2780750/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780750/09342b00ef875240368c8fd8c3cb9fe8b4bdbc90/ss_09342b00ef875240368c8fd8c3cb9fe8b4bdbc90.1920x1080.jpg?t=1792929306",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780750/6168190256c1eae62275c8ae90129023907a2323/ss_6168190256c1eae62275c8ae90129023907a2323.1920x1080.jpg?t=1792929306",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780750/4c42f42de35be447d673c1758278e48ef324ac05/ss_4c42f42de35be447d673c1758278e48ef324ac05.1920x1080.jpg?t=1792929306",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780750/a21d0447ea7b943e01125ee5830e5a61fb35a854/ss_a21d0447ea7b943e01125ee5830e5a61fb35a854.1920x1080.jpg?t=1792929306"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780750/81616d62c21b809e2bb1fecf1c4782e99ba8e7f7/header.jpg?t=1792929306",
+  "cardImageAlt": "Limbival official Steam artwork",
+  "overview": [
+    "The Limbival demo gives players an arena roguelite built around attaching body parts taken from opponents.",
+    "The official Steam listing links a separate free demo. Listed platforms: Windows, Linux."
+  ]
+}

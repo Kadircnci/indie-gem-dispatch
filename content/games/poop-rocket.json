@@ -1,0 +1,38 @@
+{
+  "slug": "poop-rocket",
+  "title": "Poop Rocket",
+  "developer": "Panda Drop Games, Dave Vamos, Jeff Rigler",
+  "publisher": "Mira Toons LLC",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Free To Play"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2025-01-27",
+  "status": "Released",
+  "demo": false,
+  "description": "The community recommendation points to an already released 2D shooter about navigating debris and dropping bombs.",
+  "store": "https://store.steampowered.com/app/2986800/",
+  "source": "https://store.steampowered.com/app/2986800/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986800/ss_63f03bbaebfc32fe5ebf201f5309c112ef6dfe36.1920x1080.jpg?t=1737989159",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986800/ss_3458c5a4c6ab65dd0a44e6a1a6c89fb74cad4506.1920x1080.jpg?t=1737989159",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986800/ss_e7e01ebec0184da1b3153b988c722337c4145f13.1920x1080.jpg?t=1737989159",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986800/ss_6c8aece46ffcaed2d239a7291291de078e37f7f4.1920x1080.jpg?t=1737989159"
+  ],
+  "sponsored": false,
+  "access": "Free game",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2986800/header.jpg?t=1737989159",
+  "cardImageAlt": "Poop Rocket official Steam artwork",
+  "overview": [
+    "The community recommendation points to an already released 2D shooter about navigating debris and dropping bombs.",
+    "The official Steam page lists the game as released. Listed platform: Windows."
+  ]
+}

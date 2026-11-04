@@ -1,0 +1,38 @@
+{
+  "slug": "arcane-dash-a-pixel-adventure",
+  "title": "Arcane Dash - A Pixel Adventure",
+  "developer": "Java Sorcery",
+  "publisher": "Java Sorcery",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "releaseDate": "2026-11-15",
+  "status": "Coming soon",
+  "demo": true,
+  "description": "Java Sorcery divides its retro platformer into four episodes, and the developer says the opening nine levels are playable for free.",
+  "store": "https://store.steampowered.com/app/5173190/",
+  "source": "https://store.steampowered.com/app/5173190/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173190/bb44d484fa458dc07d34328f1c38a52c5196e3ea/ss_bb44d484fa458dc07d34328f1c38a52c5196e3ea.1920x1080.jpg?t=1793733827",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173190/2a6916cf06c2c1c97e98e858a04d2f1d1cb055f8/ss_2a6916cf06c2c1c97e98e858a04d2f1d1cb055f8.1920x1080.jpg?t=1793733827",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173190/97934f06b43a66787c5563c95df4cfbe3e96868d/ss_97934f06b43a66787c5563c95df4cfbe3e96868d.1920x1080.jpg?t=1793733827",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173190/2dd472009ef23775ae1c9a392c641eea8c072b96/ss_2dd472009ef23775ae1c9a392c641eea8c072b96.1920x1080.jpg?t=1793733827"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173190/6c947999763fbe7e31be27816a02f2cf75705f9a/header.jpg?t=1793733827",
+  "cardImageAlt": "Arcane Dash - A Pixel Adventure official Steam artwork",
+  "overview": [
+    "Java Sorcery divides its retro platformer into four episodes, and the developer says the opening nine levels are playable for free.",
+    "The official Steam listing links a separate free demo. Listed platforms: Windows, Linux."
+  ]
+}

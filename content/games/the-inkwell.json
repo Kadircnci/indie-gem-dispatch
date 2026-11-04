@@ -1,0 +1,35 @@
+{
+  "slug": "the-inkwell",
+  "title": "The Inkwell",
+  "developer": "Partime Studios",
+  "publisher": "Partime Studios",
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "Partime Studios’ horror game tasks players with identifying and purging entities on vintage cartoon feeds.",
+  "store": "https://store.steampowered.com/app/5246510/",
+  "source": "https://store.steampowered.com/app/5246510/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246510/5f0feb08b744f5cf0a6d6cad1c922b4c224ebb12/ss_5f0feb08b744f5cf0a6d6cad1c922b4c224ebb12.1920x1080.jpg?t=1792878125",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246510/4b2a0dfaf38c9383fcd3f37682cdcf51d3190193/ss_4b2a0dfaf38c9383fcd3f37682cdcf51d3190193.1920x1080.jpg?t=1792878125",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246510/b759ff3d9d78e06c7a2392d7a6eb9a190c97d7ee/ss_b759ff3d9d78e06c7a2392d7a6eb9a190c97d7ee.1920x1080.jpg?t=1792878125",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246510/731f861c32637d47ac623ff100ef0ebd5d1414d7/ss_731f861c32637d47ac623ff100ef0ebd5d1414d7.1920x1080.jpg?t=1792878125"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246510/e998decf39f3c3946b8bf3380cad84ff7534e1f7/header.jpg?t=1792878125",
+  "cardImageAlt": "The Inkwell official Steam artwork",
+  "overview": [
+    "Partime Studios’ horror game tasks players with identifying and purging entities on vintage cartoon feeds.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

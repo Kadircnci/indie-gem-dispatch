@@ -1,0 +1,38 @@
+{
+  "slug": "vug-from-caves-to-stars",
+  "title": "Vug: From Caves to Stars",
+  "developer": "Juoni Games",
+  "publisher": "Juoni Games",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "Simulation"
+  ],
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "Juoni Games’ upcoming space adventure sends players into simulated terrain to retrieve resources for a wider galactic campaign.",
+  "store": "https://store.steampowered.com/app/5224440/",
+  "source": "https://store.steampowered.com/app/5224440/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224440/fb98193530f5115a1f02cd3fd9a1fb793380ef96/ss_fb98193530f5115a1f02cd3fd9a1fb793380ef96.1920x1080.jpg?t=1793713843",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224440/3a58d745ecf389b13254868b5dc5dab17e40e202/ss_3a58d745ecf389b13254868b5dc5dab17e40e202.1920x1080.jpg?t=1793713843",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224440/9a13db1fff32ef798c0bc12dc1415d4cb1f36ded/ss_9a13db1fff32ef798c0bc12dc1415d4cb1f36ded.1920x1080.jpg?t=1793713843",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224440/deeb771044f4ed5c3b1fff2e6a9ff0a3deefcc11/ss_deeb771044f4ed5c3b1fff2e6a9ff0a3deefcc11.1920x1080.jpg?t=1793713843"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224440/f12cab4f59b276cdea13ac707f921d285e567b89/header.jpg?t=1793713843",
+  "cardImageAlt": "Vug: From Caves to Stars official Steam artwork",
+  "overview": [
+    "Juoni Games’ upcoming space adventure sends players into simulated terrain to retrieve resources for a wider galactic campaign.",
+    "The official Steam listing links a separate free demo. Listed platforms: Windows, Linux."
+  ]
+}

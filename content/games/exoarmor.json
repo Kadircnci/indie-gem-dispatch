@@ -1,0 +1,28 @@
+{
+  "slug": "exoarmor",
+  "title": "ExoArmor",
+  "developer": "Crucial Fusion",
+  "genres": [
+    "Arcade",
+    "Shooter"
+  ],
+  "platforms": [
+    "iOS"
+  ],
+  "status": "Released",
+  "demo": null,
+  "description": "ExoArmor sends an invasion over thirty cities in self-contained battles.",
+  "store": "https://apps.apple.com/app/exoarmor/id1486497323",
+  "source": "https://apps.apple.com/app/exoarmor/id1486497323",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Paid game",
+  "releaseState": "Released",
+  "cardImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/e4/55/cbe4556c-8815-cf16-30d7-1003558151e2/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+  "cardImageAlt": "ExoArmor official artwork",
+  "overview": [
+    "ExoArmor sends an invasion over thirty cities in self-contained battles.",
+    "The App Store lists this as a paid iOS game and gives iOS 11 as the minimum. Check the listing for current pricing and compatibility on your device."
+  ]
+}

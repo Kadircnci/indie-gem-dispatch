@@ -1,0 +1,35 @@
+{
+  "slug": "the-apartment",
+  "title": "The Apartment",
+  "developer": "Ultima Thule Labs",
+  "publisher": "Ultima Thule Labs",
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": false,
+  "description": "Ultima Thule Labs is making a first-person horror game about a neighbour who knows what arrives at your door.",
+  "store": "https://store.steampowered.com/app/4333430/",
+  "source": "https://store.steampowered.com/app/4333430/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333430/520b8b4a3b87981f28ff84c1efe34da13764efce/ss_520b8b4a3b87981f28ff84c1efe34da13764efce.1920x1080.jpg?t=1793761198",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333430/061203e2a0d976e4265140979aad793c8a4c8a5e/ss_061203e2a0d976e4265140979aad793c8a4c8a5e.1920x1080.jpg?t=1793761198",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333430/0e281b77b8e865c64ad2a4b73e5419c7d5a589ae/ss_0e281b77b8e865c64ad2a4b73e5419c7d5a589ae.1920x1080.jpg?t=1793761198",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333430/84d1446f070c011069056d715b1b70cd1cc2663d/ss_84d1446f070c011069056d715b1b70cd1cc2663d.1920x1080.jpg?t=1793761198"
+  ],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4333430/c865fe458644c5570a18cac1244751a1fe296a4e/header.jpg?t=1793761198",
+  "cardImageAlt": "The Apartment official Steam artwork",
+  "overview": [
+    "Ultima Thule Labs is making a first-person horror game about a neighbour who knows what arrives at your door.",
+    "The official Steam listing is the place to follow release information. Listed platform: Windows."
+  ]
+}

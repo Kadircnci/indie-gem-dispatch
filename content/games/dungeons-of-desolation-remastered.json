@@ -1,0 +1,34 @@
+{
+  "slug": "dungeons-of-desolation-remastered",
+  "title": "Dungeons of Desolation Remastered",
+  "developer": "OnlyLuck Games",
+  "publisher": "OnlyLuck Games",
+  "genres": [
+    "RPG"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": false,
+  "description": "OnlyLuck Games is revisiting its 2012 roguelike as a turn-based grid crawler on Steam.",
+  "store": "https://store.steampowered.com/app/4682450/",
+  "source": "https://store.steampowered.com/app/4682450/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682450/04aaa04dd57e507edcf9a2a9a8e7684338620da7/ss_04aaa04dd57e507edcf9a2a9a8e7684338620da7.1920x1080.jpg?t=1788792858",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682450/3c2fca1f1c62ec4908e62b1d6c513ea3de6dbc12/ss_3c2fca1f1c62ec4908e62b1d6c513ea3de6dbc12.1920x1080.jpg?t=1788792858",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682450/bf698fee1993b4da24ec05cfeac3fd12d4798308/ss_bf698fee1993b4da24ec05cfeac3fd12d4798308.1920x1080.jpg?t=1788792858",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682450/e995da51aa58276a7d41d32ed70815e559528dc3/ss_e995da51aa58276a7d41d32ed70815e559528dc3.1920x1080.jpg?t=1788792858"
+  ],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682450/ec0dd7686a22cac535036f672d5cb85d665ceee1/header.jpg?t=1788792858",
+  "cardImageAlt": "Dungeons of Desolation Remastered official Steam artwork",
+  "overview": [
+    "OnlyLuck Games is revisiting its 2012 roguelike as a turn-based grid crawler on Steam.",
+    "The official Steam listing is the place to follow release information. Listed platform: Windows."
+  ]
+}

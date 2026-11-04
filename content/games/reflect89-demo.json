@@ -1,0 +1,35 @@
+{
+  "slug": "reflect89-demo",
+  "title": "REFLECT89 Demo",
+  "developer": "EiSee Games",
+  "publisher": "EiSee Games",
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-10-20",
+  "status": "Demo available",
+  "demo": true,
+  "description": "EiSee Games’ free demo lets players choose CORE or AURA and build their score around timed projectile reflections.",
+  "store": "https://store.steampowered.com/app/5436170/",
+  "source": "https://store.steampowered.com/app/5436170/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/eb5f78428cc1b13954ea0fa933b35ece6260b74b/ss_eb5f78428cc1b13954ea0fa933b35ece6260b74b.1920x1080.jpg?t=1793450669",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/c01eaa22833e3cac89c154e85adccef67eb74254/ss_c01eaa22833e3cac89c154e85adccef67eb74254.1920x1080.jpg?t=1793450669",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/ff6d1f3c0052013a693c419fb165c20d8f00a072/ss_ff6d1f3c0052013a693c419fb165c20d8f00a072.1920x1080.jpg?t=1793450669",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/49c2beb39be6c023cd6c1a7c51130d51391a4a9e/ss_49c2beb39be6c023cd6c1a7c51130d51391a4a9e.1920x1080.jpg?t=1793450669"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5436170/4fd8389fa64b6de6f9d980ced304b339a40f2757/header.jpg?t=1793450669",
+  "cardImageAlt": "REFLECT89 Demo official Steam artwork",
+  "overview": [
+    "EiSee Games’ free demo lets players choose CORE or AURA and build their score around timed projectile reflections.",
+    "The linked Steam entry is the free demo. Listed platform: Windows."
+  ]
+}

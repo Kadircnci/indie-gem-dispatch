@@ -1,0 +1,28 @@
+{
+  "slug": "astro-loopers-demo-community-spotlight",
+  "title": "Astro Loopers turns past moves into teammates in its free puzzle demo",
+  "description": "BitGroove’s Steam demo combines three-dimensional block puzzles with time loops that replay previous actions.",
+  "author": "Kadir Çanakcı",
+  "published": "2026-11-04T14:41:59.693Z",
+  "updated": "2026-11-04T14:41:59.693Z",
+  "game": "astro-loopers-demo",
+  "source": "https://x.com/AstroLoopers_EN/status/2117931508757659778",
+  "sourceDate": "2026-11-04T10:46:35.609Z",
+  "sections": [
+    {
+      "heading": "What caught our attention",
+      "paragraphs": [
+        "A move can be useful in a later loop because a past character will repeat it. That turns route planning into a timing problem: think about what the current character should do while a previous version carries out an earlier sequence. The developer shared both a trailer and a playable demo in the callout."
+      ]
+    },
+    {
+      "heading": "Where to start",
+      "paragraphs": [
+        "The linked Steam entry is the free demo. Listed platform: Windows."
+      ]
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4141810/2a77ba8c36c7b02e7b4a98878a566ff4ea470658/ss_2a77ba8c36c7b02e7b4a98878a566ff4ea470658.1920x1080.jpg?t=1793239365",
+  "imageAlt": "Astro Loopers Demo official gameplay screenshot",
+  "sponsored": false
+}

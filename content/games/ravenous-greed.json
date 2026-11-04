@@ -1,0 +1,37 @@
+{
+  "slug": "ravenous-greed",
+  "title": "Ravenous Greed",
+  "developer": "Lillymo Games",
+  "publisher": "Lillymo Games",
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "RPG"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "Lillymo Games combines platforming and minigames with a treasure hoard that feeds progression.",
+  "store": "https://store.steampowered.com/app/4685120/",
+  "source": "https://store.steampowered.com/app/4685120/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685120/19015b4a56304e096aee7f72d1a08c1cba86cd5d/ss_19015b4a56304e096aee7f72d1a08c1cba86cd5d.1920x1080.jpg?t=1791303282",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685120/35394a9ad9e3cb3f4a7f2e7195598baf4b8dd64c/ss_35394a9ad9e3cb3f4a7f2e7195598baf4b8dd64c.1920x1080.jpg?t=1791303282",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685120/8e30819b6b063d8f23b60f90c50b509c514e80c4/ss_8e30819b6b063d8f23b60f90c50b509c514e80c4.1920x1080.jpg?t=1791303282",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685120/7b2a7d4154d62ed6371a003a8c0b0dbc0acedfc0/ss_7b2a7d4154d62ed6371a003a8c0b0dbc0acedfc0.1920x1080.jpg?t=1791303282"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685120/496cb94a0698894d6a4467a8b500701bf248b69d/header.jpg?t=1791303282",
+  "cardImageAlt": "Ravenous Greed official Steam artwork",
+  "overview": [
+    "Lillymo Games combines platforming and minigames with a treasure hoard that feeds progression.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

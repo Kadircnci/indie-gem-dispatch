@@ -1,0 +1,36 @@
+{
+  "slug": "boxbox-together",
+  "title": "boxBox:Together!",
+  "developer": "Empty Games",
+  "publisher": "Empty Games",
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": false,
+  "description": "Empty Games’ upcoming warehouse game combines sorting and scanning with physics, cargo vehicles and a crocodile hazard.",
+  "store": "https://store.steampowered.com/app/5203100/",
+  "source": "https://store.steampowered.com/app/5203100/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203100/97d46c3bd8360ece285d7d05b814bc020636ca20/ss_97d46c3bd8360ece285d7d05b814bc020636ca20.1920x1080.jpg?t=1793723882",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203100/8770b46985b542fd824b4cf2db41b5138276d27f/ss_8770b46985b542fd824b4cf2db41b5138276d27f.1920x1080.jpg?t=1793723882",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203100/54e9f55e943cf158514f7a4dcda5cc74b83ba30d/ss_54e9f55e943cf158514f7a4dcda5cc74b83ba30d.1920x1080.jpg?t=1793723882",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203100/cd50e65c1db3c7988e69f3c3f6abcef50178fea2/ss_cd50e65c1db3c7988e69f3c3f6abcef50178fea2.1920x1080.jpg?t=1793723882"
+  ],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5203100/c64ef052574cf6320d56de08cac37f29bb839be1/header.jpg?t=1793723882",
+  "cardImageAlt": "boxBox:Together! official Steam artwork",
+  "overview": [
+    "Empty Games’ upcoming warehouse game combines sorting and scanning with physics, cargo vehicles and a crocodile hazard.",
+    "The official Steam listing is the place to follow release information. Listed platform: Windows."
+  ]
+}

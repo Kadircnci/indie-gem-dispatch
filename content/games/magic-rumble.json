@@ -1,0 +1,29 @@
+{
+  "slug": "magic-rumble",
+  "title": "Magic Rumble",
+  "developer": "The_Aces",
+  "genres": [
+    "Strategy",
+    "Deckbuilder",
+    "Auto battler"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "status": "In development",
+  "demo": null,
+  "description": "The developer’s itch.io page describes building a ten-card deck, buying troops and merging matching copies to strengthen an army.",
+  "store": "https://the-aces.itch.io/magic-rumble",
+  "source": "https://the-aces.itch.io/magic-rumble",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "/assets/gem.svg",
+  "cardImageAlt": "Indie Gem Dispatch artwork",
+  "overview": [
+    "The developer’s itch.io page describes building a ten-card deck, buying troops and merging matching copies to strengthen an army.",
+    "The Windows download is a free beta. The store identifies it as in development and lists local two-player support alongside solo modes."
+  ]
+}

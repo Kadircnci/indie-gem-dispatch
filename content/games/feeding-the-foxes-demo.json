@@ -1,0 +1,37 @@
+{
+  "slug": "feeding-the-foxes-demo",
+  "title": "Feeding the Foxes Demo",
+  "developer": "Mister Smiles",
+  "publisher": "Mister Smiles",
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "releaseDate": "2026-10-31",
+  "status": "Demo available",
+  "demo": true,
+  "description": "Mister Smiles’ visual novel follows Dotty and a nightly habit of feeding hungry foxes.",
+  "store": "https://store.steampowered.com/app/5454570/",
+  "source": "https://store.steampowered.com/app/5454570/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454570/8a9fdf246b9f238759b724da78754ea81021d316/ss_8a9fdf246b9f238759b724da78754ea81021d316.1920x1080.jpg?t=1793724976",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454570/e9e3d19b6a7f9fbd52f9ec9c5c393645ca143d66/ss_e9e3d19b6a7f9fbd52f9ec9c5c393645ca143d66.1920x1080.jpg?t=1793724976",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454570/c8a148474fc90b37e48e240cf7cac313141d8aa7/ss_c8a148474fc90b37e48e240cf7cac313141d8aa7.1920x1080.jpg?t=1793724976",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454570/5a332738a615054276d8972bfd0ee7ea5a8834ee/ss_5a332738a615054276d8972bfd0ee7ea5a8834ee.1920x1080.jpg?t=1793724976"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454570/1dd191dc52de7d1b560f17eacc87891d4c58f11f/header.jpg?t=1793724976",
+  "cardImageAlt": "Feeding the Foxes Demo official Steam artwork",
+  "overview": [
+    "Mister Smiles’ visual novel follows Dotty and a nightly habit of feeding hungry foxes.",
+    "The linked Steam entry is the free demo. Listed platforms: Windows, macOS, Linux."
+  ]
+}

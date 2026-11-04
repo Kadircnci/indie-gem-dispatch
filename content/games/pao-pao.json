@@ -1,0 +1,36 @@
+{
+  "slug": "pao-pao",
+  "title": "PAO PAO",
+  "developer": "ArtDock",
+  "publisher": "Dreland Enterprises",
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-10-26",
+  "status": "Early Access",
+  "demo": false,
+  "description": "ArtDock’s released life sim supports solo play or co-op with up to three friends.",
+  "store": "https://store.steampowered.com/app/3024130/",
+  "source": "https://store.steampowered.com/app/3024130/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024130/0603a7ea71645b98ad0b884db27ff3846fd0ce4e/ss_0603a7ea71645b98ad0b884db27ff3846fd0ce4e.1920x1080.jpg?t=1793607167",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024130/7fd8562947f8f2efcbe36fc536c9d91d27a8632f/ss_7fd8562947f8f2efcbe36fc536c9d91d27a8632f.1920x1080.jpg?t=1793607167",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024130/76f94a5a71f0ace04091872ef27ead0cf815db15/ss_76f94a5a71f0ace04091872ef27ead0cf815db15.1920x1080.jpg?t=1793607167",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024130/d903896e3507b8dbca2af9cd2f3baa2b90c284f4/ss_d903896e3507b8dbca2af9cd2f3baa2b90c284f4.1920x1080.jpg?t=1793607167"
+  ],
+  "sponsored": false,
+  "access": "Paid game",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024130/8d729d070576d199d119bff0de78022bb4151404/header.jpg?t=1793607167",
+  "cardImageAlt": "PAO PAO official Steam artwork",
+  "overview": [
+    "ArtDock’s released life sim supports solo play or co-op with up to three friends.",
+    "The official Steam page lists the game as in Early Access. Listed platform: Windows."
+  ]
+}

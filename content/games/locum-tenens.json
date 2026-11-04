@@ -1,0 +1,29 @@
+{
+  "slug": "locum-tenens",
+  "title": "Locum Tenens",
+  "developer": "Deriv’era",
+  "genres": [
+    "Shooter",
+    "Retro"
+  ],
+  "platforms": [
+    "PSP",
+    "Windows"
+  ],
+  "status": "Released",
+  "demo": null,
+  "description": "The unusual part of this submission is the target hardware.",
+  "store": "https://derivieragames.itch.io/locum-tenens",
+  "source": "https://derivieragames.itch.io/locum-tenens",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Paid game",
+  "releaseState": "Released",
+  "cardImage": "https://img.itch.zone/aW1nLzIzMDIzNzg0LnBuZw==/original/%2B1T%2B3d.png",
+  "cardImageAlt": "Locum Tenens official artwork",
+  "overview": [
+    "The unusual part of this submission is the target hardware.",
+    "The creator provides Windows emulator instructions and explains the homebrew requirements for original PSP hardware on itch.io."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "meka-gakuen",
+  "title": "Meka Gakuen",
+  "developer": "Jack Wilds",
+  "publisher": "Jack Wilds",
+  "genres": [
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Strategy"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-12-30",
+  "status": "Coming soon",
+  "demo": false,
+  "description": "Jack Wilds’ upcoming tactics game pairs school management with a roster of cadets who can be lost permanently.",
+  "store": "https://store.steampowered.com/app/5495910/",
+  "source": "https://store.steampowered.com/app/5495910/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495910/662d0b7ee66d9eef21490c07fe2568029b98af18/ss_662d0b7ee66d9eef21490c07fe2568029b98af18.1920x1080.jpg?t=1793719927",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495910/a317e5bd22a5ff388971f82c9150234604d55faf/ss_a317e5bd22a5ff388971f82c9150234604d55faf.1920x1080.jpg?t=1793719927",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495910/1a861a1ab5bb9bb779322790ea290985997222af/ss_1a861a1ab5bb9bb779322790ea290985997222af.1920x1080.jpg?t=1793719927",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495910/f39ec9f17e541a5457f5a9f40e3ece3bd5a4257c/ss_f39ec9f17e541a5457f5a9f40e3ece3bd5a4257c.1920x1080.jpg?t=1793719927"
+  ],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495910/83a725bf0e03cb09c9a4e653da1635251beb468d/header.jpg?t=1793719927",
+  "cardImageAlt": "Meka Gakuen official Steam artwork",
+  "overview": [
+    "Jack Wilds’ upcoming tactics game pairs school management with a roster of cadets who can be lost permanently.",
+    "The official Steam listing is the place to follow release information. Listed platform: Windows."
+  ]
+}

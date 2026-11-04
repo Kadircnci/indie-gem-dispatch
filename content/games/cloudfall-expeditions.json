@@ -1,0 +1,28 @@
+{
+  "slug": "cloudfall-expeditions",
+  "title": "Cloudfall: Expeditions",
+  "developer": "Discomonk",
+  "genres": [
+    "Strategy",
+    "Turn-based strategy"
+  ],
+  "platforms": [
+    "Android"
+  ],
+  "status": "In development",
+  "demo": null,
+  "description": "The developer’s reply shows one turn of a hex strategy game in which expeditions make plans in secret before their orders resolve together.",
+  "store": "https://thegreatcloudgame.life/expeditions/press/",
+  "source": "https://thegreatcloudgame.life/expeditions/press/",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://expeditions.thegreatcloudgame.life/media/og-cover.png",
+  "cardImageAlt": "Cloudfall: Expeditions official artwork",
+  "overview": [
+    "The developer’s reply shows one turn of a hex strategy game in which expeditions make plans in secret before their orders resolve together.",
+    "The reply names November 19 as the Google Play target. iOS timing remains unconfirmed, and the official press kit describes additional platforms as plans."
+  ]
+}

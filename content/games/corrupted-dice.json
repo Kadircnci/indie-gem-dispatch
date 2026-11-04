@@ -1,0 +1,36 @@
+{
+  "slug": "corrupted-dice",
+  "title": "Corrupted Dice",
+  "developer": "For Tomorrow Studio",
+  "publisher": "For Tomorrow Studio",
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2027-02-02",
+  "status": "Coming soon",
+  "demo": true,
+  "description": "For Tomorrow Studio’s Steam demo pairs dice and relic combos with a rule that gives each die a limited lifespan.",
+  "store": "https://store.steampowered.com/app/4734800/",
+  "source": "https://store.steampowered.com/app/4734800/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734800/61f53fe3c110f80f33c51c1481d3d7a456d33684/ss_61f53fe3c110f80f33c51c1481d3d7a456d33684.1920x1080.jpg?t=1792791980",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734800/6cb4443149455d1e8f9023577032912eca1baa44/ss_6cb4443149455d1e8f9023577032912eca1baa44.1920x1080.jpg?t=1792791980",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734800/5cf7902555ae941d7cf6812d42b0f2dad1ebde55/ss_5cf7902555ae941d7cf6812d42b0f2dad1ebde55.1920x1080.jpg?t=1792791980",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734800/070d0d54195cf8a5eadd5919fd5dd9341a1df6cd/ss_070d0d54195cf8a5eadd5919fd5dd9341a1df6cd.1920x1080.jpg?t=1792791980"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4734800/294c19abb3440e27d2f730b09a2001067f264df9/header.jpg?t=1792791980",
+  "cardImageAlt": "Corrupted Dice official Steam artwork",
+  "overview": [
+    "For Tomorrow Studio’s Steam demo pairs dice and relic combos with a rule that gives each die a limited lifespan.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

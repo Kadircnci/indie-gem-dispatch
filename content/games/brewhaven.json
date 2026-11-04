@@ -1,0 +1,38 @@
+{
+  "slug": "brewhaven",
+  "title": "Brewhaven",
+  "developer": "Wellfall Studios LLC",
+  "publisher": "Wellfall Studios LLC",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Simulation"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": false,
+  "description": "Wellfall Studios’ colony game links combat beers, tavern service and village defence.",
+  "store": "https://store.steampowered.com/app/5244350/",
+  "source": "https://store.steampowered.com/app/5244350/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244350/29e87c3586a258cc0b127db148419a7b5e031190/ss_29e87c3586a258cc0b127db148419a7b5e031190.1920x1080.jpg?t=1791828427",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244350/483bb540fd83879e6d1ece0ce52c9ec80c84cac6/ss_483bb540fd83879e6d1ece0ce52c9ec80c84cac6.1920x1080.jpg?t=1791828427",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244350/f6bc35a88f5ff67a2906dfc4fa314258489f5fd0/ss_f6bc35a88f5ff67a2906dfc4fa314258489f5fd0.1920x1080.jpg?t=1791828427",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244350/2b432baa3e16f61e563bb6f3c4a51e0bbe8fc77d/ss_2b432baa3e16f61e563bb6f3c4a51e0bbe8fc77d.1920x1080.jpg?t=1791828427"
+  ],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244350/7cfeca47e721a569e5fefeddcf037233c90fc06d/header.jpg?t=1791828427",
+  "cardImageAlt": "Brewhaven official Steam artwork",
+  "overview": [
+    "Wellfall Studios’ colony game links combat beers, tavern service and village defence.",
+    "The official Steam listing is the place to follow release information. Listed platform: Windows."
+  ]
+}

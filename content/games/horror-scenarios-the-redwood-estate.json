@@ -1,0 +1,36 @@
+{
+  "slug": "horror-scenarios-the-redwood-estate",
+  "title": "Horror Scenarios: The Redwood Estate",
+  "developer": "Studios O.S.A.A.T.",
+  "publisher": "Studios O.S.A.A.T.",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-10-02",
+  "status": "Early Access",
+  "demo": true,
+  "description": "Studios O.S.A.A.T. has released its estate investigation in Early Access alongside a separate Steam demo.",
+  "store": "https://store.steampowered.com/app/4014460/",
+  "source": "https://store.steampowered.com/app/4014460/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a/ss_e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a.1920x1080.jpg?t=1792366160",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/6133eba58a96ad28f26a93489d9b1d0b29c16812/ss_6133eba58a96ad28f26a93489d9b1d0b29c16812.1920x1080.jpg?t=1792366160",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/545530277607ba7bd5a5d3fff9f90675a5044927/ss_545530277607ba7bd5a5d3fff9f90675a5044927.1920x1080.jpg?t=1792366160",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3/ss_e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3.1920x1080.jpg?t=1792366160"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e09ebd352376f064c03ef6c0cbb7f2be692d0a42/header.jpg?t=1792366160",
+  "cardImageAlt": "Horror Scenarios: The Redwood Estate official Steam artwork",
+  "overview": [
+    "Studios O.S.A.A.T. has released its estate investigation in Early Access alongside a separate Steam demo.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

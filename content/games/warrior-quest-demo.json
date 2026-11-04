@@ -1,0 +1,37 @@
+{
+  "slug": "warrior-quest-demo",
+  "title": "Warrior Quest Demo",
+  "developer": "Wizard of the North",
+  "publisher": "Wizard of the North",
+  "genres": [
+    "Indie",
+    "RPG"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "releaseDate": "2026-08-29",
+  "status": "Demo available",
+  "demo": true,
+  "description": "Wizard of the North’s dark-fantasy crawler gives bargaining, bluffing and stealth a place alongside combat.",
+  "store": "https://store.steampowered.com/app/5120060/",
+  "source": "https://store.steampowered.com/app/5120060/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/b2fd3c1417948a34ffc853b60b3d1897c78e0871/ss_b2fd3c1417948a34ffc853b60b3d1897c78e0871.1920x1080.jpg?t=1792597628",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/8ab8eb1aba63d8600a2d26d42ed0bd8e404997f3/ss_8ab8eb1aba63d8600a2d26d42ed0bd8e404997f3.1920x1080.jpg?t=1792597628",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/2e0a00cd0a41ef545128ce4fa341651dbfd1e271/ss_2e0a00cd0a41ef545128ce4fa341651dbfd1e271.1920x1080.jpg?t=1792597628",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/ed3d2759ee6b3f89cea111a0de94adb7893f31d5/ss_ed3d2759ee6b3f89cea111a0de94adb7893f31d5.1920x1080.jpg?t=1792597628"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120060/99da0017b7dc97fb2146d7d1384e2da21860a5fb/header.jpg?t=1792597628",
+  "cardImageAlt": "Warrior Quest Demo official Steam artwork",
+  "overview": [
+    "Wizard of the North’s dark-fantasy crawler gives bargaining, bluffing and stealth a place alongside combat.",
+    "The linked Steam entry is the free demo. Listed platforms: Windows, macOS, Linux."
+  ]
+}

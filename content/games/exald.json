@@ -1,0 +1,28 @@
+{
+  "slug": "exald",
+  "title": "EXALD",
+  "developer": "DigifluxStudios",
+  "genres": [
+    "Visual novel",
+    "Science fiction"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "status": "In development",
+  "demo": null,
+  "description": "Alpha 0.1 starts aboard the CSS Via Argentum and introduces the visual novel’s character-driven side.",
+  "store": "https://digifluxstudios.itch.io/exald",
+  "source": "https://digifluxstudios.itch.io/exald",
+  "verified": "2026-11-04",
+  "screenshots": [],
+  "sponsored": false,
+  "access": "Unconfirmed",
+  "releaseState": "Upcoming",
+  "cardImage": "https://img.itch.zone/aW1nLzMxNzc1OTE1LmpwZw==/original/mY9R1r.jpg",
+  "cardImageAlt": "EXALD official artwork",
+  "overview": [
+    "Alpha 0.1 starts aboard the CSS Via Argentum and introduces the visual novel’s character-driven side.",
+    "The Windows build is available on itch.io. The developer marks some elements as placeholders and discloses AI assistance on the same page."
+  ]
+}

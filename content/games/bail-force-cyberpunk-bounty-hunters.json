@@ -1,0 +1,36 @@
+{
+  "slug": "bail-force-cyberpunk-bounty-hunters",
+  "title": "Bail Force: Cyberpunk Bounty Hunters",
+  "developer": "SeblaccSoft",
+  "publisher": "YSY Softworks",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-01-16",
+  "status": "Released",
+  "demo": true,
+  "description": "SeblaccSoft’s released action roguelite pits players against drones and opponents that adapt to their approach.",
+  "store": "https://store.steampowered.com/app/2398140/",
+  "source": "https://store.steampowered.com/app/2398140/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398140/5903b40d37446c42565dd47efb3b69c30aed4dee/ss_5903b40d37446c42565dd47efb3b69c30aed4dee.1920x1080.jpg?t=1793592119",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398140/0599bc7d91ce5c8a8c150fecbf4044bd91dfe036/ss_0599bc7d91ce5c8a8c150fecbf4044bd91dfe036.1920x1080.jpg?t=1793592119",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398140/72eddafdcd5c0d2c8c580e60edd06ec741c44bc5/ss_72eddafdcd5c0d2c8c580e60edd06ec741c44bc5.1920x1080.jpg?t=1793592119",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398140/812158b34e96d2c7c32c5273ece3ba160d3ba490/ss_812158b34e96d2c7c32c5273ece3ba160d3ba490.1920x1080.jpg?t=1793592119"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2398140/292e7e389ed9f130f1a4622b54e192828ed415a7/header.jpg?t=1793592119",
+  "cardImageAlt": "Bail Force: Cyberpunk Bounty Hunters official Steam artwork",
+  "overview": [
+    "SeblaccSoft’s released action roguelite pits players against drones and opponents that adapt to their approach.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

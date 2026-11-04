@@ -1,0 +1,36 @@
+{
+  "slug": "whelm",
+  "title": "Whelm",
+  "developer": "Lesser Games",
+  "publisher": "Lesser Games",
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2025-12-11",
+  "status": "Early Access",
+  "demo": false,
+  "description": "Lesser Games pitched a released exploration game starring a fashionable, semi-aquatic toddler.",
+  "store": "https://store.steampowered.com/app/2906320/",
+  "source": "https://store.steampowered.com/app/2906320/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906320/0b92bf77d14786096e66699a38fc0ac2b0576ec2/ss_0b92bf77d14786096e66699a38fc0ac2b0576ec2.1920x1080.jpg?t=1793721122",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906320/13273bf26e286b5d5d2431ca1ccdc9358784e92c/ss_13273bf26e286b5d5d2431ca1ccdc9358784e92c.1920x1080.jpg?t=1793721122",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906320/d73f26c143a564140a63f393fc8af2af8ce36523/ss_d73f26c143a564140a63f393fc8af2af8ce36523.1920x1080.jpg?t=1793721122",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906320/72348479eb63bfc99bccee6779184fc068a10165/ss_72348479eb63bfc99bccee6779184fc068a10165.1920x1080.jpg?t=1793721122"
+  ],
+  "sponsored": false,
+  "access": "Paid game",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2906320/948adf365e60ae59f15bb858d82eaec1b349c5bd/header.jpg?t=1793721122",
+  "cardImageAlt": "Whelm official Steam artwork",
+  "overview": [
+    "Lesser Games pitched a released exploration game starring a fashionable, semi-aquatic toddler.",
+    "The official Steam page lists the game as in Early Access. Listed platform: Windows."
+  ]
+}

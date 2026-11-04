@@ -1,0 +1,34 @@
+{
+  "slug": "chronicles-of-prozis",
+  "title": "Chronicles of Prozis",
+  "developer": "DGIANN Games",
+  "publisher": "DGIANN Games",
+  "genres": [
+    "RPG"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "DGIANN Games is pairing a story about a threat to Prozis with the freedom to explore at your own pace.",
+  "store": "https://store.steampowered.com/app/5183150/",
+  "source": "https://store.steampowered.com/app/5183150/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183150/77f1b8255ce5a873c0fbaf39aa1a8fa6212c5eee/ss_77f1b8255ce5a873c0fbaf39aa1a8fa6212c5eee.1920x1080.jpg?t=1793241066",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183150/628f6e8adb6822f541aefad210420f9772a48030/ss_628f6e8adb6822f541aefad210420f9772a48030.1920x1080.jpg?t=1793241066",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183150/c33be125ad7e02a6db2108efa4713870b1958def/ss_c33be125ad7e02a6db2108efa4713870b1958def.1920x1080.jpg?t=1793241066",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183150/d8caf8e84d5a6b710c238a0459b7e82dde96d4bd/ss_d8caf8e84d5a6b710c238a0459b7e82dde96d4bd.1920x1080.jpg?t=1793241066"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183150/087c1d6ddd43a68251a5873b50aba9a03b95722d/header.jpg?t=1793241066",
+  "cardImageAlt": "Chronicles of Prozis official Steam artwork",
+  "overview": [
+    "DGIANN Games is pairing a story about a threat to Prozis with the freedom to explore at your own pace.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

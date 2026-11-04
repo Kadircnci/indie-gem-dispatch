@@ -1,0 +1,35 @@
+{
+  "slug": "karei-endless-death-match",
+  "title": "KAREI - ENDLESS DEATH MATCH",
+  "developer": "Phase Co., Ltd.",
+  "publisher": "Phase Co., Ltd.",
+  "genres": [
+    "Indie",
+    "Strategy"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-11-22",
+  "status": "Coming soon",
+  "demo": true,
+  "description": "Phase’s demo introduces a turn-based roguelike in which a kunoichi reads each floor as a grid puzzle.",
+  "store": "https://store.steampowered.com/app/4937320/",
+  "source": "https://store.steampowered.com/app/4937320/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937320/8e83d50825f53dc11b21b58f0f71f9ba44514328/ss_8e83d50825f53dc11b21b58f0f71f9ba44514328.1920x1080.jpg?t=1793668499",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937320/70958a3cda95b9b718cd43ef8b808b3590b6933c/ss_70958a3cda95b9b718cd43ef8b808b3590b6933c.1920x1080.jpg?t=1793668499",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937320/d4dff1dc41d8c8da4f67b897201f9abebd04fe79/ss_d4dff1dc41d8c8da4f67b897201f9abebd04fe79.1920x1080.jpg?t=1793668499",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937320/9777a6489bfd57d3d3f705b55e7c78167c912dae/ss_9777a6489bfd57d3d3f705b55e7c78167c912dae.1920x1080.jpg?t=1793668499"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937320/988139d5e0d8bba61b171c9349802a9319a649a7/header.jpg?t=1793668499",
+  "cardImageAlt": "KAREI - ENDLESS DEATH MATCH official Steam artwork",
+  "overview": [
+    "Phase’s demo introduces a turn-based roguelike in which a kunoichi reads each floor as a grid puzzle.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

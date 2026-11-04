@@ -1,0 +1,36 @@
+{
+  "slug": "ghillie-wars",
+  "title": "Ghillie Wars",
+  "developer": "J2LRG Games",
+  "publisher": "J2Large Games LLC",
+  "genres": [
+    "Action",
+    "Indie",
+    "Strategy"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": "2026-10-16",
+  "status": "Released",
+  "demo": false,
+  "description": "J2LRG Games’ multiplayer sniper game gives players the same rifle and camouflage options, then asks them to make the terrain work for them.",
+  "store": "https://store.steampowered.com/app/5211690/",
+  "source": "https://store.steampowered.com/app/5211690/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211690/fbeaea845fcec41e30572a9c19896729b20708fe/ss_fbeaea845fcec41e30572a9c19896729b20708fe.1920x1080.jpg?t=1792245767",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211690/f4c30179824c7c3e3825f5c7a36ae930374960fe/ss_f4c30179824c7c3e3825f5c7a36ae930374960fe.1920x1080.jpg?t=1792245767",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211690/67ed8ccc51cbf24a6a99f27a7838a8a3dd4ee25b/ss_67ed8ccc51cbf24a6a99f27a7838a8a3dd4ee25b.1920x1080.jpg?t=1792245767",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211690/af15ec7c131d1dc491ade8617db567cfa898c326/ss_af15ec7c131d1dc491ade8617db567cfa898c326.1920x1080.jpg?t=1792245767"
+  ],
+  "sponsored": false,
+  "access": "Paid game",
+  "releaseState": "Released",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5211690/961f3bc630036115777344cda9246c73fd5a4a4a/header.jpg?t=1792245767",
+  "cardImageAlt": "Ghillie Wars official Steam artwork",
+  "overview": [
+    "J2LRG Games’ multiplayer sniper game gives players the same rifle and camouflage options, then asks them to make the terrain work for them.",
+    "The official Steam page lists the game as released. Listed platform: Windows."
+  ]
+}
