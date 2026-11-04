@@ -1,0 +1,37 @@
+{
+  "slug": "fate-pack",
+  "title": "FATE PACK",
+  "developer": "RiseMinnow",
+  "publisher": "RiseMinnow",
+  "genres": [
+    "Indie",
+    "Massively Multiplayer",
+    "RPG",
+    "Strategy"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "RiseMinnow’s upcoming auto-battler asks players to merge weapons and choose six items for their arena loadout.",
+  "store": "https://store.steampowered.com/app/4924270/",
+  "source": "https://store.steampowered.com/app/4924270/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/0f7826f2a79c30c386429abd712e0d7346db081b/ss_0f7826f2a79c30c386429abd712e0d7346db081b.1920x1080.jpg?t=1793806128",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/2ad90636326c471926256e41494522a65ffdda6e/ss_2ad90636326c471926256e41494522a65ffdda6e.1920x1080.jpg?t=1793806128",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/2bdc623ab743cfe786a8ed4c4ed91328ed115ab1/ss_2bdc623ab743cfe786a8ed4c4ed91328ed115ab1.1920x1080.jpg?t=1793806128",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/b78eea256562bdadfcf4965d4f9a43b073979269/ss_b78eea256562bdadfcf4965d4f9a43b073979269.1920x1080.jpg?t=1793806128"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/49bc47faba8fe962b96d71ea3f1ab525d628a956/header.jpg?t=1793806128",
+  "cardImageAlt": "FATE PACK official Steam artwork",
+  "overview": [
+    "RiseMinnow’s upcoming auto-battler asks players to merge weapons and choose six items for their arena loadout.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

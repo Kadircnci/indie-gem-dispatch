@@ -1,0 +1,36 @@
+{
+  "slug": "white-line-north-dog-sled-racing",
+  "title": "White Line North: Dog Sled Racing",
+  "developer": "Bashabeth Games",
+  "publisher": "Bashabeth Games",
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Racing"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "releaseDate": null,
+  "status": "Coming soon",
+  "demo": true,
+  "description": "Bashabeth Games connects kennel management and dog breeding with racing on snow, ice and mountain trails.",
+  "store": "https://store.steampowered.com/app/5495940/",
+  "source": "https://store.steampowered.com/app/5495940/",
+  "verified": "2026-11-04",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.1920x1080.jpg?t=1793750530",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/b9d9c97b7188be51021ef9ea6408c9b33c83bb2b/ss_b9d9c97b7188be51021ef9ea6408c9b33c83bb2b.1920x1080.jpg?t=1793750530",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/7e9cbd08229ad75f1e58fcb6b002f3df5b42a559/ss_7e9cbd08229ad75f1e58fcb6b002f3df5b42a559.1920x1080.jpg?t=1793750530",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/25ebd86eb47c2638ed0cd40193ff11b6b0228762/ss_25ebd86eb47c2638ed0cd40193ff11b6b0228762.1920x1080.jpg?t=1793750530"
+  ],
+  "sponsored": false,
+  "access": "Free demo",
+  "releaseState": "Upcoming",
+  "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/5adade215a1cb33bd8be4aecfa248ed60645bc1f/header.jpg?t=1793750530",
+  "cardImageAlt": "White Line North: Dog Sled Racing official Steam artwork",
+  "overview": [
+    "Bashabeth Games connects kennel management and dog breeding with racing on snow, ice and mountain trails.",
+    "The official Steam listing links a separate free demo. Listed platform: Windows."
+  ]
+}

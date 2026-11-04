@@ -342,5 +342,36 @@
     "src": "https://img.itch.zone/aW1nLzMxNzcwMDQyLnBuZw==/original/u8e7oY.png",
     "alt": "TomoTravelMusic official artwork",
     "source": "https://tomotravel.itch.io/tomotravelmusic"
+  },
+  "fate-pack": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/49bc47faba8fe962b96d71ea3f1ab525d628a956/header.jpg?t=1793806128",
+    "alt": "FATE PACK official Steam artwork",
+    "source": "https://store.steampowered.com/app/4924270/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/0f7826f2a79c30c386429abd712e0d7346db081b/ss_0f7826f2a79c30c386429abd712e0d7346db081b.1920x1080.jpg?t=1793806128",
+    "articleImageAlt": "FATE PACK official gameplay screenshot"
+  },
+  "bionic-tadpole": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/1b8b0afdf9564863abcafe6dc311d7d16f3514c8/header.jpg?t=1793666828",
+    "alt": "Bionic Tadpole official Steam artwork",
+    "source": "https://store.steampowered.com/app/1848540/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/52c0ad4420115e73aa9c960864c480aa501348f6/ss_52c0ad4420115e73aa9c960864c480aa501348f6.1920x1080.jpg?t=1793666828",
+    "articleImageAlt": "Bionic Tadpole official gameplay screenshot"
+  },
+  "white-line-north-dog-sled-racing": {
+    "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/5adade215a1cb33bd8be4aecfa248ed60645bc1f/header.jpg?t=1793750530",
+    "alt": "White Line North: Dog Sled Racing official Steam artwork",
+    "source": "https://store.steampowered.com/app/5495940/",
+    "articleImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.1920x1080.jpg?t=1793750530",
+    "articleImageAlt": "White Line North: Dog Sled Racing official gameplay screenshot"
+  },
+  "wobble-stack-em": {
+    "src": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/e7/f7/5ee7f702-9fad-f1a0-8ed2-167904838463/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+    "alt": "Wobble Stack Em’ official artwork",
+    "source": "https://apps.apple.com/app/wobble-stack-em/id6814174857"
+  },
+  "dead-week": {
+    "src": "/assets/gem.svg",
+    "alt": "Indie Gem Dispatch artwork",
+    "source": "https://x.com/MefreeNTR2098/status/2117742467877576766"
   }
 }

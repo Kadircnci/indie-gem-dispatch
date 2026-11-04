@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-04T19:37:48.878Z",
+  "updatedAt": "2026-11-04T20:00:44.162Z",
   "apps": {
     "1181690": {
       "details": {
@@ -67,6 +67,77 @@
       "news": [],
       "reviews": null,
       "checkedAt": "2026-11-04T19:37:48.889Z",
+      "errors": []
+    },
+    "1848540": {
+      "details": {
+        "appid": "1848540",
+        "name": "Bionic Tadpole",
+        "type": "game",
+        "description": "A run-n-gun, non-stop action platformer-shooter! Pick up a weapon. A jetpack. A force shield. All while evading bullet-hell madness! Oh, and be mindful not to let your gun overheat...",
+        "developers": [
+          "SaGa76"
+        ],
+        "publishers": [
+          "SaGa76"
+        ],
+        "genres": [
+          "Action"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": true,
+        "releaseText": "Coming soon",
+        "free": false,
+        "demoIds": [],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/1b8b0afdf9564863abcafe6dc311d7d16f3514c8/header.jpg?t=1793666828",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/52c0ad4420115e73aa9c960864c480aa501348f6/ss_52c0ad4420115e73aa9c960864c480aa501348f6.1920x1080.jpg?t=1793666828",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/52c0ad4420115e73aa9c960864c480aa501348f6/ss_52c0ad4420115e73aa9c960864c480aa501348f6.600x338.jpg?t=1793666828"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/9e83d5a152c4f04872e97c40722d906ae1058c0f/ss_9e83d5a152c4f04872e97c40722d906ae1058c0f.1920x1080.jpg?t=1793666828",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/9e83d5a152c4f04872e97c40722d906ae1058c0f/ss_9e83d5a152c4f04872e97c40722d906ae1058c0f.600x338.jpg?t=1793666828"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/f7acc34ced06f0735b578f43d9198a1b410b780f/ss_f7acc34ced06f0735b578f43d9198a1b410b780f.1920x1080.jpg?t=1793666828",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/f7acc34ced06f0735b578f43d9198a1b410b780f/ss_f7acc34ced06f0735b578f43d9198a1b410b780f.600x338.jpg?t=1793666828"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/4abc7313b1ccab52e73d458ba83f263dce620557/ss_4abc7313b1ccab52e73d458ba83f263dce620557.1920x1080.jpg?t=1793666828",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/4abc7313b1ccab52e73d458ba83f263dce620557/ss_4abc7313b1ccab52e73d458ba83f263dce620557.600x338.jpg?t=1793666828"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/d5895d4a935e6e8b41b1f2a70161bc87afb16706/ss_d5895d4a935e6e8b41b1f2a70161bc87afb16706.1920x1080.jpg?t=1793666828",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/d5895d4a935e6e8b41b1f2a70161bc87afb16706/ss_d5895d4a935e6e8b41b1f2a70161bc87afb16706.600x338.jpg?t=1793666828"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/ss_f524217dc5948a8273499381e73ac3b6520f1e1b.1920x1080.jpg?t=1793666828",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1848540/ss_f524217dc5948a8273499381e73ac3b6520f1e1b.600x338.jpg?t=1793666828"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Bionic Tadpole — Core Mechanics Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257488775/8adc514a0d51a432439f06f4276f6fd5c3afa59f/movie_600x337.jpg?t=1793620947",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/1848540/2095671591/6af5c6703ed5e3c98cd48d21c773c169b209ca97/1793620466/hls_264_master.m3u8?t=1793620947",
+            "mp4": null
+          },
+          {
+            "name": "Skillz'N-Kay Play Bionic Tadpole",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256895796/movie.293x165.jpg?t=1657583700",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/1848540/478820/00cefee1961deae449405185f51178ffdf1818f9/1751038354/hls_264_master.m3u8?t=1657583700",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/1848540/",
+        "checkedAt": "2026-11-04T20:00:44.172Z"
+      },
+      "news": [],
+      "reviews": null,
+      "checkedAt": "2026-11-04T20:00:44.172Z",
       "errors": []
     },
     "2398140": {
@@ -1869,6 +1940,82 @@
       "errors": [],
       "checkedAt": "2026-11-04T14:41:59.706Z"
     },
+    "4924270": {
+      "details": {
+        "appid": "4924270",
+        "name": "FATE PACK",
+        "type": "game",
+        "description": "A ruthless PvP auto-battler where your skill choices are permanent. Merge weapons, equip your 6 best items, and forge broken combos to dominate the arena",
+        "developers": [
+          "RiseMinnow"
+        ],
+        "publishers": [
+          "RiseMinnow"
+        ],
+        "genres": [
+          "Indie",
+          "Massively Multiplayer",
+          "RPG",
+          "Strategy"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": true,
+        "releaseText": "Coming soon",
+        "free": false,
+        "demoIds": [
+          "4934700"
+        ],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/49bc47faba8fe962b96d71ea3f1ab525d628a956/header.jpg?t=1793806128",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/0f7826f2a79c30c386429abd712e0d7346db081b/ss_0f7826f2a79c30c386429abd712e0d7346db081b.1920x1080.jpg?t=1793806128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/0f7826f2a79c30c386429abd712e0d7346db081b/ss_0f7826f2a79c30c386429abd712e0d7346db081b.600x338.jpg?t=1793806128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/2ad90636326c471926256e41494522a65ffdda6e/ss_2ad90636326c471926256e41494522a65ffdda6e.1920x1080.jpg?t=1793806128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/2ad90636326c471926256e41494522a65ffdda6e/ss_2ad90636326c471926256e41494522a65ffdda6e.600x338.jpg?t=1793806128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/2bdc623ab743cfe786a8ed4c4ed91328ed115ab1/ss_2bdc623ab743cfe786a8ed4c4ed91328ed115ab1.1920x1080.jpg?t=1793806128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/2bdc623ab743cfe786a8ed4c4ed91328ed115ab1/ss_2bdc623ab743cfe786a8ed4c4ed91328ed115ab1.600x338.jpg?t=1793806128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/b78eea256562bdadfcf4965d4f9a43b073979269/ss_b78eea256562bdadfcf4965d4f9a43b073979269.1920x1080.jpg?t=1793806128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/b78eea256562bdadfcf4965d4f9a43b073979269/ss_b78eea256562bdadfcf4965d4f9a43b073979269.600x338.jpg?t=1793806128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/d03d1a9ec0d34cc3cde1447540078a0c38719ca8/ss_d03d1a9ec0d34cc3cde1447540078a0c38719ca8.1920x1080.jpg?t=1793806128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/d03d1a9ec0d34cc3cde1447540078a0c38719ca8/ss_d03d1a9ec0d34cc3cde1447540078a0c38719ca8.600x338.jpg?t=1793806128"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/8d1f5be08e3fc172ee6ac9710efbfb13e220409e/ss_8d1f5be08e3fc172ee6ac9710efbfb13e220409e.1920x1080.jpg?t=1793806128",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4924270/8d1f5be08e3fc172ee6ac9710efbfb13e220409e/ss_8d1f5be08e3fc172ee6ac9710efbfb13e220409e.600x338.jpg?t=1793806128"
+          }
+        ],
+        "movies": [
+          {
+            "name": "FATE PACK",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257491684/b88acaadd09b5e3eee73a025c79b1a05d63d68cf/movie_600x337.jpg?t=1793806128",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4924270/1774141057/54d35b076e8a6ac8ad5ff911ae589e9df4433eb3/1793805689/hls_264_master.m3u8?t=1793806128",
+            "mp4": null
+          },
+          {
+            "name": "FATE PACK",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257413377/79421a21d63604283b1a48be4524ccdb52ec244a/movie_600x337.jpg?t=1788161776",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4924270/1369917059/ae908d162863bbb5ff3a86cdc69c6914ecd028a0/1788161548/hls_264_master.m3u8?t=1788161776",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/4924270/",
+        "checkedAt": "2026-11-04T20:00:44.170Z"
+      },
+      "news": [],
+      "reviews": null,
+      "checkedAt": "2026-11-04T20:00:44.170Z",
+      "errors": []
+    },
     "4937320": {
       "details": {
         "appid": "4937320",
@@ -2899,6 +3046,75 @@
       "reviews": null,
       "errors": [],
       "checkedAt": "2026-11-04T14:41:59.710Z"
+    },
+    "5495940": {
+      "details": {
+        "appid": "5495940",
+        "name": "White Line North: Dog Sled Racing",
+        "type": "game",
+        "description": "Build your kennel. Find your perfect eight. Race across snow, ice and mountain trails in a dog sled racing and management game. Breed and care for your dogs, upgrade your gear, and work your way from the Village Derby to the Great Northern Tour.",
+        "developers": [
+          "Bashabeth Games"
+        ],
+        "publishers": [
+          "Bashabeth Games"
+        ],
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Racing"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": true,
+        "releaseText": "December 2026",
+        "free": false,
+        "demoIds": [
+          "5512950"
+        ],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/5adade215a1cb33bd8be4aecfa248ed60645bc1f/header.jpg?t=1793750530",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.1920x1080.jpg?t=1793750530",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.600x338.jpg?t=1793750530"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/b9d9c97b7188be51021ef9ea6408c9b33c83bb2b/ss_b9d9c97b7188be51021ef9ea6408c9b33c83bb2b.1920x1080.jpg?t=1793750530",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/b9d9c97b7188be51021ef9ea6408c9b33c83bb2b/ss_b9d9c97b7188be51021ef9ea6408c9b33c83bb2b.600x338.jpg?t=1793750530"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/7e9cbd08229ad75f1e58fcb6b002f3df5b42a559/ss_7e9cbd08229ad75f1e58fcb6b002f3df5b42a559.1920x1080.jpg?t=1793750530",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/7e9cbd08229ad75f1e58fcb6b002f3df5b42a559/ss_7e9cbd08229ad75f1e58fcb6b002f3df5b42a559.600x338.jpg?t=1793750530"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/25ebd86eb47c2638ed0cd40193ff11b6b0228762/ss_25ebd86eb47c2638ed0cd40193ff11b6b0228762.1920x1080.jpg?t=1793750530",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/25ebd86eb47c2638ed0cd40193ff11b6b0228762/ss_25ebd86eb47c2638ed0cd40193ff11b6b0228762.600x338.jpg?t=1793750530"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/ab34cbed86e890760d02f1a87c472767f7d58c41/ss_ab34cbed86e890760d02f1a87c472767f7d58c41.1920x1080.jpg?t=1793750530",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/ab34cbed86e890760d02f1a87c472767f7d58c41/ss_ab34cbed86e890760d02f1a87c472767f7d58c41.600x338.jpg?t=1793750530"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/8980f60305e203a8f2a2f1af7101996247fcab98/ss_8980f60305e203a8f2a2f1af7101996247fcab98.1920x1080.jpg?t=1793750530",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/8980f60305e203a8f2a2f1af7101996247fcab98/ss_8980f60305e203a8f2a2f1af7101996247fcab98.600x338.jpg?t=1793750530"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Gameplay Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257481100/cca075228016b691c33c7f7d2be245d3d6c4467c/movie_600x337.jpg?t=1793124956",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/5495940/2043960301/ea9b7e14d78024a6fb4f8708308a7711913ab03a/1793124496/hls_264_master.m3u8?t=1793124956",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/5495940/",
+        "checkedAt": "2026-11-04T20:00:44.173Z"
+      },
+      "news": [],
+      "reviews": null,
+      "checkedAt": "2026-11-04T20:00:44.173Z",
+      "errors": []
     }
   }
 }
