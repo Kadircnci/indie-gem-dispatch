@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-04T14:45:06.583Z",
+  "updatedAt": "2026-11-04T19:27:08.556Z",
   "apps": {
     "2398140": {
       "details": {
@@ -1176,6 +1176,79 @@
         "label": "No user reviews",
         "scope": "All languages; Steam purchases; off-topic activity filtered"
       },
+      "errors": []
+    },
+    "4601080": {
+      "details": {
+        "appid": "4601080",
+        "name": "The Last Zeppelin",
+        "type": "game",
+        "description": "A casual, retro-inspired 2D shooter with an alt-history twist! Pilot the last German Zeppelin in a parallel universe against a reptilian army. Master your Zero-Energy Impulse and blast through biplanes, pterosaurs and flying saucers. Simple controls, escalating difficulty, and pure arcade action.",
+        "developers": [
+          "Innopede GmbH"
+        ],
+        "publishers": [
+          "Innopede GmbH"
+        ],
+        "genres": [
+          "Action"
+        ],
+        "platforms": [
+          "Windows"
+        ],
+        "comingSoon": true,
+        "releaseText": "November 2026",
+        "free": false,
+        "demoIds": [
+          "4993350"
+        ],
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/45320b4b18372c3f4c24b18c79b5a8167922371b/header.jpg?t=1793787917",
+        "screenshots": [
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/f5a573661ce86baf53733f77793ad4d1ced3fdcc/ss_f5a573661ce86baf53733f77793ad4d1ced3fdcc.1920x1080.jpg?t=1793787917",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/f5a573661ce86baf53733f77793ad4d1ced3fdcc/ss_f5a573661ce86baf53733f77793ad4d1ced3fdcc.600x338.jpg?t=1793787917"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/ed235a3823d6b193b0c87d51ec25528f6f5c66fe/ss_ed235a3823d6b193b0c87d51ec25528f6f5c66fe.1920x1080.jpg?t=1793787917",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/ed235a3823d6b193b0c87d51ec25528f6f5c66fe/ss_ed235a3823d6b193b0c87d51ec25528f6f5c66fe.600x338.jpg?t=1793787917"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/84e360d3ea34856b9ecba24608d1c0bb8b617858/ss_84e360d3ea34856b9ecba24608d1c0bb8b617858.1920x1080.jpg?t=1793787917",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/84e360d3ea34856b9ecba24608d1c0bb8b617858/ss_84e360d3ea34856b9ecba24608d1c0bb8b617858.600x338.jpg?t=1793787917"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/f502c90a25f250f3eabd0151775ff7218304ac3f/ss_f502c90a25f250f3eabd0151775ff7218304ac3f.1920x1080.jpg?t=1793787917",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/f502c90a25f250f3eabd0151775ff7218304ac3f/ss_f502c90a25f250f3eabd0151775ff7218304ac3f.600x338.jpg?t=1793787917"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/066bb42727848340c5402110b44d3a18431cf3fd/ss_066bb42727848340c5402110b44d3a18431cf3fd.1920x1080.jpg?t=1793787917",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/066bb42727848340c5402110b44d3a18431cf3fd/ss_066bb42727848340c5402110b44d3a18431cf3fd.600x338.jpg?t=1793787917"
+          },
+          {
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/b1f44b6b39604b28924516eb524ffe75838fccee/ss_b1f44b6b39604b28924516eb524ffe75838fccee.1920x1080.jpg?t=1793787917",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601080/b1f44b6b39604b28924516eb524ffe75838fccee/ss_b1f44b6b39604b28924516eb524ffe75838fccee.600x338.jpg?t=1793787917"
+          }
+        ],
+        "movies": [
+          {
+            "name": "Game Trailer",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257430709/598c3e8ea9ebbd9b5eac89bf8a471ca70e992fda/movie_600x337.jpg?t=1791392778",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4601080/150630021/b690fbcb9a86138bb95247c8865d78ce38aae390/1791392521/hls_264_master.m3u8?t=1791392778",
+            "mp4": null
+          },
+          {
+            "name": "Level 1 Gameplay",
+            "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257381722/885982b27253a629e23f73b1b94d8ff0a8db6a51/movie_600x337.jpg?t=1784641440",
+            "hls": "https://video.akamai.steamstatic.com/store_trailers/4601080/1674951101/ec5d0f09fc84e694bd033f80a73e10bc80e56ebf/1784640198/hls_264_master.m3u8?t=1784641440",
+            "mp4": null
+          }
+        ],
+        "url": "https://store.steampowered.com/app/4601080/",
+        "checkedAt": "2026-11-04T19:27:08.563Z"
+      },
+      "news": [],
+      "reviews": null,
+      "checkedAt": "2026-11-04T19:27:08.563Z",
       "errors": []
     },
     "4610630": {
