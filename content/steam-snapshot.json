@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-06T13:05:41.987Z",
+  "updatedAt": "2026-11-07T11:50:10.918Z",
   "apps": {
     "1181690": {
       "appid": "1181690",
-      "checkedAt": "2026-11-06T13:05:32.233Z",
+      "checkedAt": "2026-11-07T11:50:06.193Z",
       "details": {
         "appid": "1181690",
         "name": "Annum Crossroads",
         "type": "game",
-        "description": "Navigate a vast wilderness while battling countless enemies.",
+        "description": "Navigate a vast, dystopian wilderness while battling countless enemies. Non-Woke | Non-AI",
         "developers": [
           "Solemn Acres Studios, LLC"
         ],
@@ -28,31 +28,31 @@
         "releaseText": "Nov 6, 2026",
         "free": false,
         "demoIds": [],
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/babfc97033b670f56fd1a8378aa114414360f0f1/header.jpg?t=1793965712",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/babfc97033b670f56fd1a8378aa114414360f0f1/header.jpg?t=1794022373",
         "screenshots": [
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/299a7b8da08bf68fea87edbae73b121b14bf8ed0/ss_299a7b8da08bf68fea87edbae73b121b14bf8ed0.1920x1080.jpg?t=1793965712",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/299a7b8da08bf68fea87edbae73b121b14bf8ed0/ss_299a7b8da08bf68fea87edbae73b121b14bf8ed0.600x338.jpg?t=1793965712"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/299a7b8da08bf68fea87edbae73b121b14bf8ed0/ss_299a7b8da08bf68fea87edbae73b121b14bf8ed0.1920x1080.jpg?t=1794022373",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/299a7b8da08bf68fea87edbae73b121b14bf8ed0/ss_299a7b8da08bf68fea87edbae73b121b14bf8ed0.600x338.jpg?t=1794022373"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/931fffdbb5314f91ad1621b224ddde78b28a02f9/ss_931fffdbb5314f91ad1621b224ddde78b28a02f9.1920x1080.jpg?t=1793965712",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/931fffdbb5314f91ad1621b224ddde78b28a02f9/ss_931fffdbb5314f91ad1621b224ddde78b28a02f9.600x338.jpg?t=1793965712"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/931fffdbb5314f91ad1621b224ddde78b28a02f9/ss_931fffdbb5314f91ad1621b224ddde78b28a02f9.1920x1080.jpg?t=1794022373",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/931fffdbb5314f91ad1621b224ddde78b28a02f9/ss_931fffdbb5314f91ad1621b224ddde78b28a02f9.600x338.jpg?t=1794022373"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/e101622ce4f69dd04a7afb4433cdd09750bf05f9/ss_e101622ce4f69dd04a7afb4433cdd09750bf05f9.1920x1080.jpg?t=1793965712",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/e101622ce4f69dd04a7afb4433cdd09750bf05f9/ss_e101622ce4f69dd04a7afb4433cdd09750bf05f9.600x338.jpg?t=1793965712"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/e101622ce4f69dd04a7afb4433cdd09750bf05f9/ss_e101622ce4f69dd04a7afb4433cdd09750bf05f9.1920x1080.jpg?t=1794022373",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/e101622ce4f69dd04a7afb4433cdd09750bf05f9/ss_e101622ce4f69dd04a7afb4433cdd09750bf05f9.600x338.jpg?t=1794022373"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/b051283c6faf0445034f2d3ded55238dbf06a427/ss_b051283c6faf0445034f2d3ded55238dbf06a427.1920x1080.jpg?t=1793965712",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/b051283c6faf0445034f2d3ded55238dbf06a427/ss_b051283c6faf0445034f2d3ded55238dbf06a427.600x338.jpg?t=1793965712"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/b051283c6faf0445034f2d3ded55238dbf06a427/ss_b051283c6faf0445034f2d3ded55238dbf06a427.1920x1080.jpg?t=1794022373",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/b051283c6faf0445034f2d3ded55238dbf06a427/ss_b051283c6faf0445034f2d3ded55238dbf06a427.600x338.jpg?t=1794022373"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/72c146fa5dadfe7f154c9f0815df90a40911b624/ss_72c146fa5dadfe7f154c9f0815df90a40911b624.1920x1080.jpg?t=1793965712",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/72c146fa5dadfe7f154c9f0815df90a40911b624/ss_72c146fa5dadfe7f154c9f0815df90a40911b624.600x338.jpg?t=1793965712"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/72c146fa5dadfe7f154c9f0815df90a40911b624/ss_72c146fa5dadfe7f154c9f0815df90a40911b624.1920x1080.jpg?t=1794022373",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/72c146fa5dadfe7f154c9f0815df90a40911b624/ss_72c146fa5dadfe7f154c9f0815df90a40911b624.600x338.jpg?t=1794022373"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/6a47c7ed1de4ae574e7c589a07ae01875747074f/ss_6a47c7ed1de4ae574e7c589a07ae01875747074f.1920x1080.jpg?t=1793965712",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/6a47c7ed1de4ae574e7c589a07ae01875747074f/ss_6a47c7ed1de4ae574e7c589a07ae01875747074f.600x338.jpg?t=1793965712"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/6a47c7ed1de4ae574e7c589a07ae01875747074f/ss_6a47c7ed1de4ae574e7c589a07ae01875747074f.1920x1080.jpg?t=1794022373",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1181690/6a47c7ed1de4ae574e7c589a07ae01875747074f/ss_6a47c7ed1de4ae574e7c589a07ae01875747074f.600x338.jpg?t=1794022373"
           }
         ],
         "movies": [
@@ -64,7 +64,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/1181690/",
-        "checkedAt": "2026-11-06T13:05:32.233Z"
+        "checkedAt": "2026-11-07T11:50:06.193Z"
       },
       "news": [
         {
@@ -85,7 +85,7 @@
     },
     "1848540": {
       "appid": "1848540",
-      "checkedAt": "2026-11-06T13:05:33.195Z",
+      "checkedAt": "2026-11-07T11:50:06.756Z",
       "details": {
         "appid": "1848540",
         "name": "Bionic Tadpole",
@@ -149,7 +149,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/1848540/",
-        "checkedAt": "2026-11-06T13:05:33.195Z"
+        "checkedAt": "2026-11-07T11:50:06.756Z"
       },
       "news": [
         {
@@ -206,7 +206,7 @@
     },
     "2398140": {
       "appid": "2398140",
-      "checkedAt": "2026-11-06T13:05:32.939Z",
+      "checkedAt": "2026-11-07T11:50:06.535Z",
       "details": {
         "appid": "2398140",
         "name": "Bail Force: Cyberpunk Bounty Hunters",
@@ -272,7 +272,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/2398140/",
-        "checkedAt": "2026-11-06T13:05:32.939Z"
+        "checkedAt": "2026-11-07T11:50:06.535Z"
       },
       "news": [
         {
@@ -335,7 +335,7 @@
     },
     "2645200": {
       "appid": "2645200",
-      "checkedAt": "2026-11-06T13:05:40.311Z",
+      "checkedAt": "2026-11-07T11:50:10.275Z",
       "details": {
         "appid": "2645200",
         "name": "The Transference",
@@ -397,7 +397,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/2645200/",
-        "checkedAt": "2026-11-06T13:05:40.310Z"
+        "checkedAt": "2026-11-07T11:50:10.275Z"
       },
       "news": [
         {
@@ -460,7 +460,7 @@
     },
     "2668640": {
       "appid": "2668640",
-      "checkedAt": "2026-11-06T13:05:34.506Z",
+      "checkedAt": "2026-11-07T11:50:07.538Z",
       "details": {
         "appid": "2668640",
         "name": "Exista!",
@@ -522,7 +522,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/2668640/",
-        "checkedAt": "2026-11-06T13:05:34.506Z"
+        "checkedAt": "2026-11-07T11:50:07.538Z"
       },
       "news": [
         {
@@ -549,7 +549,7 @@
     },
     "2780750": {
       "appid": "2780750",
-      "checkedAt": "2026-11-06T13:05:36.766Z",
+      "checkedAt": "2026-11-07T11:50:08.643Z",
       "details": {
         "appid": "2780750",
         "name": "Limbival",
@@ -612,7 +612,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/2780750/",
-        "checkedAt": "2026-11-06T13:05:36.766Z"
+        "checkedAt": "2026-11-07T11:50:08.643Z"
       },
       "news": [
         {
@@ -633,7 +633,7 @@
     },
     "2906320": {
       "appid": "2906320",
-      "checkedAt": "2026-11-06T13:05:41.052Z",
+      "checkedAt": "2026-11-07T11:50:10.685Z",
       "details": {
         "appid": "2906320",
         "name": "Whelm",
@@ -694,7 +694,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/2906320/",
-        "checkedAt": "2026-11-06T13:05:41.052Z"
+        "checkedAt": "2026-11-07T11:50:10.685Z"
       },
       "news": [
         {
@@ -757,7 +757,7 @@
     },
     "2986800": {
       "appid": "2986800",
-      "checkedAt": "2026-11-06T13:05:38.551Z",
+      "checkedAt": "2026-11-07T11:50:09.282Z",
       "details": {
         "appid": "2986800",
         "name": "Poop Rocket",
@@ -817,7 +817,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/2986800/",
-        "checkedAt": "2026-11-06T13:05:38.551Z"
+        "checkedAt": "2026-11-07T11:50:09.282Z"
       },
       "news": [],
       "reviews": {
@@ -831,7 +831,7 @@
     },
     "3024130": {
       "appid": "3024130",
-      "checkedAt": "2026-11-06T13:05:37.652Z",
+      "checkedAt": "2026-11-07T11:50:08.976Z",
       "details": {
         "appid": "3024130",
         "name": "PAO PAO",
@@ -898,7 +898,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/3024130/",
-        "checkedAt": "2026-11-06T13:05:37.652Z"
+        "checkedAt": "2026-11-07T11:50:08.976Z"
       },
       "news": [
         {
@@ -951,9 +951,9 @@
         }
       ],
       "reviews": {
-        "total": 577,
-        "positive": 514,
-        "negative": 63,
+        "total": 604,
+        "positive": 537,
+        "negative": 67,
         "label": "Very Positive",
         "scope": "All languages; Steam purchases; off-topic activity filtered"
       },
@@ -961,7 +961,7 @@
     },
     "3459570": {
       "appid": "3459570",
-      "checkedAt": "2026-11-06T13:05:35.573Z",
+      "checkedAt": "2026-11-07T11:50:08.083Z",
       "details": {
         "appid": "3459570",
         "name": "Fofumia",
@@ -1016,7 +1016,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/3459570/",
-        "checkedAt": "2026-11-06T13:05:35.573Z"
+        "checkedAt": "2026-11-07T11:50:08.083Z"
       },
       "news": [
         {
@@ -1061,7 +1061,7 @@
     },
     "3652920": {
       "appid": "3652920",
-      "checkedAt": "2026-11-06T13:05:37.031Z",
+      "checkedAt": "2026-11-07T11:50:08.876Z",
       "details": {
         "appid": "3652920",
         "name": "Netherwake",
@@ -1129,7 +1129,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/3652920/",
-        "checkedAt": "2026-11-06T13:05:37.031Z"
+        "checkedAt": "2026-11-07T11:50:08.876Z"
       },
       "news": [
         {
@@ -1168,7 +1168,7 @@
     },
     "3849470": {
       "appid": "3849470",
-      "checkedAt": "2026-11-06T13:05:41.986Z",
+      "checkedAt": "2026-11-07T11:50:10.918Z",
       "details": {
         "appid": "3849470",
         "name": "Winter Wraith",
@@ -1232,7 +1232,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/3849470/",
-        "checkedAt": "2026-11-06T13:05:41.986Z"
+        "checkedAt": "2026-11-07T11:50:10.918Z"
       },
       "news": [
         {
@@ -1295,7 +1295,7 @@
     },
     "4014460": {
       "appid": "4014460",
-      "checkedAt": "2026-11-06T13:05:36.017Z",
+      "checkedAt": "2026-11-07T11:50:08.236Z",
       "details": {
         "appid": "4014460",
         "name": "Horror Scenarios: The Redwood Estate",
@@ -1322,31 +1322,31 @@
         "demoIds": [
           "4064340"
         ],
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e09ebd352376f064c03ef6c0cbb7f2be692d0a42/header.jpg?t=1792366160",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e09ebd352376f064c03ef6c0cbb7f2be692d0a42/header.jpg?t=1793997182",
         "screenshots": [
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a/ss_e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a.1920x1080.jpg?t=1792366160",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a/ss_e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a.600x338.jpg?t=1792366160"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a/ss_e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a.1920x1080.jpg?t=1793997182",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a/ss_e98e2aedee225b3eec8bdbc0a0f87a20071e2b5a.600x338.jpg?t=1793997182"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/6133eba58a96ad28f26a93489d9b1d0b29c16812/ss_6133eba58a96ad28f26a93489d9b1d0b29c16812.1920x1080.jpg?t=1792366160",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/6133eba58a96ad28f26a93489d9b1d0b29c16812/ss_6133eba58a96ad28f26a93489d9b1d0b29c16812.600x338.jpg?t=1792366160"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/6133eba58a96ad28f26a93489d9b1d0b29c16812/ss_6133eba58a96ad28f26a93489d9b1d0b29c16812.1920x1080.jpg?t=1793997182",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/6133eba58a96ad28f26a93489d9b1d0b29c16812/ss_6133eba58a96ad28f26a93489d9b1d0b29c16812.600x338.jpg?t=1793997182"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/545530277607ba7bd5a5d3fff9f90675a5044927/ss_545530277607ba7bd5a5d3fff9f90675a5044927.1920x1080.jpg?t=1792366160",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/545530277607ba7bd5a5d3fff9f90675a5044927/ss_545530277607ba7bd5a5d3fff9f90675a5044927.600x338.jpg?t=1792366160"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/545530277607ba7bd5a5d3fff9f90675a5044927/ss_545530277607ba7bd5a5d3fff9f90675a5044927.1920x1080.jpg?t=1793997182",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/545530277607ba7bd5a5d3fff9f90675a5044927/ss_545530277607ba7bd5a5d3fff9f90675a5044927.600x338.jpg?t=1793997182"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3/ss_e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3.1920x1080.jpg?t=1792366160",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3/ss_e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3.600x338.jpg?t=1792366160"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3/ss_e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3.1920x1080.jpg?t=1793997182",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3/ss_e47cb5c4622cd08f6b7c93fff4b6980ce45e0dd3.600x338.jpg?t=1793997182"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/0153a80d044cedff42338f58b7b0437453c88cd2/ss_0153a80d044cedff42338f58b7b0437453c88cd2.1920x1080.jpg?t=1792366160",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/0153a80d044cedff42338f58b7b0437453c88cd2/ss_0153a80d044cedff42338f58b7b0437453c88cd2.600x338.jpg?t=1792366160"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/0153a80d044cedff42338f58b7b0437453c88cd2/ss_0153a80d044cedff42338f58b7b0437453c88cd2.1920x1080.jpg?t=1793997182",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/0153a80d044cedff42338f58b7b0437453c88cd2/ss_0153a80d044cedff42338f58b7b0437453c88cd2.600x338.jpg?t=1793997182"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/82ca9f4075222c0985ddd5f4e69c888fca88660a/ss_82ca9f4075222c0985ddd5f4e69c888fca88660a.1920x1080.jpg?t=1792366160",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/82ca9f4075222c0985ddd5f4e69c888fca88660a/ss_82ca9f4075222c0985ddd5f4e69c888fca88660a.600x338.jpg?t=1792366160"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/82ca9f4075222c0985ddd5f4e69c888fca88660a/ss_82ca9f4075222c0985ddd5f4e69c888fca88660a.1920x1080.jpg?t=1793997182",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014460/82ca9f4075222c0985ddd5f4e69c888fca88660a/ss_82ca9f4075222c0985ddd5f4e69c888fca88660a.600x338.jpg?t=1793997182"
           }
         ],
         "movies": [
@@ -1364,9 +1364,15 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4014460/",
-        "checkedAt": "2026-11-06T13:05:36.016Z"
+        "checkedAt": "2026-11-07T11:50:08.236Z"
       },
       "news": [
+        {
+          "id": "1848664643347329",
+          "title": "Early Access Version 0.1.4 / Demo 1.12 now live",
+          "date": "2026-11-06T20:33:22.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1848664643347329"
+        },
         {
           "id": "1847920302240175",
           "title": "Early Access Version 0.1.3 / Demo 1.11 now live",
@@ -1408,12 +1414,6 @@
           "title": "Demo Version 1.7.1 is now live",
           "date": "2026-09-04T18:43:27.000Z",
           "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1842846814447535"
-        },
-        {
-          "id": "1842212951303828",
-          "title": "Major News: Horror Scenarios: The Redwood Estate Coming to Early Access Oct. 2nd",
-          "date": "2026-08-28T16:57:04.000Z",
-          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1842212951303828"
         }
       ],
       "reviews": {
@@ -1427,7 +1427,7 @@
     },
     "4018980": {
       "appid": "4018980",
-      "checkedAt": "2026-11-06T13:05:34.768Z",
+      "checkedAt": "2026-11-07T11:50:07.622Z",
       "details": {
         "appid": "4018980",
         "name": "Faraway Galaxy",
@@ -1493,7 +1493,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4018980/",
-        "checkedAt": "2026-11-06T13:05:34.768Z"
+        "checkedAt": "2026-11-07T11:50:07.622Z"
       },
       "news": [
         {
@@ -1520,7 +1520,7 @@
     },
     "4021890": {
       "appid": "4021890",
-      "checkedAt": "2026-11-06T13:05:38.312Z",
+      "checkedAt": "2026-11-07T11:50:09.213Z",
       "details": {
         "appid": "4021890",
         "name": "Pizzapocalypse: A Slice of Hope",
@@ -1583,9 +1583,15 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4021890/",
-        "checkedAt": "2026-11-06T13:05:38.312Z"
+        "checkedAt": "2026-11-07T11:50:09.213Z"
       },
       "news": [
+        {
+          "id": "1848664643347757",
+          "title": "New Level! - Demo Update V1.2",
+          "date": "2026-11-06T23:30:24.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1848664643347757"
+        },
         {
           "id": "1847920302240980",
           "title": "Demo Update V1.1",
@@ -1622,7 +1628,7 @@
     },
     "4141810": {
       "appid": "4141810",
-      "checkedAt": "2026-11-06T13:05:32.772Z",
+      "checkedAt": "2026-11-07T11:50:06.384Z",
       "details": {
         "appid": "4141810",
         "name": "Astro Loopers Demo",
@@ -1682,7 +1688,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4141810/",
-        "checkedAt": "2026-11-06T13:05:32.772Z"
+        "checkedAt": "2026-11-07T11:50:06.384Z"
       },
       "news": [],
       "reviews": {
@@ -1696,7 +1702,7 @@
     },
     "4333430": {
       "appid": "4333430",
-      "checkedAt": "2026-11-06T13:05:39.673Z",
+      "checkedAt": "2026-11-07T11:50:09.923Z",
       "details": {
         "appid": "4333430",
         "name": "The Apartment",
@@ -1755,7 +1761,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4333430/",
-        "checkedAt": "2026-11-06T13:05:39.673Z"
+        "checkedAt": "2026-11-07T11:50:09.923Z"
       },
       "news": [
         {
@@ -1818,7 +1824,7 @@
     },
     "4593930": {
       "appid": "4593930",
-      "checkedAt": "2026-11-06T13:05:35.361Z",
+      "checkedAt": "2026-11-07T11:50:07.914Z",
       "details": {
         "appid": "4593930",
         "name": "FOAMGRAVE",
@@ -1878,9 +1884,16 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4593930/",
-        "checkedAt": "2026-11-06T13:05:35.361Z"
+        "checkedAt": "2026-11-07T11:50:07.914Z"
       },
-      "news": [],
+      "news": [
+        {
+          "id": "1848664643346728",
+          "title": "FOAMGRAVE’s Steam Playtest Is Coming Soon!",
+          "date": "2026-11-06T17:31:27.000Z",
+          "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1848664643346728"
+        }
+      ],
       "reviews": {
         "total": 0,
         "positive": 0,
@@ -1892,7 +1905,7 @@
     },
     "4601080": {
       "appid": "4601080",
-      "checkedAt": "2026-11-06T13:05:40.130Z",
+      "checkedAt": "2026-11-07T11:50:10.144Z",
       "details": {
         "appid": "4601080",
         "name": "The Last Zeppelin",
@@ -1958,7 +1971,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4601080/",
-        "checkedAt": "2026-11-06T13:05:40.130Z"
+        "checkedAt": "2026-11-07T11:50:10.144Z"
       },
       "news": [],
       "reviews": {
@@ -1972,7 +1985,7 @@
     },
     "4610630": {
       "appid": "4610630",
-      "checkedAt": "2026-11-06T13:05:33.063Z",
+      "checkedAt": "2026-11-07T11:50:06.637Z",
       "details": {
         "appid": "4610630",
         "name": "Bearly Awesome: Chapter 1",
@@ -2036,7 +2049,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4610630/",
-        "checkedAt": "2026-11-06T13:05:33.063Z"
+        "checkedAt": "2026-11-07T11:50:06.637Z"
       },
       "news": [
         {
@@ -2057,7 +2070,7 @@
     },
     "4682450": {
       "appid": "4682450",
-      "checkedAt": "2026-11-06T13:05:34.329Z",
+      "checkedAt": "2026-11-07T11:50:07.464Z",
       "details": {
         "appid": "4682450",
         "name": "Dungeons of Desolation Remastered",
@@ -2115,7 +2128,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4682450/",
-        "checkedAt": "2026-11-06T13:05:34.329Z"
+        "checkedAt": "2026-11-07T11:50:07.464Z"
       },
       "news": [],
       "reviews": {
@@ -2129,7 +2142,7 @@
     },
     "4685120": {
       "appid": "4685120",
-      "checkedAt": "2026-11-06T13:05:38.690Z",
+      "checkedAt": "2026-11-07T11:50:09.443Z",
       "details": {
         "appid": "4685120",
         "name": "Ravenous Greed",
@@ -2198,7 +2211,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4685120/",
-        "checkedAt": "2026-11-06T13:05:38.690Z"
+        "checkedAt": "2026-11-07T11:50:09.443Z"
       },
       "news": [],
       "reviews": {
@@ -2212,7 +2225,7 @@
     },
     "4734800": {
       "appid": "4734800",
-      "checkedAt": "2026-11-06T13:05:33.947Z",
+      "checkedAt": "2026-11-07T11:50:07.288Z",
       "details": {
         "appid": "4734800",
         "name": "Corrupted Dice",
@@ -2274,7 +2287,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4734800/",
-        "checkedAt": "2026-11-06T13:05:33.947Z"
+        "checkedAt": "2026-11-07T11:50:07.288Z"
       },
       "news": [
         {
@@ -2307,7 +2320,7 @@
     },
     "4854590": {
       "appid": "4854590",
-      "checkedAt": "2026-11-06T13:05:39.339Z",
+      "checkedAt": "2026-11-07T11:50:09.763Z",
       "details": {
         "appid": "4854590",
         "name": "Stick Wars: The Laneborn",
@@ -2375,7 +2388,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4854590/",
-        "checkedAt": "2026-11-06T13:05:39.339Z"
+        "checkedAt": "2026-11-07T11:50:09.763Z"
       },
       "news": [
         {
@@ -2438,7 +2451,7 @@
     },
     "4900180": {
       "appid": "4900180",
-      "checkedAt": "2026-11-06T13:05:34.122Z",
+      "checkedAt": "2026-11-07T11:50:07.355Z",
       "details": {
         "appid": "4900180",
         "name": "Don't Keep the Job - Office Designer",
@@ -2498,7 +2511,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4900180/",
-        "checkedAt": "2026-11-06T13:05:34.122Z"
+        "checkedAt": "2026-11-07T11:50:07.355Z"
       },
       "news": [],
       "reviews": {
@@ -2512,7 +2525,7 @@
     },
     "4924270": {
       "appid": "4924270",
-      "checkedAt": "2026-11-06T13:05:34.976Z",
+      "checkedAt": "2026-11-07T11:50:07.739Z",
       "details": {
         "appid": "4924270",
         "name": "FATE PACK",
@@ -2581,7 +2594,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4924270/",
-        "checkedAt": "2026-11-06T13:05:34.976Z"
+        "checkedAt": "2026-11-07T11:50:07.739Z"
       },
       "news": [
         {
@@ -2608,7 +2621,7 @@
     },
     "4937320": {
       "appid": "4937320",
-      "checkedAt": "2026-11-06T13:05:36.612Z",
+      "checkedAt": "2026-11-07T11:50:08.538Z",
       "details": {
         "appid": "4937320",
         "name": "KAREI - ENDLESS DEATH MATCH",
@@ -2669,7 +2682,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/4937320/",
-        "checkedAt": "2026-11-06T13:05:36.612Z"
+        "checkedAt": "2026-11-07T11:50:08.538Z"
       },
       "news": [
         {
@@ -2696,7 +2709,7 @@
     },
     "5120060": {
       "appid": "5120060",
-      "checkedAt": "2026-11-06T13:05:40.901Z",
+      "checkedAt": "2026-11-07T11:50:10.568Z",
       "details": {
         "appid": "5120060",
         "name": "Warrior Quest Demo",
@@ -2763,7 +2776,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5120060/",
-        "checkedAt": "2026-11-06T13:05:40.901Z"
+        "checkedAt": "2026-11-07T11:50:10.568Z"
       },
       "news": [],
       "reviews": {
@@ -2777,7 +2790,7 @@
     },
     "5122770": {
       "appid": "5122770",
-      "checkedAt": "2026-11-06T13:05:38.114Z",
+      "checkedAt": "2026-11-07T11:50:09.078Z",
       "details": {
         "appid": "5122770",
         "name": "Pigeons Must Die!",
@@ -2839,7 +2852,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5122770/",
-        "checkedAt": "2026-11-06T13:05:38.114Z"
+        "checkedAt": "2026-11-07T11:50:09.078Z"
       },
       "news": [],
       "reviews": {
@@ -2853,7 +2866,7 @@
     },
     "5173190": {
       "appid": "5173190",
-      "checkedAt": "2026-11-06T13:05:32.403Z",
+      "checkedAt": "2026-11-07T11:50:06.290Z",
       "details": {
         "appid": "5173190",
         "name": "Arcane Dash - A Pixel Adventure",
@@ -2917,7 +2930,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5173190/",
-        "checkedAt": "2026-11-06T13:05:32.402Z"
+        "checkedAt": "2026-11-07T11:50:06.289Z"
       },
       "news": [
         {
@@ -2980,7 +2993,7 @@
     },
     "5183150": {
       "appid": "5183150",
-      "checkedAt": "2026-11-06T13:05:33.827Z",
+      "checkedAt": "2026-11-07T11:50:07.165Z",
       "details": {
         "appid": "5183150",
         "name": "Chronicles of Prozis",
@@ -3040,7 +3053,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5183150/",
-        "checkedAt": "2026-11-06T13:05:33.827Z"
+        "checkedAt": "2026-11-07T11:50:07.165Z"
       },
       "news": [],
       "reviews": {
@@ -3054,7 +3067,7 @@
     },
     "5203100": {
       "appid": "5203100",
-      "checkedAt": "2026-11-06T13:05:33.358Z",
+      "checkedAt": "2026-11-07T11:50:06.928Z",
       "details": {
         "appid": "5203100",
         "name": "boxBox:Together!",
@@ -3114,7 +3127,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5203100/",
-        "checkedAt": "2026-11-06T13:05:33.358Z"
+        "checkedAt": "2026-11-07T11:50:06.928Z"
       },
       "news": [],
       "reviews": {
@@ -3128,7 +3141,7 @@
     },
     "5211690": {
       "appid": "5211690",
-      "checkedAt": "2026-11-06T13:05:35.838Z",
+      "checkedAt": "2026-11-07T11:50:08.159Z",
       "details": {
         "appid": "5211690",
         "name": "Ghillie Wars",
@@ -3184,7 +3197,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5211690/",
-        "checkedAt": "2026-11-06T13:05:35.838Z"
+        "checkedAt": "2026-11-07T11:50:08.159Z"
       },
       "news": [
         {
@@ -3247,7 +3260,7 @@
     },
     "5224440": {
       "appid": "5224440",
-      "checkedAt": "2026-11-06T13:05:40.662Z",
+      "checkedAt": "2026-11-07T11:50:10.377Z",
       "details": {
         "appid": "5224440",
         "name": "Vug: From Caves to Stars",
@@ -3311,7 +3324,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5224440/",
-        "checkedAt": "2026-11-06T13:05:40.662Z"
+        "checkedAt": "2026-11-07T11:50:10.377Z"
       },
       "news": [
         {
@@ -3344,7 +3357,7 @@
     },
     "5244350": {
       "appid": "5244350",
-      "checkedAt": "2026-11-06T13:05:33.642Z",
+      "checkedAt": "2026-11-07T11:50:07.022Z",
       "details": {
         "appid": "5244350",
         "name": "Brewhaven",
@@ -3407,7 +3420,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5244350/",
-        "checkedAt": "2026-11-06T13:05:33.642Z"
+        "checkedAt": "2026-11-07T11:50:07.022Z"
       },
       "news": [],
       "reviews": {
@@ -3421,7 +3434,7 @@
     },
     "5246510": {
       "appid": "5246510",
-      "checkedAt": "2026-11-06T13:05:39.916Z",
+      "checkedAt": "2026-11-07T11:50:10.066Z",
       "details": {
         "appid": "5246510",
         "name": "The Inkwell",
@@ -3482,7 +3495,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5246510/",
-        "checkedAt": "2026-11-06T13:05:39.916Z"
+        "checkedAt": "2026-11-07T11:50:10.066Z"
       },
       "news": [
         {
@@ -3521,7 +3534,7 @@
     },
     "5426460": {
       "appid": "5426460",
-      "checkedAt": "2026-11-06T13:05:36.306Z",
+      "checkedAt": "2026-11-07T11:50:08.408Z",
       "details": {
         "appid": "5426460",
         "name": "IRONVOW",
@@ -3588,7 +3601,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5426460/",
-        "checkedAt": "2026-11-06T13:05:36.306Z"
+        "checkedAt": "2026-11-07T11:50:08.408Z"
       },
       "news": [
         {
@@ -3615,7 +3628,7 @@
     },
     "5436170": {
       "appid": "5436170",
-      "checkedAt": "2026-11-06T13:05:38.834Z",
+      "checkedAt": "2026-11-07T11:50:09.512Z",
       "details": {
         "appid": "5436170",
         "name": "REFLECT89 Demo",
@@ -3680,7 +3693,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5436170/",
-        "checkedAt": "2026-11-06T13:05:38.834Z"
+        "checkedAt": "2026-11-07T11:50:09.512Z"
       },
       "news": [],
       "reviews": {
@@ -3694,7 +3707,7 @@
     },
     "5454570": {
       "appid": "5454570",
-      "checkedAt": "2026-11-06T13:05:35.187Z",
+      "checkedAt": "2026-11-07T11:50:07.818Z",
       "details": {
         "appid": "5454570",
         "name": "Feeding the Foxes Demo",
@@ -3744,7 +3757,7 @@
         ],
         "movies": [],
         "url": "https://store.steampowered.com/app/5454570/",
-        "checkedAt": "2026-11-06T13:05:35.187Z"
+        "checkedAt": "2026-11-07T11:50:07.818Z"
       },
       "news": [],
       "reviews": {
@@ -3758,7 +3771,7 @@
     },
     "5485070": {
       "appid": "5485070",
-      "checkedAt": "2026-11-06T13:05:38.997Z",
+      "checkedAt": "2026-11-07T11:50:09.679Z",
       "details": {
         "appid": "5485070",
         "name": "Resortful",
@@ -3780,31 +3793,31 @@
         "releaseText": "March 2027",
         "free": false,
         "demoIds": [],
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/f81787f64ca1a751af6d7351e5e5941fd97b5cf3/header.jpg?t=1793305070",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/f81787f64ca1a751af6d7351e5e5941fd97b5cf3/header.jpg?t=1793989559",
         "screenshots": [
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/0ae0165c8901dec03df4cf14e472e4b9e8212c97/ss_0ae0165c8901dec03df4cf14e472e4b9e8212c97.1920x1080.jpg?t=1793305070",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/0ae0165c8901dec03df4cf14e472e4b9e8212c97/ss_0ae0165c8901dec03df4cf14e472e4b9e8212c97.600x338.jpg?t=1793305070"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/0ae0165c8901dec03df4cf14e472e4b9e8212c97/ss_0ae0165c8901dec03df4cf14e472e4b9e8212c97.1920x1080.jpg?t=1793989559",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/0ae0165c8901dec03df4cf14e472e4b9e8212c97/ss_0ae0165c8901dec03df4cf14e472e4b9e8212c97.600x338.jpg?t=1793989559"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/2137cf801dcc5e47a0a81453230bc104b29eb5f9/ss_2137cf801dcc5e47a0a81453230bc104b29eb5f9.1920x1080.jpg?t=1793305070",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/2137cf801dcc5e47a0a81453230bc104b29eb5f9/ss_2137cf801dcc5e47a0a81453230bc104b29eb5f9.600x338.jpg?t=1793305070"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/2137cf801dcc5e47a0a81453230bc104b29eb5f9/ss_2137cf801dcc5e47a0a81453230bc104b29eb5f9.1920x1080.jpg?t=1793989559",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/2137cf801dcc5e47a0a81453230bc104b29eb5f9/ss_2137cf801dcc5e47a0a81453230bc104b29eb5f9.600x338.jpg?t=1793989559"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/4cf535a29838bf55130081e97350676feb42995c/ss_4cf535a29838bf55130081e97350676feb42995c.1920x1080.jpg?t=1793305070",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/4cf535a29838bf55130081e97350676feb42995c/ss_4cf535a29838bf55130081e97350676feb42995c.600x338.jpg?t=1793305070"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/4cf535a29838bf55130081e97350676feb42995c/ss_4cf535a29838bf55130081e97350676feb42995c.1920x1080.jpg?t=1793989559",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/4cf535a29838bf55130081e97350676feb42995c/ss_4cf535a29838bf55130081e97350676feb42995c.600x338.jpg?t=1793989559"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/104f40245698931a078cd7a5055d5892074047c8/ss_104f40245698931a078cd7a5055d5892074047c8.1920x1080.jpg?t=1793305070",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/104f40245698931a078cd7a5055d5892074047c8/ss_104f40245698931a078cd7a5055d5892074047c8.600x338.jpg?t=1793305070"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/104f40245698931a078cd7a5055d5892074047c8/ss_104f40245698931a078cd7a5055d5892074047c8.1920x1080.jpg?t=1793989559",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/104f40245698931a078cd7a5055d5892074047c8/ss_104f40245698931a078cd7a5055d5892074047c8.600x338.jpg?t=1793989559"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/071529b9685fdc6394b1e01015524b5068e7eb56/ss_071529b9685fdc6394b1e01015524b5068e7eb56.1920x1080.jpg?t=1793305070",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/071529b9685fdc6394b1e01015524b5068e7eb56/ss_071529b9685fdc6394b1e01015524b5068e7eb56.600x338.jpg?t=1793305070"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/071529b9685fdc6394b1e01015524b5068e7eb56/ss_071529b9685fdc6394b1e01015524b5068e7eb56.1920x1080.jpg?t=1793989559",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/071529b9685fdc6394b1e01015524b5068e7eb56/ss_071529b9685fdc6394b1e01015524b5068e7eb56.600x338.jpg?t=1793989559"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/62947aa2f7a429d47173203d589f542d1a0e00f7/ss_62947aa2f7a429d47173203d589f542d1a0e00f7.1920x1080.jpg?t=1793305070",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/62947aa2f7a429d47173203d589f542d1a0e00f7/ss_62947aa2f7a429d47173203d589f542d1a0e00f7.600x338.jpg?t=1793305070"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/62947aa2f7a429d47173203d589f542d1a0e00f7/ss_62947aa2f7a429d47173203d589f542d1a0e00f7.1920x1080.jpg?t=1793989559",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485070/62947aa2f7a429d47173203d589f542d1a0e00f7/ss_62947aa2f7a429d47173203d589f542d1a0e00f7.600x338.jpg?t=1793989559"
           }
         ],
         "movies": [
@@ -3816,7 +3829,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5485070/",
-        "checkedAt": "2026-11-06T13:05:38.997Z"
+        "checkedAt": "2026-11-07T11:50:09.679Z"
       },
       "news": [],
       "reviews": {
@@ -3830,7 +3843,7 @@
     },
     "5495910": {
       "appid": "5495910",
-      "checkedAt": "2026-11-06T13:05:36.874Z",
+      "checkedAt": "2026-11-07T11:50:08.771Z",
       "details": {
         "appid": "5495910",
         "name": "Meka Gakuen",
@@ -3891,7 +3904,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5495910/",
-        "checkedAt": "2026-11-06T13:05:36.874Z"
+        "checkedAt": "2026-11-07T11:50:08.771Z"
       },
       "news": [],
       "reviews": {
@@ -3905,7 +3918,7 @@
     },
     "5495940": {
       "appid": "5495940",
-      "checkedAt": "2026-11-06T13:05:41.183Z",
+      "checkedAt": "2026-11-07T11:50:10.808Z",
       "details": {
         "appid": "5495940",
         "name": "White Line North: Dog Sled Racing",
@@ -3926,36 +3939,36 @@
           "Windows"
         ],
         "comingSoon": true,
-        "releaseText": "December 2026",
+        "releaseText": "Dec 17, 2026",
         "free": false,
         "demoIds": [
           "5512950"
         ],
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/5adade215a1cb33bd8be4aecfa248ed60645bc1f/header.jpg?t=1793824094",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/5adade215a1cb33bd8be4aecfa248ed60645bc1f/header.jpg?t=1794017630",
         "screenshots": [
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.1920x1080.jpg?t=1793824094",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.600x338.jpg?t=1793824094"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.1920x1080.jpg?t=1794017630",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/79d07a9b8b252797f7d77de79caa877d60ac4296/ss_79d07a9b8b252797f7d77de79caa877d60ac4296.600x338.jpg?t=1794017630"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/b9d9c97b7188be51021ef9ea6408c9b33c83bb2b/ss_b9d9c97b7188be51021ef9ea6408c9b33c83bb2b.1920x1080.jpg?t=1793824094",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/b9d9c97b7188be51021ef9ea6408c9b33c83bb2b/ss_b9d9c97b7188be51021ef9ea6408c9b33c83bb2b.600x338.jpg?t=1793824094"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/b9d9c97b7188be51021ef9ea6408c9b33c83bb2b/ss_b9d9c97b7188be51021ef9ea6408c9b33c83bb2b.1920x1080.jpg?t=1794017630",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/b9d9c97b7188be51021ef9ea6408c9b33c83bb2b/ss_b9d9c97b7188be51021ef9ea6408c9b33c83bb2b.600x338.jpg?t=1794017630"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/7e9cbd08229ad75f1e58fcb6b002f3df5b42a559/ss_7e9cbd08229ad75f1e58fcb6b002f3df5b42a559.1920x1080.jpg?t=1793824094",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/7e9cbd08229ad75f1e58fcb6b002f3df5b42a559/ss_7e9cbd08229ad75f1e58fcb6b002f3df5b42a559.600x338.jpg?t=1793824094"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/7e9cbd08229ad75f1e58fcb6b002f3df5b42a559/ss_7e9cbd08229ad75f1e58fcb6b002f3df5b42a559.1920x1080.jpg?t=1794017630",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/7e9cbd08229ad75f1e58fcb6b002f3df5b42a559/ss_7e9cbd08229ad75f1e58fcb6b002f3df5b42a559.600x338.jpg?t=1794017630"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/25ebd86eb47c2638ed0cd40193ff11b6b0228762/ss_25ebd86eb47c2638ed0cd40193ff11b6b0228762.1920x1080.jpg?t=1793824094",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/25ebd86eb47c2638ed0cd40193ff11b6b0228762/ss_25ebd86eb47c2638ed0cd40193ff11b6b0228762.600x338.jpg?t=1793824094"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/25ebd86eb47c2638ed0cd40193ff11b6b0228762/ss_25ebd86eb47c2638ed0cd40193ff11b6b0228762.1920x1080.jpg?t=1794017630",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/25ebd86eb47c2638ed0cd40193ff11b6b0228762/ss_25ebd86eb47c2638ed0cd40193ff11b6b0228762.600x338.jpg?t=1794017630"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/ab34cbed86e890760d02f1a87c472767f7d58c41/ss_ab34cbed86e890760d02f1a87c472767f7d58c41.1920x1080.jpg?t=1793824094",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/ab34cbed86e890760d02f1a87c472767f7d58c41/ss_ab34cbed86e890760d02f1a87c472767f7d58c41.600x338.jpg?t=1793824094"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/ab34cbed86e890760d02f1a87c472767f7d58c41/ss_ab34cbed86e890760d02f1a87c472767f7d58c41.1920x1080.jpg?t=1794017630",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/ab34cbed86e890760d02f1a87c472767f7d58c41/ss_ab34cbed86e890760d02f1a87c472767f7d58c41.600x338.jpg?t=1794017630"
           },
           {
-            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/8980f60305e203a8f2a2f1af7101996247fcab98/ss_8980f60305e203a8f2a2f1af7101996247fcab98.1920x1080.jpg?t=1793824094",
-            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/8980f60305e203a8f2a2f1af7101996247fcab98/ss_8980f60305e203a8f2a2f1af7101996247fcab98.600x338.jpg?t=1793824094"
+            "src": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/8980f60305e203a8f2a2f1af7101996247fcab98/ss_8980f60305e203a8f2a2f1af7101996247fcab98.1920x1080.jpg?t=1794017630",
+            "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/8980f60305e203a8f2a2f1af7101996247fcab98/ss_8980f60305e203a8f2a2f1af7101996247fcab98.600x338.jpg?t=1794017630"
           }
         ],
         "movies": [
@@ -3967,7 +3980,7 @@
           }
         ],
         "url": "https://store.steampowered.com/app/5495940/",
-        "checkedAt": "2026-11-06T13:05:41.183Z"
+        "checkedAt": "2026-11-07T11:50:10.808Z"
       },
       "news": [
         {
